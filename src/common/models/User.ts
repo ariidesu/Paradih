@@ -105,6 +105,7 @@ const UserSchema = new Schema(
     { timestamps: true },
 );
 UserSchema.index({ username: 1, usernameCode: 1 }, { unique: true });
+UserSchema.index({ rating: -1 });
 
 export type UserDoc = InferSchemaType<typeof UserSchema> & Document;
 export default model("User", UserSchema);

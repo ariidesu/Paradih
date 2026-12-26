@@ -1,7 +1,88 @@
-import { FastifyPluginAsync } from 'fastify';
+import { FastifyInstance, FastifyPluginAsync } from 'fastify';
 import { UserDoc } from '../../../common/models/User';
 
+function isPrdOnlineActive(app: FastifyInstance, user: { prdOnline?: boolean; prdOnlineTime?: number }): boolean {
+    const now = Math.floor(Date.now() / 1000);
+    return Boolean(
+        app.config.PARADIGM_ONLINE_ENABLED &&
+        (app.config.PARADIGM_ONLINE_FORCE_ACTIVE ||
+            (user.prdOnline && (user.prdOnlineTime ?? -1) > now)),
+    );
+}
+
+function extractActiveSkin(saveData: Map<string, any> | Record<string, any> | undefined | null): string {
+    if (!saveData) return "para/default";
+    const get = (k: string) => (saveData instanceof Map ? saveData.get(k) : saveData[k]);
+    const activeCharacter = (get("/dict/currentCharacter") as string) || "para";
+    return (get(`/dict/skin/active/${activeCharacter}`) as string) || "para/default";
+}
+
 const usersRoutes: FastifyPluginAsync = async (app) => {
+    async function formatUser(user: UserDoc, activeSkin?: string) {
+        let skin = activeSkin;
+        if (skin === undefined) {
+            const save = await app.models.UserSave.findOne({ userId: user._id }).lean();
+            skin = extractActiveSkin(save?.data as any);
+        }
+        return {
+            _id: user._id,
+            username: user.username,
+            usernameCode: user.usernameCode,
+            rating: user.rating,
+            eco: user.eco,
+            style: user.style,
+            activeSkin: skin,
+            prdOnlineActive: isPrdOnlineActive(app, user),
+            owned: user.owned,
+            createdAt: user.createdAt.getTime(),
+            updatedAt: user.updatedAt.getTime(),
+        };
+    }
+
+    app.get(
+        "/leaderboard",
+        { preHandler: app.authService.verifyApiKey },
+        async (request) => {
+            const q = request.query as { limit?: string; offset?: string };
+            const limit = Math.min(100, Math.max(1, Number(q.limit) || 50));
+            const offset = Math.max(0, Number(q.offset) || 0);
+            const filter = { rating: { $gt: 0 } };
+
+            const [total, users] = await Promise.all([
+                app.models.User.countDocuments(filter),
+                app.models.User.find(filter)
+                    .sort({ rating: -1, updatedAt: 1 })
+                    .skip(offset)
+                    .limit(limit)
+                    .lean(),
+            ]);
+
+            const saves = users.length
+                ? await app.models.UserSave.find({ userId: { $in: users.map((u) => u._id) } }).lean()
+                : [];
+            const skinByUserId = new Map<string, string>(
+                saves.map((s) => [String(s.userId), extractActiveSkin(s.data as any)]),
+            );
+
+            return {
+                code: "OK",
+                data: {
+                    total,
+                    entries: users.map((u, idx) => ({
+                        rank: offset + idx + 1,
+                        _id: u._id,
+                        username: u.username,
+                        usernameCode: u.usernameCode,
+                        rating: u.rating,
+                        style: u.style,
+                        activeSkin: skinByUserId.get(String(u._id)) ?? "para/default",
+                        prdOnlineActive: isPrdOnlineActive(app, u),
+                    })),
+                },
+            };
+        },
+    );
+
     app.get(
         "/:userId",
         { preHandler: app.authService.verifyApiKey },
@@ -18,17 +99,7 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
                 return { code: "USER_NOT_FOUND", message: "User not found." };
             }
 
-            return { code: "OK", data: {
-                _id: user._id,
-                username: user.username,
-                usernameCode: user.usernameCode,
-                rating: user.rating,
-                eco: user.eco,
-                style: user.style,
-                owned: user.owned,
-                createdAt: user.createdAt.getTime(),
-                updatedAt: user.updatedAt.getTime()
-            } };
+            return { code: "OK", data: await formatUser(user) };
         }
     )
 
@@ -88,17 +159,19 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
                 }
             }
 
-            return { code: "OK", data: users.map(user => ({
-                _id: user._id,
-                username: user.username,
-                usernameCode: user.usernameCode,
-                rating: user.rating,
-                eco: user.eco,
-                style: user.style,
-                owned: user.owned,
-                createdAt: user.createdAt.getTime(),
-                updatedAt: user.updatedAt.getTime()
-            })) };
+            const saves = users.length
+                ? await app.models.UserSave.find({ userId: { $in: users.map((u) => u._id) } }).lean()
+                : [];
+            const skinByUserId = new Map<string, string>(
+                saves.map((s) => [String(s.userId), extractActiveSkin(s.data as any)]),
+            );
+
+            return {
+                code: "OK",
+                data: await Promise.all(
+                    users.map((user) => formatUser(user, skinByUserId.get(String(user._id)) ?? "para/default")),
+                ),
+            };
         }
     )
 
@@ -139,17 +212,7 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
                 return { code: "USER_NOT_FOUND", message: "User not found." };
             }
 
-            return { code: "OK", data: {
-                _id: user._id,
-                username: user.username,
-                usernameCode: user.usernameCode,
-                rating: user.rating,
-                eco: user.eco,
-                style: user.style,
-                owned: user.owned,
-                createdAt: user.createdAt.getTime(),
-                updatedAt: user.updatedAt.getTime()
-            } };
+            return { code: "OK", data: await formatUser(user) };
         }
     );
 
@@ -339,17 +402,7 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
                 return { code: "USER_NOT_FOUND", message: "User not found." };
             }
 
-            return { code: "OK", data: {
-                _id: user._id,
-                username: user.username,
-                usernameCode: user.usernameCode,
-                rating: user.rating,
-                eco: user.eco,
-                style: user.style,
-                owned: user.owned,
-                createdAt: user.createdAt.getTime(),
-                updatedAt: user.updatedAt.getTime()
-            } };
+            return { code: "OK", data: await formatUser(user) };
         }
     );
 }

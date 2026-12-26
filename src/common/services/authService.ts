@@ -1,6 +1,6 @@
 import { FastifyInstance, FastifyReply, FastifyRequest } from "fastify";
 import fastifyJwt, { JWT } from "@fastify/jwt";
-import { randomUUID, randomInt } from "crypto";
+import { randomUUID, randomInt, timingSafeEqual } from "crypto";
 import bcrypt from "bcrypt";
 import type { UserDoc } from "../models/User";
 
@@ -152,8 +152,14 @@ export function buildAuthService(app: FastifyInstance) {
 
         // https://fastify.dev/docs/latest/Reference/Hooks/#respond-to-a-request-from-a-hook
         async verifyApiKey(request: FastifyRequest, reply: FastifyReply) {
+            const expected = app.config.API_KEY;
             const apiKey = request.headers["x-api-key"];
-            if (apiKey != app.config.API_KEY) {
+            if (
+                !expected ||
+                typeof apiKey !== "string" ||
+                apiKey.length !== expected.length ||
+                !timingSafeEqual(Buffer.from(apiKey), Buffer.from(expected))
+            ) {
                 reply.code(401).send({ code: "AUTH_ERROR", error: "Invalid API key." });
                 return reply;
             }

@@ -27,6 +27,8 @@ const PlayResultSchema = new Schema(
     { timestamps: true }
 );
 PlayResultSchema.index({ userId: 1, chartId: 1 });
+PlayResultSchema.index({ userId: 1, createdAt: -1 });
+PlayResultSchema.index({ chartId: 1, score: -1, createdAt: 1 });
 
 type PlayResult = InferSchemaType<typeof PlayResultSchema>;
 export type PlayResultDoc = PlayResult & Document;
