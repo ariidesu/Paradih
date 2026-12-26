@@ -7,6 +7,8 @@ import MailModel from "../models/Mail";
 import VerifyModel from "../models/Verify";
 import RankPlayModel from "../models/RankPlay";
 import BattleParticipationModel from "../models/BattleParticipation";
+import RogueRunModel from "../models/RogueRun";
+import RogueShopExchangeModel from "../models/RogueShopExchange";
 
 declare module "fastify" {
     interface FastifyInstance {
@@ -18,6 +20,8 @@ declare module "fastify" {
             Verify: typeof VerifyModel;
             RankPlay: typeof RankPlayModel;
             BattleParticipation: typeof BattleParticipationModel;
+            RogueRun: typeof RogueRunModel;
+            RogueShopExchange: typeof RogueShopExchangeModel;
         };
     }
 }
@@ -31,5 +35,7 @@ export default fp(async (fastify: FastifyInstance) => {
         Verify: VerifyModel,
         RankPlay: RankPlayModel,
         BattleParticipation: BattleParticipationModel,
+        RogueRun: RogueRunModel,
+        RogueShopExchange: RogueShopExchangeModel,
     });
 });

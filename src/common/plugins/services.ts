@@ -9,6 +9,7 @@ import { buildPlayService } from "../services/playService";
 import { buildGameDataService } from "../services/gameDataService";
 import { buildRankPlayService } from "../services/rankPlayService";
 import { buildAnnouncementService } from "../services/announcementService";
+import { buildRogueService } from "../services/rogueService";
 
 declare module "fastify" {
     interface FastifyInstance {
@@ -20,6 +21,7 @@ declare module "fastify" {
         gameDataService: ReturnType<typeof buildGameDataService>;
         rankPlayService: ReturnType<typeof buildRankPlayService>;
         announcementService: ReturnType<typeof buildAnnouncementService>;
+        rogueService: ReturnType<typeof buildRogueService>;
     }
 }
 
@@ -32,6 +34,7 @@ const servicesPlugin: FastifyPluginAsync = async (fastify) => {
     fastify.decorate("gameDataService", buildGameDataService(fastify));
     fastify.decorate("rankPlayService", buildRankPlayService(fastify));
     fastify.decorate("announcementService", buildAnnouncementService(fastify));
+    fastify.decorate("rogueService", buildRogueService(fastify));
 };
 
 export default fp(servicesPlugin);

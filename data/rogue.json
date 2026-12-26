@@ -1,0 +1,2444 @@
+{
+    "config": {
+        "ruleset_id": "10",
+        "mode_status": "open",
+        "enabled_modes": [
+            "story"
+        ],
+        "difficulties": [
+            0,
+            1,
+            2
+        ],
+        "san_unit": 10000,
+        "base_max_san": 1000000,
+        "characters": [
+            "para",
+            "alkaid",
+            "log",
+            "yun",
+            "lin",
+            "amara",
+            "roxia",
+            "corian",
+            "enf90",
+            "flora",
+            "varbo"
+        ],
+        "skins": [
+            {
+                "character_id": "para",
+                "skin_id": "para/default",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "para",
+                "skin_id": "para/child",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "para",
+                "skin_id": "para/child_awaken",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "para",
+                "skin_id": "para/summer",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "para",
+                "skin_id": "para/spring",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "para",
+                "skin_id": "para/update",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "para",
+                "skin_id": "para/cd01",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "para",
+                "skin_id": "para/lumen",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "para",
+                "skin_id": "para/pledge",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "para",
+                "skin_id": "para/guitarvocals",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "para",
+                "skin_id": "para/winter",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "para",
+                "skin_id": "para/idol",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "alkaid",
+                "skin_id": "alkaid/default",
+                "san_max_delta": 100000
+            },
+            {
+                "character_id": "alkaid",
+                "skin_id": "alkaid/child",
+                "san_max_delta": 100000
+            },
+            {
+                "character_id": "alkaid",
+                "skin_id": "alkaid/child_awaken",
+                "san_max_delta": 100000
+            },
+            {
+                "character_id": "alkaid",
+                "skin_id": "alkaid/summer",
+                "san_max_delta": 100000
+            },
+            {
+                "character_id": "alkaid",
+                "skin_id": "alkaid/spring",
+                "san_max_delta": 100000
+            },
+            {
+                "character_id": "alkaid",
+                "skin_id": "alkaid/universe",
+                "san_max_delta": 100000
+            },
+            {
+                "character_id": "alkaid",
+                "skin_id": "alkaid/update",
+                "san_max_delta": 100000
+            },
+            {
+                "character_id": "log",
+                "skin_id": "log/default",
+                "san_max_delta": 200000
+            },
+            {
+                "character_id": "log",
+                "skin_id": "log/summer",
+                "san_max_delta": 200000
+            },
+            {
+                "character_id": "log",
+                "skin_id": "log/universe",
+                "san_max_delta": 200000
+            },
+            {
+                "character_id": "yun",
+                "skin_id": "yun/default",
+                "san_max_delta": 0
+            },
+            {
+                "character_id": "yun",
+                "skin_id": "yun/awaken",
+                "san_max_delta": 0
+            },
+            {
+                "character_id": "yun",
+                "skin_id": "yun/summer",
+                "san_max_delta": 0
+            },
+            {
+                "character_id": "yun",
+                "skin_id": "yun/dream",
+                "san_max_delta": 0
+            },
+            {
+                "character_id": "lin",
+                "skin_id": "lin/default",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "lin",
+                "skin_id": "lin/awaken",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "lin",
+                "skin_id": "lin/mech",
+                "san_max_delta": 0
+            },
+            {
+                "character_id": "amara",
+                "skin_id": "amara/default",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "amara",
+                "skin_id": "amara/awaken",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "roxia",
+                "skin_id": "roxia/default",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "roxia",
+                "skin_id": "roxia/awaken",
+                "san_max_delta": -100000
+            },
+            {
+                "character_id": "corian",
+                "skin_id": "corian/default",
+                "san_max_delta": 0
+            },
+            {
+                "character_id": "corian",
+                "skin_id": "corian/sweet",
+                "san_max_delta": 0
+            },
+            {
+                "character_id": "corian",
+                "skin_id": "corian/dream",
+                "san_max_delta": 0
+            },
+            {
+                "character_id": "enf90",
+                "skin_id": "enf90/default",
+                "san_max_delta": 200000
+            },
+            {
+                "character_id": "flora",
+                "skin_id": "flora/default",
+                "san_max_delta": 0
+            },
+            {
+                "character_id": "varbo",
+                "skin_id": "varbo/default",
+                "san_max_delta": -200000
+            }
+        ],
+        "hand_refill_target": 5,
+        "cards": [
+            {
+                "card_id": "card_san_change_01",
+                "rarity": "common",
+                "base_score": 0,
+                "score_multiplier": -0.2,
+                "tags": [
+                    "start",
+                    "destroy"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "exhaust",
+                "effects": [
+                    {
+                        "effect_id": "buff_san_change",
+                        "params": {
+                            "amount": 100000
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_san_change_02",
+                "rarity": "uncommon",
+                "base_score": 0,
+                "score_multiplier": -0.2,
+                "tags": [
+                    "destroy"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "exhaust",
+                "effects": [
+                    {
+                        "effect_id": "buff_san_change",
+                        "params": {
+                            "amount": 200000
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_time_01",
+                "rarity": "common",
+                "base_score": 0,
+                "score_multiplier": 0.1,
+                "tags": [
+                    "start"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_time_01"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_time",
+                        "params": {
+                            "decrypted_plus_delta_ms": -2.5,
+                            "decrypted_delta_ms": -5,
+                            "received_delta_ms": -10
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "gameplay"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_time_02",
+                "rarity": "common",
+                "base_score": 0,
+                "score_multiplier": -0.1,
+                "tags": [
+                    "start"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_time_02"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_time",
+                        "params": {
+                            "decrypted_plus_delta_ms": 2.5,
+                            "decrypted_delta_ms": 5,
+                            "received_delta_ms": 10
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "gameplay"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_space_01",
+                "rarity": "common",
+                "base_score": 0,
+                "score_multiplier": 0.1,
+                "tags": [
+                    "start"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_space_01"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_space",
+                        "params": {
+                            "range_delta": -0.1
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "gameplay"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_space_02",
+                "rarity": "common",
+                "base_score": 0,
+                "score_multiplier": -0.1,
+                "tags": [
+                    "start"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_space_02"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_space",
+                        "params": {
+                            "range_delta": 0.1
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "gameplay"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_fc_san_change_01",
+                "rarity": "common",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "start",
+                    "destroy"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "exhaust",
+                "icon_ids": [
+                    "icon_card_fc_san_change_01"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_fc_san_change",
+                        "params": {
+                            "condition": "fc",
+                            "amount": 100000
+                        },
+                        "trigger": "on_finish",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_fc_san_change_02",
+                "rarity": "uncommon",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "destroy"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "exhaust",
+                "icon_ids": [
+                    "icon_card_fc_san_change_02"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_fc_san_change",
+                        "params": {
+                            "condition": "fc",
+                            "amount": 200000
+                        },
+                        "trigger": "on_finish",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_ad_san_change_01",
+                "rarity": "uncommon",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "start",
+                    "destroy"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "exhaust",
+                "icon_ids": [
+                    "icon_card_ad_san_change_01"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_ad_san_change",
+                        "params": {
+                            "condition": "ad",
+                            "amount": 200000
+                        },
+                        "trigger": "on_finish",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_ad_san_change_02",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "destroy"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "exhaust",
+                "icon_ids": [
+                    "icon_card_ad_san_change_02"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_ad_san_change",
+                        "params": {
+                            "condition": "ad",
+                            "amount": 300000
+                        },
+                        "trigger": "on_finish",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_san_judgement_01",
+                "rarity": "common",
+                "base_score": 0,
+                "score_multiplier": 0.1,
+                "tags": [
+                    "start",
+                    "negative"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_san_judgement_01"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_san_judgement",
+                        "params": {
+                            "judgment_deltas": {
+                                "decrypted_plus_count": 0,
+                                "decrypted_count": 0,
+                                "received_count": -10000,
+                                "lost_count": 0
+                            }
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_san_judgement_02",
+                "rarity": "uncommon",
+                "base_score": 0,
+                "score_multiplier": 0.2,
+                "tags": [
+                    "negative"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_san_judgement_02"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_san_judgement",
+                        "params": {
+                            "judgment_deltas": {
+                                "decrypted_plus_count": 0,
+                                "decrypted_count": 0,
+                                "received_count": -20000,
+                                "lost_count": 0
+                            }
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_san_judgement_03",
+                "rarity": "common",
+                "base_score": 1500,
+                "score_multiplier": 0,
+                "tags": [
+                    "start",
+                    "negative"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_san_judgement_03"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_san_judgement",
+                        "params": {
+                            "judgment_deltas": {
+                                "decrypted_plus_count": 0,
+                                "decrypted_count": 0,
+                                "received_count": 0,
+                                "lost_count": -20000
+                            }
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_san_judgement_04",
+                "rarity": "uncommon",
+                "base_score": 2500,
+                "score_multiplier": 0,
+                "tags": [
+                    "negative"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_san_judgement_04"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_san_judgement",
+                        "params": {
+                            "judgment_deltas": {
+                                "decrypted_plus_count": 0,
+                                "decrypted_count": 0,
+                                "received_count": 0,
+                                "lost_count": -50000
+                            }
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_san_judgement_05",
+                "rarity": "uncommon",
+                "base_score": 1500,
+                "score_multiplier": 0.1,
+                "tags": [
+                    "negative"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_san_judgement_05"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_san_judgement",
+                        "params": {
+                            "judgment_deltas": {
+                                "decrypted_plus_count": 0,
+                                "decrypted_count": 0,
+                                "received_count": -10000,
+                                "lost_count": -20000
+                            }
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_san_judgement_06",
+                "rarity": "rare",
+                "base_score": 2500,
+                "score_multiplier": 0.2,
+                "tags": [
+                    "negative"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_san_judgement_06"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_san_judgement",
+                        "params": {
+                            "judgment_deltas": {
+                                "decrypted_plus_count": 0,
+                                "decrypted_count": 0,
+                                "received_count": -20000,
+                                "lost_count": -50000
+                            }
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_suddendeath",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.6,
+                "tags": [
+                    "negative"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_suddendeath"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_suddendeath",
+                        "params": {
+                            "judgment": "lost_count",
+                            "damage": "current_san",
+                            "protection_applies": true
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_ticket",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "destroy"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "exhaust",
+                "effects": [
+                    {
+                        "effect_id": "buff_random_base_score",
+                        "params": {
+                            "minimum": 3000,
+                            "maximum": 5000
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    },
+                    {
+                        "effect_id": "buff_random_score_multiplier",
+                        "params": {
+                            "minimum": 0.3,
+                            "maximum": 0.5
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_antivirus",
+                "rarity": "uncommon",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "destroy"
+                ],
+                "settlement_priority": 998,
+                "default_destination": "exhaust",
+                "effects": [
+                    {
+                        "effect_id": "buff_antivirus",
+                        "params": {
+                            "target_tag": "negative",
+                            "selection": "random",
+                            "mode": "all_effects",
+                            "target_destination": "exhaust",
+                            "count": 1
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_colorful",
+                "rarity": "rare",
+                "base_score": 2000,
+                "score_multiplier": 0.2,
+                "tags": [
+                    "negative"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_colorful"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_colorful",
+                        "params": {
+                            "randomize_note_colors": true,
+                            "change_input_actions": false
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "gameplay"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_no_death",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "destroy"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "exhaust",
+                "icon_ids": [
+                    "icon_card_no_death"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_no_death",
+                        "params": {
+                            "trigger_limit_per_attempt": null,
+                            "protected_san": 10000
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_overheat",
+                "rarity": "bad",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "negative",
+                    "destroy"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "exhaust",
+                "effects": [
+                    {
+                        "effect_id": "buff_score_multiplier",
+                        "params": {
+                            "amount": -0.1
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_hard_drive_damage",
+                "rarity": "bad",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "negative",
+                    "auto",
+                    "destroy"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "exhaust",
+                "effects": [
+                    {
+                        "effect_id": "buff_score_multiplier",
+                        "params": {
+                            "amount": -0.1
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_normal_log",
+                "rarity": "common",
+                "base_score": 0,
+                "score_multiplier": 0.2,
+                "tags": [
+                    "pet",
+                    "negative"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_normal_log_global",
+                    "icon_card_normal_log_gameplay"
+                ],
+                "held_icon_ids": [
+                    "icon_card_normal_log_global"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_normal_log",
+                        "params": {
+                            "count_card_id": "card_normal_log",
+                            "minimum_count": 3,
+                            "damage": "current_san",
+                            "protection_applies": true
+                        },
+                        "trigger": "on_play_start",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_golden_log",
+                "rarity": "uncommon",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "pet",
+                    "negative"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_golden_log_global",
+                    "icon_card_golden_log_gameplay"
+                ],
+                "held_icon_ids": [
+                    "icon_card_golden_log_global"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_golden_log",
+                        "params": {
+                            "prevent_effect_id": "buff_normal_log"
+                        },
+                        "trigger": "passive",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    },
+                    {
+                        "effect_id": "buff_base_score",
+                        "params": {
+                            "count_scope": "played",
+                            "count_card_id": "card_normal_log",
+                            "base_score_per_card": 3000
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_fps_30",
+                "rarity": "uncommon",
+                "base_score": 0,
+                "score_multiplier": 0.3,
+                "tags": [
+                    "negative"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_fps_30"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_fps_30",
+                        "params": {
+                            "fps": 30
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "gameplay"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_repeat",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.5,
+                "tags": [
+                    "negative"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_repeat"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_repeat",
+                        "params": {
+                            "additional_replays": 1
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "gameplay"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_dark",
+                "rarity": "uncommon",
+                "base_score": 0,
+                "score_multiplier": 0.2,
+                "tags": [
+                    "negative"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_dark"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_dark",
+                        "params": {
+                            "brightness_multiplier": 0.75
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "gameplay"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_50combo_noise",
+                "rarity": "uncommon",
+                "base_score": 1500,
+                "score_multiplier": 0,
+                "tags": [
+                    "negative"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_50combo_noise"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_50combo_noise",
+                        "params": {
+                            "combo_step": 50,
+                            "sound": "applause_cheer",
+                            "stacking": "repeat_per_source"
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "gameplay"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_amulet",
+                "rarity": "uncommon",
+                "base_score": 1000,
+                "score_multiplier": 0,
+                "tags": [
+                    "destroy"
+                ],
+                "settlement_priority": 999,
+                "default_destination": "exhaust",
+                "effects": [
+                    {
+                        "effect_id": "buff_negative_invalid",
+                        "params": {
+                            "target_tag": "negative",
+                            "selection": "all",
+                            "mode": "effects_only",
+                            "target_destination": "discard"
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_para_original",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.4,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_para_original",
+                        "params": {
+                            "card_id": "card_overheat",
+                            "count": 1,
+                            "destination": "discard"
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_para_child",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.2,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_para_child",
+                        "params": {
+                            "source_zone": "hand",
+                            "selection": "all",
+                            "base_score_per_card": 1000
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_para_child_awaken",
+                "rarity": "rare",
+                "base_score": 2000,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_para_child_awaken",
+                        "params": {
+                            "source_zone": "hand",
+                            "selection": "all",
+                            "multiplier_per_card": 0.1
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_para_summer",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.3,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_para_summer",
+                        "params": {
+                            "source_zone": "hand",
+                            "target_tag": "negative",
+                            "count": 1,
+                            "selection": "random",
+                            "new_card_id": "card_overheat",
+                            "preserve_score_modifiers": true
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_para_spring",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.2,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_para_spring",
+                        "params": {
+                            "count_scope": "played",
+                            "exclude_source": true,
+                            "count_step": 1,
+                            "base_score_per_card": 1000,
+                            "target_rarity": "rare"
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_para_update",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive",
+                    "destroy"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "exhaust",
+                "effects": [
+                    {
+                        "effect_id": "buff_para_update",
+                        "params": {
+                            "source_zones": [
+                                "hand",
+                                "draw",
+                                "discard"
+                            ],
+                            "target_tag": "negative",
+                            "selection": "all",
+                            "heal_minimum_count": 3,
+                            "heal_amount": 200000
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_para_cd01",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.6,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_para_cd01",
+                        "params": {
+                            "card_id": "card_hard_drive_damage",
+                            "count_per_zone": 1,
+                            "destinations": [
+                                "draw",
+                                "discard"
+                            ]
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_para_lumen",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.1,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_para_lumen",
+                        "params": {
+                            "count_zone": "exhaust",
+                            "count_step": 1,
+                            "multiplier_per_card": 0.1
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_para_pledge",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.1,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_para_pledge",
+                        "params": {
+                            "heal_amount": 100000,
+                            "count_zone": "exhaust",
+                            "count_step": 2,
+                            "multiplier_per_card": 0.1
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_para_guitarvocals",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_para_guitarvocals",
+                        "params": {
+                            "count_scope": "played",
+                            "exclude_source": true,
+                            "target_tag": "negative",
+                            "base_score_per_card": 1000,
+                            "all_matching_factor": 2
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_para_winter",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.2,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_para_winter",
+                        "params": {
+                            "destination": "draw"
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_para_idol",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_para_idol",
+                        "params": {
+                            "count_scope": "played",
+                            "exclude_source": true,
+                            "target_tag": "negative",
+                            "count_step": 1,
+                            "heal_per_card": 50000
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_alkaid_original",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": -0.2,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 998,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_alkaid_original",
+                        "params": {
+                            "target_tag": "negative",
+                            "selection": "random",
+                            "mode": "all_effects",
+                            "target_destination": "discard",
+                            "count": 1,
+                            "heal_amount": 50000
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_alkaid_child",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 998,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_alkaid_child",
+                        "params": {
+                            "target_tag": "negative",
+                            "selection": "random",
+                            "mode": "all_effects",
+                            "target_destination": "discard",
+                            "count": 1
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_alkaid_child_awaken",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 998,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_alkaid_child_awaken",
+                        "params": {
+                            "target_tag": "negative",
+                            "selection": "random",
+                            "mode": "effects_only",
+                            "target_destination": "discard",
+                            "count": 1
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_alkaid_summer",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.2,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_alkaid_summer",
+                        "params": {
+                            "count_scope": "played",
+                            "exclude_source": true,
+                            "count_step": 1,
+                            "multiplier_per_card": 0.1,
+                            "target_tag": "negative"
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_alkaid_spring",
+                "rarity": "rare",
+                "base_score": 2000,
+                "score_multiplier": 0.2,
+                "tags": [
+                    "exclusive",
+                    "destroy"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "exhaust",
+                "effects": [
+                    {
+                        "effect_id": "buff_alkaid_spring",
+                        "params": {
+                            "amount": 200000
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_alkaid_universe",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_alkaid_universe",
+                        "params": {
+                            "count_zone": "exhaust",
+                            "count_step": 1,
+                            "base_score_per_card": 1500
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_alkaid_update",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_alkaid_update",
+                        "params": {
+                            "source_zones": [
+                                "hand",
+                                "draw",
+                                "discard"
+                            ],
+                            "target_tag": "negative",
+                            "selection": "all",
+                            "generated_card_id": "card_overheat",
+                            "generated_count": 3,
+                            "destination": "draw"
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_log_original",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": -0.5,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_log_original"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_log_original",
+                        "params": {
+                            "minimum_judgment_delta": 0,
+                            "block_sudden_death_damage": true
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_log_summer",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_log_summer",
+                        "params": {
+                            "target": "chart_base_score",
+                            "fc_factor": 1.5,
+                            "ad_factor": 2
+                        },
+                        "trigger": "on_finish",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_log_universe",
+                "rarity": "rare",
+                "base_score": 1000,
+                "score_multiplier": 0.1,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_log_universe",
+                        "params": {
+                            "source_zone": "exhaust",
+                            "destination": "draw",
+                            "maximum_count": 2,
+                            "selection": "random_without_replacement",
+                            "allow_destroy_return": true,
+                            "allow_partial": true
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_yun_original",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.2,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_yun_original",
+                        "params": {
+                            "count_scope": "played",
+                            "exclude_source": true,
+                            "require_negative_and_non_negative": true,
+                            "amount": 2000
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_yun_awaken",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.2,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_yun_awaken",
+                        "params": {
+                            "count_scope": "played",
+                            "exclude_source": true,
+                            "require_negative_and_non_negative": true,
+                            "amount": 0.2
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_yun_summer",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_yun_summer"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_yun_summer",
+                        "params": {
+                            "net_san_loss_threshold": 100000,
+                            "comparison": "greater_than",
+                            "heal_amount": 200000,
+                            "otherwise_base_score": 2500
+                        },
+                        "trigger": "on_finish",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_yun_dream",
+                "rarity": "rare",
+                "base_score": 3000,
+                "score_multiplier": 0.1,
+                "tags": [
+                    "exclusive",
+                    "auto"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_yun_dream"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_san_judgement",
+                        "params": {
+                            "judgment_deltas": {
+                                "decrypted_plus_count": 0,
+                                "decrypted_count": 0,
+                                "received_count": -10000,
+                                "lost_count": -20000
+                            }
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_lin_mech",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_lin_mech"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_lin_mech",
+                        "params": {
+                            "base_score_per_combo": 2
+                        },
+                        "trigger": "on_finish",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_lin_original",
+                "rarity": "rare",
+                "base_score": 1000,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive",
+                    "destroy"
+                ],
+                "settlement_priority": 999,
+                "default_destination": "exhaust",
+                "effects": [
+                    {
+                        "effect_id": "buff_negative_invalid",
+                        "params": {
+                            "target_tag": "negative",
+                            "selection": "all",
+                            "mode": "effects_only",
+                            "target_destination": "discard"
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_lin_awaken",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.1,
+                "tags": [
+                    "exclusive",
+                    "destroy"
+                ],
+                "settlement_priority": 999,
+                "default_destination": "exhaust",
+                "effects": [
+                    {
+                        "effect_id": "buff_negative_invalid",
+                        "params": {
+                            "target_tag": "negative",
+                            "selection": "all",
+                            "mode": "effects_only",
+                            "target_destination": "discard"
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_amara_original",
+                "rarity": "rare",
+                "base_score": 1000,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_amara_original",
+                        "params": {
+                            "count_scope": "played",
+                            "exclude_source": true,
+                            "target_tag": "exclusive",
+                            "required_other_exclusive_count": 0,
+                            "amount": 3000
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_amara_awaken",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.1,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_amara_awaken",
+                        "params": {
+                            "count_scope": "played",
+                            "exclude_source": true,
+                            "target_tag": "exclusive",
+                            "required_other_exclusive_count": 0,
+                            "amount": 0.3
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_roxia_original",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_roxia_original",
+                        "params": {
+                            "count_scope": "deck",
+                            "count_step": 5,
+                            "base_score_per_step": 1000
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_roxia_awaken",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_roxia_awaken",
+                        "params": {
+                            "count_scope": "deck",
+                            "count_step": 5,
+                            "multiplier_per_step": 0.1
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_corian_original",
+                "rarity": "rare",
+                "base_score": 1000,
+                "score_multiplier": 0.1,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_corian_original",
+                        "params": {
+                            "normal_base_score": 1000,
+                            "hard_multiplier": 0.1,
+                            "boss_heal_amount": 100000
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_corian_sweet",
+                "rarity": "rare",
+                "base_score": 1000,
+                "score_multiplier": 0.1,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_corian_sweet"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_corian_sweet",
+                        "params": {
+                            "lost_san_by_combo": [
+                                {
+                                    "min_combo": 0,
+                                    "san_delta": -10000
+                                },
+                                {
+                                    "min_combo": 100,
+                                    "san_delta": -20000
+                                },
+                                {
+                                    "min_combo": 200,
+                                    "san_delta": -30000
+                                },
+                                {
+                                    "min_combo": 300,
+                                    "san_delta": -40000
+                                },
+                                {
+                                    "min_combo": 400,
+                                    "san_delta": -50000
+                                }
+                            ],
+                            "fc_base_score_bonus": 2000,
+                            "fc_score_multiplier_bonus": 0.2
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_corian_dream",
+                "rarity": "rare",
+                "base_score": 1000,
+                "score_multiplier": 0.3,
+                "tags": [
+                    "exclusive",
+                    "auto"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_corian_dream"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_san_judgement",
+                        "params": {
+                            "judgment_deltas": {
+                                "decrypted_plus_count": 0,
+                                "decrypted_count": 0,
+                                "received_count": -30000,
+                                "lost_count": 0
+                            }
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_enf90_default",
+                "rarity": "rare",
+                "base_score": 3000,
+                "score_multiplier": 0.3,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_enf90_default",
+                        "params": {
+                            "count_scope": "played",
+                            "exclude_source": true,
+                            "target_tag": "exclusive",
+                            "minimum_other_exclusive_count": 3,
+                            "generate_when_below_threshold": true,
+                            "generated_cards": [
+                                {
+                                    "card_id": "card_overheat",
+                                    "count": 1
+                                },
+                                {
+                                    "card_id": "card_hard_drive_damage",
+                                    "count": 1
+                                }
+                            ],
+                            "destination": "draw"
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_flora_default",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.1,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "icon_ids": [
+                    "icon_card_flora_default"
+                ],
+                "effects": [
+                    {
+                        "effect_id": "buff_flora_default",
+                        "params": {
+                            "judgment_deltas": {
+                                "decrypted_plus_count": 0,
+                                "decrypted_count": 0,
+                                "received_count": -10000,
+                                "lost_count": -20000
+                            },
+                            "condition_tag": "negative",
+                            "count_scope": "played",
+                            "exclude_source": true,
+                            "base_score_per_negative_card": 4000
+                        },
+                        "trigger": "during_play",
+                        "activation_scope": "played",
+                        "effect_category": "resource"
+                    }
+                ],
+                "enabled": true
+            },
+            {
+                "card_id": "card_varbo_default",
+                "rarity": "rare",
+                "base_score": 0,
+                "score_multiplier": 0.2,
+                "tags": [
+                    "exclusive"
+                ],
+                "settlement_priority": 0,
+                "default_destination": "discard",
+                "effects": [
+                    {
+                        "effect_id": "buff_varbo_default",
+                        "params": {
+                            "base_score_growth_per_use": 1000,
+                            "storage": "card_instance",
+                            "apply_growth_on_current_use": true
+                        },
+                        "trigger": "on_settle",
+                        "activation_scope": "played",
+                        "effect_category": "score"
+                    }
+                ],
+                "enabled": true
+            }
+        ],
+        "node_buffs": [
+            {
+                "buff_id": "node_buff_time",
+                "icon_ids": [
+                    "icon_node_time_01"
+                ],
+                "effect_id": "node_buff_time",
+                "params": [
+                    2.5,
+                    5,
+                    10
+                ],
+                "score_multiplier_delta": 0.1,
+                "enabled": true
+            },
+            {
+                "buff_id": "node_buff_space",
+                "icon_ids": [
+                    "icon_node_space_01"
+                ],
+                "effect_id": "node_buff_space",
+                "params": [
+                    -0.1
+                ],
+                "score_multiplier_delta": 0.1,
+                "enabled": true
+            },
+            {
+                "buff_id": "node_buff_san_judgement",
+                "icon_ids": [
+                    "icon_node_san_judgement_01"
+                ],
+                "effect_id": "node_buff_san_judgement",
+                "params": [
+                    0,
+                    -10000,
+                    -20000
+                ],
+                "score_multiplier_delta": 0.1,
+                "enabled": true
+            },
+            {
+                "buff_id": "node_buff_chart_speed_fast",
+                "icon_ids": [
+                    "icon_node_chart_speed_01"
+                ],
+                "effect_id": "node_buff_chart_speed",
+                "params": [
+                    2.65
+                ],
+                "score_multiplier_delta": 0.3,
+                "enabled": true
+            },
+            {
+                "buff_id": "node_buff_chart_speed_slow",
+                "icon_ids": [
+                    "icon_node_chart_speed_02"
+                ],
+                "effect_id": "node_buff_chart_speed",
+                "params": [
+                    1.35
+                ],
+                "score_multiplier_delta": 0.3,
+                "enabled": true
+            },
+            {
+                "buff_id": "node_buff_chart_distance_far",
+                "icon_ids": [
+                    "icon_node_chart_distance_01"
+                ],
+                "effect_id": "node_buff_chart_distance",
+                "params": [
+                    8
+                ],
+                "score_multiplier_delta": 0.2,
+                "enabled": true
+            },
+            {
+                "buff_id": "node_buff_chart_distance_near",
+                "icon_ids": [
+                    "icon_node_chart_distance_02"
+                ],
+                "effect_id": "node_buff_chart_distance",
+                "params": [
+                    1
+                ],
+                "score_multiplier_delta": 0.2,
+                "enabled": true
+            },
+            {
+                "buff_id": "node_buff_note_size_large",
+                "icon_ids": [
+                    "icon_node_note_size_01"
+                ],
+                "effect_id": "node_buff_note_size",
+                "params": [
+                    10
+                ],
+                "score_multiplier_delta": 0.1,
+                "enabled": true
+            },
+            {
+                "buff_id": "node_buff_note_size_small",
+                "icon_ids": [
+                    "icon_node_note_size_02"
+                ],
+                "effect_id": "node_buff_note_size",
+                "params": [
+                    1
+                ],
+                "score_multiplier_delta": 0.1,
+                "enabled": true
+            }
+        ],
+        "icon_types": {
+            "icon_card_lin_mech": true,
+            "icon_card_fc_san_change_01": true,
+            "icon_card_fc_san_change_02": true,
+            "icon_card_ad_san_change_01": true,
+            "icon_card_ad_san_change_02": true,
+            "icon_card_yun_summer": true,
+            "icon_card_fps_30": false,
+            "icon_card_repeat": false,
+            "icon_card_dark": false,
+            "icon_card_50combo_noise": false,
+            "icon_card_colorful": false,
+            "icon_card_time_01": false,
+            "icon_card_time_02": true,
+            "icon_card_suddendeath": false,
+            "icon_card_corian_sweet": false,
+            "icon_card_flora_default": false,
+            "icon_card_san_judgement_01": false,
+            "icon_card_san_judgement_02": false,
+            "icon_card_san_judgement_03": false,
+            "icon_card_san_judgement_04": false,
+            "icon_card_san_judgement_05": false,
+            "icon_card_san_judgement_06": false,
+            "icon_card_yun_dream": false,
+            "icon_card_corian_dream": false,
+            "icon_card_space_02": true,
+            "icon_card_space_01": false,
+            "icon_card_normal_log_global": false,
+            "icon_card_normal_log_gameplay": false,
+            "icon_card_golden_log_global": true,
+            "icon_card_golden_log_gameplay": false,
+            "icon_card_no_death": true,
+            "icon_card_log_original": true,
+            "icon_node_time_01": false,
+            "icon_node_space_01": false,
+            "icon_node_san_judgement_01": false,
+            "icon_node_chart_speed_01": false,
+            "icon_node_chart_speed_02": false,
+            "icon_node_chart_distance_01": false,
+            "icon_node_chart_distance_02": false,
+            "icon_node_note_size_01": false,
+            "icon_node_note_size_02": false
+        },
+        "implemented_actions": [
+            "start_play",
+            "enter_node",
+            "settle_cards",
+            "retry_node",
+            "finish_node",
+            "choose_reward",
+            "pick_reward_card",
+            "abandon_play"
+        ]
+    },
+    "skin_initial_cards": {
+        "para/default": "card_para_original",
+        "para/child": "card_para_child",
+        "para/child_awaken": "card_para_child_awaken",
+        "para/summer": "card_para_summer",
+        "para/spring": "card_para_spring",
+        "para/update": "card_para_update",
+        "para/cd01": "card_para_cd01",
+        "para/lumen": "card_para_lumen",
+        "para/pledge": "card_para_pledge",
+        "para/guitarvocals": "card_para_guitarvocals",
+        "para/winter": "card_para_winter",
+        "para/idol": "card_para_idol",
+        "alkaid/default": "card_alkaid_original",
+        "alkaid/child": "card_alkaid_child",
+        "alkaid/child_awaken": "card_alkaid_child_awaken",
+        "alkaid/summer": "card_alkaid_summer",
+        "alkaid/spring": "card_alkaid_spring",
+        "alkaid/universe": "card_alkaid_universe",
+        "alkaid/update": "card_alkaid_update",
+        "log/default": "card_log_original",
+        "log/summer": "card_log_summer",
+        "log/universe": "card_log_universe",
+        "yun/default": "card_yun_original",
+        "yun/awaken": "card_yun_awaken",
+        "yun/summer": "card_yun_summer",
+        "yun/dream": "card_yun_dream",
+        "lin/default": "card_lin_original",
+        "lin/awaken": "card_lin_awaken",
+        "lin/mech": "card_lin_mech",
+        "amara/default": "card_amara_original",
+        "amara/awaken": "card_amara_awaken",
+        "roxia/default": "card_roxia_original",
+        "roxia/awaken": "card_roxia_awaken",
+        "corian/default": "card_corian_original",
+        "corian/sweet": "card_corian_sweet",
+        "corian/dream": "card_corian_dream",
+        "enf90/default": "card_enf90_default",
+        "flora/default": "card_flora_default",
+        "varbo/default": "card_varbo_default"
+    },
+    "shop": {
+        "catalog_version": "c6ea02baa8e96c789e43455792fea9896137d922d50510ef966a5968008918b1",
+        "items": [
+            {
+                "product_id": "GCampfireSandbox01",
+                "expires_at": null,
+                "type": "title",
+                "item_id": "GCampfireSandbox01",
+                "amount": 1,
+                "point_cost": 300,
+                "max_count": 1,
+                "enabled": true
+            },
+            {
+                "product_id": "GCampfireSandbox02",
+                "expires_at": null,
+                "type": "title",
+                "item_id": "GCampfireSandbox02",
+                "amount": 1,
+                "point_cost": 300,
+                "max_count": 1,
+                "enabled": true
+            },
+            {
+                "product_id": "GCampfireSandbox03",
+                "expires_at": null,
+                "type": "title",
+                "item_id": "GCampfireSandbox03",
+                "amount": 1,
+                "point_cost": 300,
+                "max_count": 1,
+                "enabled": true
+            },
+            {
+                "product_id": "BGCampfireSandbox01",
+                "expires_at": null,
+                "type": "bg",
+                "item_id": "BGCampfireSandbox01",
+                "amount": 1,
+                "point_cost": 500,
+                "max_count": 1,
+                "enabled": true
+            },
+            {
+                "product_id": "BGCampfireSandbox02",
+                "expires_at": null,
+                "type": "bg",
+                "item_id": "BGCampfireSandbox02",
+                "amount": 1,
+                "point_cost": 500,
+                "max_count": 1,
+                "enabled": true
+            },
+            {
+                "product_id": "BGCampfireSandbox03",
+                "expires_at": null,
+                "type": "bg",
+                "item_id": "BGCampfireSandbox03",
+                "amount": 1,
+                "point_cost": 500,
+                "max_count": 1,
+                "enabled": true
+            }
+        ]
+    }
+}

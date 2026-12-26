@@ -92,18 +92,22 @@ const mailRoutes: FastifyPluginAsync = async (app) => {
             mail_id?: unknown;
             is_favorite?: unknown;
         } | undefined;
-        if (typeof body?.mail_id !== "string" || typeof body.is_favorite !== "boolean") {
+        if (typeof body?.mail_id !== "string") {
             return { status: "error", msg: "Missing info" };
         }
         const mail_id = body.mail_id;
-        const is_favorite = body.is_favorite;
         const mail = (await app.mailService.getMails(request.user)).find((item) => item.id === mail_id);
         if (!mail) {
             return { status: "failed" };
         }
 
+        const is_favorite =
+            typeof body.is_favorite === "boolean"
+                ? body.is_favorite
+                : !request.user.mailsFavorite.includes(mail_id);
+
         await app.userService.setMailFavorite(request.user, mail_id, is_favorite);
-        return { status: "OK" };
+        return { status: "OK", is_favorite };
     });
 
     app.post("/delete_mail", options, async (request) => {

@@ -1,0 +1,1461 @@
+{
+    "album": {
+        "explore": [
+            "探索等级曲目"
+        ],
+        "mainStory": [
+            "主线故事",
+            "Main Story Act.1"
+        ],
+        "mainStory2": [
+            "主线故事",
+            "Main Story Act.2"
+        ],
+        "pureAlbumAbsoluteJudgement": [
+            "Juggernaut.",
+            "作曲家个人专辑包",
+            "曲师包",
+            "Composer Solo Album",
+            "コンポーザーソロアルバム"
+        ],
+        "pureAlbumArtisticLines": [
+            "律动轨迹Rizline"
+        ],
+        "pureAlbumBloomingPage": [
+            "春日特别专辑",
+            "Special Album: Spring",
+            "スペシャルアルバム・春",
+            "春日特辑",
+            "Spring SP"
+        ],
+        "pureAlbumDiverseSystem": [
+            "Diverse System",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "pureAlbumDreamload": [
+            "公募包",
+            "第一回オリジナル楽曲コンテストアルバム",
+            "第一届原创乐曲大赛专辑",
+            "1st Original Music Contest Album "
+        ],
+        "pureAlbumDyUV": [
+            "Dynamix UV",
+            "DyUV",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "pureAlbumDynamicDazzle": [
+            "Dynamix"
+        ],
+        "pureAlbumEmptyPhantom": [
+            "void (Mournfinale)",
+            "作曲家个人专辑包",
+            "曲师包",
+            "Composer Solo Album",
+            "コンポーザーソロアルバム"
+        ],
+        "pureAlbumErasedEgo": [
+            "削除",
+            "さくじょ",
+            "sakuzyo",
+            "作曲家个人专辑包",
+            "曲师包",
+            "Composer Solo Album",
+            "コンポーザーソロアルバム"
+        ],
+        "pureAlbumEternalDiver": [
+            "华卡音舞WACCA",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "pureAlbumFutureMeganetix": [
+            "MEGAREX",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "pureAlbumKalpa": [
+            "KALPA",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "pureAlbumMaimai": [
+            "maimaiDX",
+            "舞萌DX",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "pureAlbumMilk": [
+            "MilK 10周年特别专辑",
+            "MilK 10th Anniversary Special Album",
+            "MilK 10周年特別アルバム",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "pureAlbumMusicDiver": [
+            "MUSIC DIVER",
+            "ミュージック ダイバー",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "pureAlbumOverRapid": [
+            "OverRapid",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "pureAlbumRainfallPetals": [
+            "Deemo 2",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "pureAlbumReEndlessDreams": [
+            "Re：End of a Dream 10周年特别专辑",
+            "\"Re：End of a Dream\" 10th Anniversary Special Album",
+            "Re：End of a Dream 10周年特別アルバム",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "pureAlbumRevivalMovement": [
+            "节奏大师",
+            "Rhythm Master",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "pureAlbumSilentroom": [
+            "SilentRoom",
+            "作曲家个人专辑包",
+            "曲师包",
+            "Composer Solo Album",
+            "コンポーザーソロアルバム"
+        ],
+        "pureAlbumTANOC": [
+            "HARDCORE TANO*C",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "pureAlbumTSL": [
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "pureAlbumVivaciousParty": [
+            "MYUKKE.",
+            "作曲家个人专辑包",
+            "曲师包",
+            "Composer Solo Album",
+            "コンポーザーソロアルバム"
+        ],
+        "pureAlbumWorldCall": [
+            "转发活动",
+            "单曲"
+        ],
+        "sideStoryAlkaid": [
+            "Side Story：Alkaid",
+            "信物故事：摇光",
+            "Relic Story Album: Alkaid",
+            "レリックストーリーアルバム：アルカイド"
+        ],
+        "sideStoryAlkaid02": [
+            "Side Story：Alkaid",
+            "信物故事：摇光 Ep.02",
+            "Relic Story Album: Alkaid Ep.02",
+            "リックストーリーアルバム：アルカイド Ep.02"
+        ],
+        "sideStoryAmara": [
+            "Side Story：Amara",
+            "信物故事：阿玛菈",
+            "Relic Story Album: Amara",
+            "レリックストーリーアルバム：アマラ"
+        ],
+        "sideStoryCytusII": [
+            "音乐世界CytusII",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "sideStoryDestructingEdge": [
+            "Phigros",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "sideStoryFrostFaith": [
+            "冬日特别专辑",
+            "Special Album: Winter",
+            "スペシャルアルバム・冬",
+            "冬日特辑",
+            "Winter SP"
+        ],
+        "sideStoryInfinitePassion": [
+            "夏日特别专辑",
+            "Special Album: Summer",
+            "スペシャルアルバム・夏",
+            "夏日特辑",
+            "Summer SP"
+        ],
+        "sideStoryLanota": [
+            "调律诗篇Lanota",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "sideStoryLin": [
+            "Side Story：Lin",
+            "信物故事：林",
+            "Relic Story Album: Lin",
+            "レリックストーリーアルバム：リン"
+        ],
+        "sideStoryMusynx": [
+            "同步音律喵赛克",
+            "MUSYNC",
+            "MUSYNX"
+        ],
+        "sideStoryPara": [
+            "Side Story：Para",
+            "信物故事：Para",
+            "Relic Story Album: Para",
+            "レリックストーリーアルバム：パラ"
+        ],
+        "sideStoryPara02": [
+            "Side Story：Para",
+            "信物故事：Para Ep.02",
+            "Relic Story Album: Para Ep.02",
+            "レリックストーリーアルバム：パラ Ep.02"
+        ],
+        "sideStoryResonantAfterglow": [
+            "偶像主题特别专辑",
+            "Special Album: Idol",
+            "スペシャルアルバム・アイドル",
+            "Idol SP"
+        ],
+        "sideStoryRotaeno": [
+            "旋转音律Rotaeno",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "sideStoryRoxia": [
+            "Side Story：Roxia",
+            "信物故事：洛希亚",
+            "Relic Story Album: Roxia",
+            "レリックストーリーアルバム：ロクシア"
+        ],
+        "sideStoryVOEZ": [
+            "兰空VOEZ",
+            "collaboration",
+            "联动",
+            "コラボレーション"
+        ],
+        "sideStoryYun": [
+            "Side Story：Yun",
+            "信物故事：云",
+            "Relic Story Album: Yun",
+            "レリックストーリーアルバム：ユン"
+        ],
+        "single": [
+            "单曲合辑"
+        ]
+    },
+    "song": {
+        "s/abyssgazer": {
+            "artist": [
+                "xi VS さくじょ",
+                "xi VS 削除"
+            ]
+        },
+        "s/amemoyou": {
+            "artist": [
+                "ぷにぷにでんき arr. ぺのれり",
+                "punipunidenki arr. penoreri"
+            ],
+            "songname": [
+                "あめもよう"
+            ]
+        },
+        "s/angelhalo": {
+            "artist": [
+                "REDALiCE & こずも@ぼうそうぴ",
+                "REDALiCE & cosmo@bousoup"
+            ],
+            "songname": [
+                "天使光轮",
+                "てんしこうりん",
+                "tenshikourin",
+                "angelhalo"
+            ]
+        },
+        "s/antikythera": {
+            "artist": [
+                "きのしたたまこ",
+                "kinoshitatamako"
+            ]
+        },
+        "s/arklight": {
+            "songname": [
+                "shenshengzhiguang"
+            ]
+        },
+        "s/aterlbus2025": {
+            "songname": [
+                "aterlbus"
+            ]
+        },
+        "s/aventyr": {
+            "artist": [
+                "Grand Thaw / rigel theatre"
+            ],
+            "songname": [
+                "aventyr",
+                "aeventyr"
+            ]
+        },
+        "s/awakeningofcivilization": {
+            "artist": [
+                "くろま",
+                "kuroma",
+                "chroma"
+            ]
+        },
+        "s/axion": {
+            "artist": [
+                "削除",
+                "さくじょ"
+            ]
+        },
+        "s/beyondthetimeline": {
+            "artist": [
+                "SADA 2Futureanthem feat. seira"
+            ],
+            "songname": [
+                "たいむらいんのむこう",
+                "taimurainnomukou"
+            ]
+        },
+        "s/blmf": {
+            "songname": [
+                "ばくれつまほう",
+                "bakuretsumahou",
+                "爆裂魔法",
+                "baoliemofa",
+                "blmf"
+            ]
+        },
+        "s/bluemoment": {
+            "songname": [
+                "burumomento",
+                "bluemoment"
+            ]
+        },
+        "s/butterflydance": {
+            "songname": [
+                "kochounomai",
+                "こちょうのまい"
+            ]
+        },
+        "s/canopy": {
+            "artist": [
+                "xiaosuanshengcaiSynzak",
+                "しょうさん"
+            ]
+        },
+        "s/chronostasis": {
+            "artist": [
+                "くろこてい",
+                "kurokotei"
+            ]
+        },
+        "s/colorlesscoldness": {
+            "artist": [
+                "kanekochiharu"
+            ]
+        },
+        "s/cosmicrailroad": {
+            "songname": [
+                "cosmic railroad"
+            ]
+        },
+        "s/crimsonemperor": {
+            "songname": [
+                "くりむぞんていおう",
+                "kurimuzonteiou",
+                "crimsonemperor"
+            ]
+        },
+        "s/crossray": {
+            "artist": [
+                "HyuN feat. gekkalia"
+            ]
+        },
+        "s/cryogenic": {
+            "artist": [
+                "かめりあ ft. Petra Gurin"
+            ]
+        },
+        "s/cyberfimbul": {
+            "artist": [
+                "penoreri"
+            ]
+        },
+        "s/dangeroooousjungle": {
+            "songname": [
+                "dangerous jungle"
+            ]
+        },
+        "s/dataerr0r": {
+            "songname": [
+                "dataerror"
+            ]
+        },
+        "s/datteerror": {
+            "artist": [
+                "Alice. feat. きおくにのこる",
+                "Alice. feat. kiokuninokoru"
+            ],
+            "songname": [
+                "だってえらー",
+                "datteerror"
+            ]
+        },
+        "s/dbirth": {
+            "artist": [
+                "さくじょ (Violin: かたり)",
+                "削除 (Violin: Katali)"
+            ]
+        },
+        "s/destr0yer": {
+            "artist": [
+                "さくじょ feat. Nikki Simmons",
+                "sakuzyo feat. Nikki Simmons"
+            ],
+            "songname": [
+                "destroyer"
+            ]
+        },
+        "s/destruction321": {
+            "artist": [
+                "Normalizer vs. Broken Nerdz"
+            ]
+        },
+        "s/devilla6ue": {
+            "artist": [
+                "てんてんまる (prod. U-ske)",
+                "tentenmaru (prod. U-ske)"
+            ],
+            "songname": [
+                "devil?lague"
+            ]
+        },
+        "s/distortedfate": {
+            "artist": [
+                "さくじょ",
+                "削除"
+            ]
+        },
+        "s/downfall": {
+            "artist": [
+                "kurubukkochan"
+            ]
+        },
+        "s/drasticgenerate": {
+            "songname": [
+                "dorasutelikkujenereito",
+                "drasticgenerate"
+            ]
+        },
+        "s/everything": {
+            "artist": [
+                "Tatsh feat. おだゆう",
+                "Tatsh feat. odayuu"
+            ]
+        },
+        "s/findmydream": {
+            "artist": [
+                "なつめいつき",
+                "natsumeitsuki"
+            ]
+        },
+        "s/finixtahv": {
+            "album": [
+                "TAKUMI³"
+            ]
+        },
+        "s/flamedark": {
+            "artist": [
+                "kiva"
+            ]
+        },
+        "s/fracturetemporelle": {
+            "artist": [
+                "くろこてい",
+                "kurokotei"
+            ]
+        },
+        "s/gaia": {
+            "songname": [
+                "gaiya"
+            ]
+        },
+        "s/gcb": {
+            "artist": [
+                "unicode"
+            ]
+        },
+        "s/gengziyingtianguo": {
+            "songname": [
+                "庚子樱天国",
+                "こうしおんてんごく",
+                "koushiontengoku"
+            ]
+        },
+        "s/glitcheduniverse": {
+            "artist": [
+                "さくじょ",
+                "削除"
+            ]
+        },
+        "s/goldtown": {
+            "songname": [
+                "huangjinzhicheng"
+            ]
+        },
+        "s/heartpoint": {
+            "artist": [
+                "HyuN feat. だだこ",
+                "HyuN feat. dadako"
+            ]
+        },
+        "s/hisei": {
+            "artist": [
+                "morimoriatsushi"
+            ],
+            "songname": [
+                "绯星",
+                "hisei",
+                "ひせい"
+            ]
+        },
+        "s/hoshizoratoraberu": {
+            "artist": [
+                "かのん",
+                "kanon"
+            ],
+            "songname": [
+                "hoshizoratoraberu"
+            ]
+        },
+        "s/hyouryuu": {
+            "artist": [
+                "THE SxPLAY & kiva"
+            ],
+            "songname": [
+                "ひょうりゅう",
+                "piaoliu",
+                "hyouryuu"
+            ]
+        },
+        "s/immyhero": {
+            "artist": [
+                "Ino(chronoize) feat. やなせまさき",
+                "Ino(chronoize) feat. yanasemasaki"
+            ],
+            "songname": [
+                "aimu・maihiiro",
+                "im・myhero"
+            ]
+        },
+        "s/imtheonlyone": {
+            "artist": [
+                "さくじょ",
+                "削除"
+            ],
+            "songname": [
+                "ゆいがどくぞん",
+                "yuigadokuzon",
+                "唯我独尊"
+            ]
+        },
+        "s/ineffabilis": {
+            "songname": [
+                "wukeyanyu"
+            ]
+        },
+        "s/initialize": {
+            "album": [
+                "Liminality"
+            ]
+        },
+        "s/interroban2025": {
+            "songname": [
+                "interroban"
+            ]
+        },
+        "s/intoxicateddance": {
+            "album": [
+                "シノビスラッシュ",
+                "SHINOBI SLASH"
+            ],
+            "artist": [
+                "かげとら。",
+                "kagetora。"
+            ]
+        },
+        "s/kakuriyo": {
+            "songname": [
+                "かくりよ"
+            ]
+        },
+        "s/karanosu": {
+            "artist": [
+                "ゆあみとす",
+                "yourmythos",
+                "yuamitosu"
+            ],
+            "songname": [
+                "からのす"
+            ]
+        },
+        "s/karappononfiction": {
+            "artist": [
+                "Ino(chronoize) feat. やなせまさき",
+                "Ino(chronoize) feat. yanasemasaki"
+            ],
+            "songname": [
+                "karappo・nonfikushon",
+                "karappo・nonfiction"
+            ]
+        },
+        "s/keigannozettaireido": {
+            "songname": [
+                "けいがんのぜったいれいど",
+                "keigannozettaireido",
+                "炯眼の绝对零度"
+            ]
+        },
+        "s/kimitomitasoranouta": {
+            "artist": [
+                "TAKU1175+きくちりょうた",
+                "TAKU1175+kikuchiryouta"
+            ],
+            "songname": [
+                "きみとみたそらのうた"
+            ]
+        },
+        "s/kiokukairo": {
+            "songname": [
+                "kiokukairo",
+                "きおくかいろ"
+            ]
+        },
+        "s/kiunoayame": {
+            "songname": [
+                "きうのあやめ",
+                "kiunoayame"
+            ]
+        },
+        "s/kokoro": {
+            "songname": [
+                "こころ"
+            ]
+        },
+        "s/kokytos": {
+            "artist": [
+                "shiikee",
+                "ck"
+            ]
+        },
+        "s/kronos": {
+            "artist": [
+                "さくじょ",
+                "sakuzyo"
+            ]
+        },
+        "s/lastfarewell": {
+            "artist": [
+                "Un vs. rasen"
+            ]
+        },
+        "s/letyoudive": {
+            "artist": [
+                "えりざべす",
+                "おおにしさおり",
+                "elizabeth",
+                "ohnishisaori"
+            ]
+        },
+        "s/lhcl": {
+            "songname": [
+                "れいごうしゃりょう",
+                "reigousharyou",
+                "零号车辆",
+                "linghaocheliang",
+                "lhcl"
+            ]
+        },
+        "s/lmheizenuoya": {
+            "songname": [
+                "exiunvyonghuorongzhu"
+            ]
+        },
+        "s/lmlanyin": {
+            "songname": [
+                "jintianbushimingtian"
+            ]
+        },
+        "s/lmmuxiaoling": {
+            "songname": [
+                "aishangxiangxiangdeni"
+            ]
+        },
+        "s/lmzaodaoji": {
+            "songname": [
+                "tiansezhimeng"
+            ]
+        },
+        "s/lunaticcrazy": {
+            "songname": [
+                "lunatelikkukureiji",
+                "lunaticcrazy"
+            ]
+        },
+        "s/maboroshi": {
+            "artist": [
+                "camellia(EDP)"
+            ]
+        },
+        "s/magicalrendastadium": {
+            "artist": [
+                "るぜ",
+                "luze"
+            ]
+        },
+        "s/marionette": {
+            "songname": [
+                "marionetto",
+                "marionette"
+            ]
+        },
+        "s/matchsticksandcurtain": {
+            "artist": [
+                "Juka_Box feat. そうか",
+                "Juka_Box feat. souka"
+            ],
+            "genre": [
+                "soiree"
+            ],
+            "songname": [
+                "まっちとどんちょう",
+                "macchitodonchou"
+            ]
+        },
+        "s/maxzo": {
+            "songname": [
+                "まかいぞう",
+                "makaizou",
+                "maxzo"
+            ]
+        },
+        "s/meikyorekka": {
+            "album": [
+                "シノビスラッシュ",
+                "SHINOBI SLASH"
+            ],
+            "songname": [
+                "めいきょうれっか",
+                "明镜烈火",
+                "meikyourekka"
+            ]
+        },
+        "s/memoryofazure": {
+            "album": [
+                "Liminality"
+            ]
+        },
+        "s/mermaidinbinary": {
+            "artist": [
+                "miini feat. haramoriyoshina",
+                "mini feat. haramoriyoshina"
+            ]
+        },
+        "s/midnightfairytale": {
+            "artist": [
+                "ck",
+                "shiikee"
+            ]
+        },
+        "s/milk": {
+            "artist": [
+                "morimoriatsushi"
+            ]
+        },
+        "s/milkgrg": {
+            "artist": [
+                "モリモリあつし Remixed by ガリガリさむし feat. おぎやみるく",
+                "morimoriatsushi Remixed by garigarisamushi feat. ogiyamiruku"
+            ]
+        },
+        "s/milkhidraxjeil": {
+            "artist": [
+                "morimoriatsushi"
+            ],
+            "songname": [
+                "ぎゅうにゅうふりっぷ ～ふくすいぼんにかえらず～",
+                "gyuunyuuflip ～fukusuibonnikaerazu～"
+            ]
+        },
+        "s/milkinaori": {
+            "artist": [
+                "morimoriatsushi Remixed by Inaori"
+            ]
+        },
+        "s/milkzekk": {
+            "artist": [
+                "morimoriatsushi"
+            ]
+        },
+        "s/mintchoco": {
+            "artist": [
+                "chaoweilanmao"
+            ]
+        },
+        "s/musaishoku": {
+            "artist": [
+                "うぉるぴすかーたー",
+                "uorupisukata",
+                "wolpiskater"
+            ],
+            "songname": [
+                "むさいしょくのでぃすとぴあ",
+                "musaishokunodelisutopia",
+                "achromaticdystopia",
+                "无彩色のディストピア"
+            ]
+        },
+        "s/musicdive": {
+            "artist": [
+                "れいら",
+                "かくまあい",
+                "reira",
+                "kakumaai"
+            ]
+        },
+        "s/mystiqueasiris": {
+            "artist": [
+                "kanekochiharu"
+            ]
+        },
+        "s/n00": {
+            "songname": [
+                "n00."
+            ]
+        },
+        "s/nameofoath": {
+            "artist": [
+                "void (Mournfinale) feat. kotsukimiya (Gt. eba)"
+            ]
+        },
+        "s/nanashinosenkyoushi": {
+            "songname": [
+                "ななしのせんきょうし",
+                "nanashinosenkyoushi",
+                "namelessmissionary",
+                "名无しの宣教师"
+            ]
+        },
+        "s/nekomusume": {
+            "artist": [
+                "kanekochiharu"
+            ],
+            "songname": [
+                "ねこむすめ",
+                "nekomusume"
+            ]
+        },
+        "s/nighttheater": {
+            "artist": [
+                "wakadori"
+            ]
+        },
+        "s/noel": {
+            "artist": [
+                "morimoriatsushi vs. uma"
+            ],
+            "songname": [
+                "noel"
+            ]
+        },
+        "s/noutenchokugeki": {
+            "artist": [
+                "くろさわだいすけ VS あなやまだいすけ",
+                "kurosawadaisuke VS anayamadaisuke"
+            ],
+            "songname": [
+                "のうてんちょくげき",
+                "noutenchokugeki",
+                "脑天直击"
+            ]
+        },
+        "s/nue": {
+            "album": [
+                "シノビスラッシュ",
+                "SHINOBI SLASH"
+            ],
+            "artist": [
+                "あだ",
+                "ada"
+            ],
+            "songname": [
+                "ぬえ",
+                "夜鸟",
+                "nue"
+            ]
+        },
+        "s/observatory": {
+            "artist": [
+                "camellia"
+            ]
+        },
+        "s/occhoco": {
+            "songname": [
+                "おちょこれすとれす"
+            ]
+        },
+        "s/oceanus": {
+            "artist": [
+                "こずも@ぼうそうぴ",
+                "cosmo@bousoup"
+            ]
+        },
+        "s/omgtakumi": {
+            "album": [
+                "TAKUMI³"
+            ]
+        },
+        "s/onestepcloser": {
+            "artist": [
+                "Mameyudoufu × なつきなくる",
+                "Mameyudoufu × natsukinakuru"
+            ]
+        },
+        "s/onlyonelight": {
+            "artist": [
+                "Tatsh feat.森永真由美",
+                "Tatsh feat.もりながまゆみ"
+            ]
+        },
+        "s/ouverture": {
+            "artist": [
+                "るーん",
+                "かわせまき",
+                "luin",
+                "kawasemaki"
+            ],
+            "songname": [
+                "Ouverture"
+            ]
+        },
+        "s/owaritohajimarinooto": {
+            "artist": [
+                "うめぼしちゃずけ",
+                "umeboshichazuke",
+                "梅干茶渍け"
+            ],
+            "songname": [
+                "おわりとはじまりのおと"
+            ]
+        },
+        "s/paradigmshift": {
+            "artist": [
+                "morimoriatsushi"
+            ]
+        },
+        "s/pixeloverflow": {
+            "songname": [
+                "pixeloverflow"
+            ]
+        },
+        "s/please": {
+            "songname": [
+                "huanyingguimei"
+            ]
+        },
+        "s/pochittoreset": {
+            "songname": [
+                "pochittorisetto"
+            ]
+        },
+        "s/prayfortherain": {
+            "artist": [
+                "onoken feat. きのしたたまこ",
+                "onoken feat. tamakokinoshita"
+            ],
+            "songname": [
+                "あめにいろどりを",
+                "ameniirodoriwo"
+            ]
+        },
+        "s/pupa": {
+            "artist": [
+                "morimoriatsushi"
+            ]
+        },
+        "s/pupagarigari": {
+            "artist": [
+                "morimoriatsushi Remixed by garigarisamushi"
+            ]
+        },
+        "s/pupauma": {
+            "artist": [
+                "morimoriatsushi Remixed by uma"
+            ]
+        },
+        "s/quovadis": {
+            "songname": [
+                "junwanghechu"
+            ]
+        },
+        "s/rasentsuioku": {
+            "artist": [
+                "TAKIO vs siromaru feat. pome"
+            ],
+            "songname": [
+                "らせんついおくのたんさくしゃ",
+                "rasentsuiokunotansakusha",
+                "螺旋追忆の探索者"
+            ]
+        },
+        "s/rebirth": {
+            "artist": [
+                "aaaa"
+            ]
+        },
+        "s/reboot": {
+            "artist": [
+                "みぞぐちゆうま ",
+                "ゆずきつばめ",
+                "mizoguchiyuuma",
+                "yuzukitsubame",
+                "yuma.mizo feat. tsubame yuzuki"
+            ]
+        },
+        "s/reendgrg": {
+            "artist": [
+                "uma vs. morimoriatsushi Remixed by garigarisamushi"
+            ]
+        },
+        "s/reendluca": {
+            "artist": [
+                "uma vs. morimoriatsushi Remixed by LucaProject"
+            ]
+        },
+        "s/reendofadream": {
+            "artist": [
+                "uma vs. morimoriatsushi"
+            ]
+        },
+        "s/reendpirendora": {
+            "artist": [
+                "uma vs. morimoriatsushi Remixed by pirendoraa"
+            ]
+        },
+        "s/reendredalicearan": {
+            "artist": [
+                "uma vs. morimoriatsushi Remixed by REDALiCE & aran"
+            ]
+        },
+        "s/relayered": {
+            "artist": [
+                "かしわで"
+            ]
+        },
+        "s/remnath": {
+            "artist": [
+                "penoreri"
+            ]
+        },
+        "s/resistance": {
+            "album": [
+                "TAKUMI³"
+            ]
+        },
+        "s/respawn": {
+            "album": [
+                "Liminality"
+            ]
+        },
+        "s/reversedzenith": {
+            "artist": [
+                "xiaosuanshengcai",
+                "しょうさん",
+                "synzak"
+            ]
+        },
+        "s/roadtostarlightz": {
+            "artist": [
+                "Normalizer"
+            ]
+        },
+        "s/rondeauxofragnaroq": {
+            "artist": [
+                "Morrigan feat.Lily and ゆうきあおい",
+                "Morrigan feat.Lily and yuukiaoi"
+            ]
+        },
+        "s/sakurathunder": {
+            "artist": [
+                "みぞぐちゆうま feat. おおせらあい",
+                "yuma.mizo feat. ai ohsera",
+                "mizoguchiyuuma",
+                "ohsera ai"
+            ],
+            "songname": [
+                "おうかおんらい",
+                "oukaonrai"
+            ]
+        },
+        "s/sapphirecelestialglobe": {
+            "artist": [
+                "ゆいちながお"
+            ]
+        },
+        "s/scatteredrose": {
+            "artist": [
+                "削除",
+                "さくじょ"
+            ]
+        },
+        "s/schandenfreude": {
+            "songname": [
+                "shadenfuroide",
+                "schadenfreude"
+            ]
+        },
+        "s/sekigaeyatta": {
+            "artist": [
+                "てんてんまる",
+                "tentenmaru",
+                "りっしゅう",
+                "risshuu",
+                "rish"
+            ]
+        },
+        "s/shadyshadysunset": {
+            "artist": [
+                "削除",
+                "さくじょ"
+            ]
+        },
+        "s/shenhua": {
+            "songname": [
+                "しんわ",
+                "shinwa",
+                "神话"
+            ]
+        },
+        "s/shinovazal": {
+            "album": [
+                "Liminality"
+            ],
+            "artist": [
+                "！なのです vs Ninja Never DieS!",
+                "！nanodesu vs Ninja Never DieS!",
+                "！sudenona vs Ninja Never DieS!"
+            ]
+        },
+        "s/shishunkiaisyndrome": {
+            "songname": [
+                "ししゅんきAI Syndrome",
+                "shishunkiai syndrome"
+            ]
+        },
+        "s/shizimaniureu": {
+            "artist": [
+                "Reku Mochizuki feat. せやかてしょうさんたろう",
+                "Reku Mochizuki feat. seyakateshousantarou"
+            ],
+            "songname": [
+                "しじまにうれう",
+                "shijimaniureu"
+            ]
+        },
+        "s/shukuseishinpan": {
+            "songname": [
+                "しゅくせいしんぱん",
+                "shukuseishinpan",
+                "宿星审判"
+            ]
+        },
+        "s/silentphobia": {
+            "artist": [
+                "t+pazolite vs. さくじょ",
+                "t+pazolite vs. sakuzyo"
+            ]
+        },
+        "s/singaloud": {
+            "artist": [
+                "Tatsh feat. さえきいのり",
+                "Tatsh feat. saekiinori"
+            ]
+        },
+        "s/slash": {
+            "album": [
+                "シノビスラッシュ",
+                "SHINOBI SLASH"
+            ]
+        },
+        "s/spinel": {
+            "artist": [
+                "penoreri"
+            ]
+        },
+        "s/stardusttales": {
+            "artist": [
+                "D-D-Dice",
+                "だだだいず"
+            ],
+            "songname": [
+                "ほしくずものがたり",
+                "hoshikuzumonogatari",
+                "星屑物语"
+            ]
+        },
+        "s/stormyrage": {
+            "artist": [
+                "だだだいず vs. siromaru",
+                "D-D-Dice vs. siromaru"
+            ]
+        },
+        "s/suito": {
+            "artist": [
+                "となりのにわはあおい",
+                "にわし",
+                "tonarinoniwahaaoi",
+                "niwashi"
+            ],
+            "songname": [
+                "すいと",
+                "suito"
+            ]
+        },
+        "s/summermemories": {
+            "songname": [
+                "なついろのおもいだ",
+                "natsuironoomoida"
+            ]
+        },
+        "s/suttamonday": {
+            "songname": [
+                "すったまんでー"
+            ]
+        },
+        "s/tenq": {
+            "artist": [
+                "てんてんまる (prod. Ponchi♪)",
+                "tentenmaru (prod. Ponchi♪)"
+            ],
+            "songname": [
+                "tenq.",
+                "てんきゅ"
+            ]
+        },
+        "s/ternion": {
+            "artist": [
+                "くろこてい × Supire × rN feat. Sennzai",
+                "kurokotei × Supire × rN feat. Sennzai"
+            ]
+        },
+        "s/thewholerest": {
+            "artist": [
+                "kiva"
+            ]
+        },
+        "s/tomori": {
+            "artist": [
+                "tezuka"
+            ],
+            "songname": [
+                "ともり",
+                "tomori"
+            ]
+        },
+        "s/traxxendenza": {
+            "album": [
+                "TAKUMI³"
+            ]
+        },
+        "s/tsuzuriawasenostory": {
+            "artist": [
+                "TAKU1175 feat. kanatan"
+            ],
+            "songname": [
+                "つづりあわせのものがたり",
+                "tsuzuriawasenomotogatari"
+            ]
+        },
+        "s/twilightconcerto": {
+            "songname": [
+                "たそがれのきょうそうきょく",
+                "tasogarenokyousoukyoku"
+            ]
+        },
+        "s/ukiyoeyokochou": {
+            "artist": [
+                "まかいとしにいがた",
+                "よみぎてぢーも",
+                "makaitoshiniigata",
+                "yomigitejimo"
+            ],
+            "songname": [
+                "うきよえよこちょう",
+                "ukiyoeyokochou",
+                "浮世绘横丁"
+            ]
+        },
+        "s/umbrella": {
+            "songname": [
+                "yusan"
+            ]
+        },
+        "s/unpredictablenascentinvasion": {
+            "artist": [
+                "xiaosuanshengcai",
+                "しょうさん",
+                "synzak"
+            ]
+        },
+        "s/utsuro": {
+            "songname": [
+                "utsuro",
+                "うつろ"
+            ]
+        },
+        "s/vaultofsky": {
+            "artist": [
+                "かみおこうりん",
+                "kamiokourin"
+            ]
+        },
+        "s/verite": {
+            "artist": [
+                "ゆあみとす",
+                "yourmythos",
+                "yuamitosu"
+            ]
+        },
+        "s/weird": {
+            "artist": [
+                "Normalizer vs. DJ Noriken"
+            ]
+        },
+        "s/wheelof4tune": {
+            "artist": [
+                "Castanea (kuro+seatrus+だだだいず+Halv)"
+            ]
+        },
+        "s/withu": {
+            "artist": [
+                "りりぃ",
+                "あおきしき",
+                "lily",
+                "ririi",
+                "aokishiki"
+            ]
+        },
+        "s/wolvesstanding": {
+            "artist": [
+                "camellia(EDP)"
+            ]
+        },
+        "s/yoinotori": {
+            "artist": [
+                "n.k feat.かげぬいはな",
+                "n.k feat.kagenuihana"
+            ],
+            "songname": [
+                "よいのとり",
+                "yoinotori"
+            ]
+        },
+        "s/yorixiro": {
+            "songname": [
+                "よりしろ"
+            ]
+        },
+        "s/yosakuramautokikara": {
+            "songname": [
+                "よざくらまうときから",
+                "yozakuramautokikara",
+                "夜樱舞う时から"
+            ]
+        },
+        "s/yuexiayingtianguo": {
+            "songname": [
+                "月下樱天国",
+                "げっかおんてんごく",
+                "gekkaoutengoku"
+            ]
+        },
+        "s/yumearuiwa": {
+            "songname": [
+                "ゆめあるいはありしひの",
+                "yumearuihaarishihino",
+                "梦/あるいは在りし日の"
+            ]
+        },
+        "s/yumenomamono": {
+            "artist": [
+                "るぜ",
+                "komiyamao",
+                "こみやまお",
+                "luze",
+                "yumeyume"
+            ],
+            "songname": [
+                "yumemimamono"
+            ]
+        },
+        "s/yuurei": {
+            "songname": [
+                "ゆうれい",
+                "yuurei",
+                "幽灵",
+                "feat. kamirure"
+            ]
+        },
+        "s/zaiyebujiannatiandexue": {
+            "songname": [
+                "zaiyebujian，natiandexue"
+            ]
+        },
+        "s/zangsongge": {
+            "songname": [
+                "きみとぼくへのそうそうか",
+                "kimitobokuenosousouka"
+            ]
+        },
+        "s/zankyou404ddd": {
+            "artist": [
+                "Nyan.PLANET (TAKIO + はとりれい)",
+                "Nyan.PLANET (TAKIO + hatorirei)"
+            ],
+            "songname": [
+                "ざんきょう404ごうDDDせん",
+                "残响404号ddd线",
+                "zankyou404goudddsen",
+                "thehighwayno404ddd"
+            ]
+        }
+    }
+}

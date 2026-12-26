@@ -117,6 +117,14 @@ const serverRoutes: FastifyPluginAsync = async (app) => {
             return {"status": "OK", "data": app.gameDataService.getSongMeta() };
         }
     );
+
+    app.get(
+        "/search_meta",
+        { preHandler: app.authService.verifyAuthToken, config: { encrypted: true } },
+        async () => {
+            return { status: "ok", data: app.gameDataService.getSearchMeta() };
+        }
+    );
 };
 
 export default serverRoutes;

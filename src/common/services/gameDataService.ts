@@ -116,6 +116,91 @@ interface TranslationData {
     "jp": Record<string, string>;
 }
 
+export interface SearchMetaSongEntry {
+    songname?: string[];
+    artist?: string[];
+    album?: string[];
+    genre?: string[];
+}
+
+export interface SearchMetaData {
+    album: Record<string, string[]>;
+    song: Record<string, SearchMetaSongEntry>;
+}
+
+export interface RogueSkinConfig {
+    character_id: string;
+    skin_id: string;
+    san_max_delta: number;
+}
+
+export interface RogueCardEffectConfig {
+    effect_id: string;
+    params: Record<string, unknown>;
+    trigger: string;
+    activation_scope: string;
+    effect_category: string;
+}
+
+export interface RogueCardConfig {
+    card_id: string;
+    rarity: "common" | "uncommon" | "rare" | "bad";
+    base_score: number;
+    score_multiplier: number;
+    tags: string[];
+    settlement_priority: number;
+    default_destination: "discard" | "exhaust" | "draw";
+    effects: RogueCardEffectConfig[];
+    icon_ids?: string[];
+    held_icon_ids?: string[];
+    enabled: boolean;
+}
+
+export interface RogueNodeBuffConfig {
+    buff_id: string;
+    icon_ids: string[];
+    effect_id: string;
+    params: number[];
+    score_multiplier_delta: number;
+    enabled: boolean;
+}
+
+export interface RogueConfigData {
+    ruleset_id: string;
+    mode_status: string;
+    enabled_modes: string[];
+    difficulties: number[];
+    san_unit: number;
+    base_max_san: number;
+    characters: string[];
+    skins: RogueSkinConfig[];
+    hand_refill_target: number;
+    cards: RogueCardConfig[];
+    node_buffs: RogueNodeBuffConfig[];
+    icon_types: Record<string, boolean>;
+    implemented_actions: string[];
+}
+
+export interface RogueShopCatalogItem {
+    product_id: string;
+    expires_at: number | null;
+    type: string;
+    item_id: string;
+    amount: number;
+    point_cost: number;
+    max_count: number;
+    enabled: boolean;
+}
+
+export interface RogueData {
+    config: RogueConfigData;
+    skin_initial_cards: Record<string, string>;
+    shop: {
+        catalog_version: string;
+        items: RogueShopCatalogItem[];
+    };
+}
+
 export interface GameData {
     titles: string[];
     backgrounds: string[];
@@ -127,6 +212,8 @@ export interface GameData {
     announcements: AnnouncementData[];
     songMeta: SongMetaData;
     translation: TranslationData;
+    searchMeta: SearchMetaData;
+    rogueData: RogueData;
     prdOnlinePurchases: PrdOnlinePurchase[];
     catalog: {
         metadata: {
@@ -154,6 +241,8 @@ export function buildGameDataService(app: FastifyInstance) {
     const announcementsPath = path.join(__dirname, "../../../data/announcements.json");
     const songMetaPath = path.join(__dirname, "../../../data/songmeta.json");
     const translationPath = path.join(__dirname, "../../../data/translation.json");
+    const searchMetaPath = path.join(__dirname, "../../../data/search_meta.json");
+    const rogueDataPath = path.join(__dirname, "../../../data/rogue.json");
     const prdOnlinePurchasesPath = path.join(__dirname, "../../../data/prdonline_purchases.json");
 
     const iosCatalogPath = path.join(__dirname, "../../../data/catalog/ios/catalog.json");
@@ -172,6 +261,10 @@ export function buildGameDataService(app: FastifyInstance) {
         announcements: JSON.parse(readFileSync(announcementsPath, "utf8")),
         songMeta: JSON.parse(readFileSync(songMetaPath, "utf8")),
         translation: JSON.parse(readFileSync(translationPath, "utf8")),
+        searchMeta: existsSync(searchMetaPath)
+            ? JSON.parse(readFileSync(searchMetaPath, "utf8"))
+            : { album: {}, song: {} },
+        rogueData: JSON.parse(readFileSync(rogueDataPath, "utf8")),
         prdOnlinePurchases: JSON.parse(readFileSync(prdOnlinePurchasesPath, "utf8")),
         catalog: {
             metadata: JSON.parse(readFileSync(path.join(__dirname, "../../../data/catalog/metadata.json"), "utf8")),
@@ -233,6 +326,14 @@ export function buildGameDataService(app: FastifyInstance) {
 
         getSongMeta(): SongMetaData {
             return gameData.songMeta;
+        },
+
+        getSearchMeta(): SearchMetaData {
+            return gameData.searchMeta;
+        },
+
+        getRogueData(): RogueData {
+            return gameData.rogueData;
         },
 
         getCatalogMetadata(): { version: string } {

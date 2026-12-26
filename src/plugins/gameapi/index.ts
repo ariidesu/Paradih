@@ -8,6 +8,7 @@ import hotassetsRoutes from "./routes/hotassets";
 import prdonlineRoutes from "./routes/prdonline";
 import mailRoutes from "./routes/mail";
 import main05EventRoutes from "./routes/main05Event";
+import rogueRoutes from "./routes/rogue";
 
 const gameApiApp: FastifyPluginAsync = async (app) => {
     app.register(unauthenticatedUserRoutes, { prefix: "/user" });
@@ -19,6 +20,7 @@ const gameApiApp: FastifyPluginAsync = async (app) => {
     app.register(prdonlineRoutes, { prefix: "/server/prdonline" });
     app.register(mailRoutes, { prefix: "/server/mail" });
     app.register(main05EventRoutes, { prefix: "/server/main05_event" });
+    app.register(rogueRoutes, { prefix: "/server/rogue" });
 };
 
 export default gameApiApp;

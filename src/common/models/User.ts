@@ -81,6 +81,26 @@ const UserSchema = new Schema(
         
         prdOnline: { type: Boolean, default: false },
         prdOnlineTime: { type: Number, default: -1 },
+
+        rogue: {
+            type: new Schema(
+                {
+                    currentPlayId: { type: String },
+                    endlessUnlocked: { type: Boolean, default: false },
+                    pointBalance: { type: Number, default: 0 },
+                    storyBestScore: { type: Number, default: 0 },
+                    endlessBestScore: { type: Number, default: 0 },
+                    shopExchanges: {
+                        type: Map,
+                        of: Number,
+                        default: () => new Map(),
+                    },
+                },
+                { _id: false },
+            ),
+            required: true,
+            default: () => ({}),
+        },
     },
     { timestamps: true },
 );

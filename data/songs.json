@@ -721,6 +721,186 @@
         }
     },
     {
+        "songId": "s/glitcheduniverse",
+        "title": "Glitched Universe",
+        "bpm": "174",
+        "genre": "Color Step",
+        "composer": "Sakuzyo",
+        "illustrator": "Reku",
+        "version": {
+            "x": 5,
+            "y": 0,
+            "z": -1
+        },
+        "charts": {
+            "detected": 0,
+            "invaded": 0,
+            "massive": 0
+        }
+    },
+    {
+        "songId": "s/shadyshadysunset",
+        "title": "Shady Shady [Sunset]",
+        "bpm": "100",
+        "genre": "Neuro Hop",
+        "composer": "Sakuzyo",
+        "illustrator": "Reku",
+        "version": {
+            "x": 5,
+            "y": 0,
+            "z": -1
+        },
+        "charts": {
+            "detected": 0,
+            "invaded": 0,
+            "massive": 0
+        }
+    },
+    {
+        "songId": "s/axion",
+        "title": "AXION",
+        "bpm": "160",
+        "genre": "Chaos Fantasia",
+        "composer": "Sakuzyo",
+        "illustrator": "Jizici",
+        "version": {
+            "x": 5,
+            "y": 0,
+            "z": -1
+        },
+        "charts": {
+            "detected": 0,
+            "invaded": 0,
+            "massive": 0
+        }
+    },
+    {
+        "songId": "s/scatteredrose",
+        "title": "Scattered Rose",
+        "bpm": "180",
+        "genre": "ArtCore",
+        "composer": "Sakuzyo",
+        "illustrator": "FRoseylg",
+        "version": {
+            "x": 5,
+            "y": 0,
+            "z": -1
+        },
+        "charts": {
+            "detected": 0,
+            "invaded": 0,
+            "massive": 0
+        }
+    },
+    {
+        "songId": "s/imtheonlyone",
+        "title": "唯我独尊",
+        "bpm": "130",
+        "genre": "Rock",
+        "composer": "Sakuzyo",
+        "illustrator": "魔界の住民",
+        "version": {
+            "x": 5,
+            "y": 0,
+            "z": -1
+        },
+        "charts": {
+            "detected": 0,
+            "invaded": 0,
+            "massive": 0
+        }
+    },
+    {
+        "songId": "s/reendredalicearan",
+        "title": "Re：End of a Dream (REDALiCE & aran Remix)",
+        "bpm": "204",
+        "genre": "HARDCORE",
+        "composer": "uma vs. モリモリあつし Remixed by REDALiCE & aran",
+        "illustrator": "masiro vs. adaptor + Frothylg",
+        "version": {
+            "x": 4,
+            "y": 13,
+            "z": -1
+        },
+        "charts": {
+            "detected": 4,
+            "invaded": 10,
+            "massive": 14.7
+        }
+    },
+    {
+        "songId": "s/reenduma",
+        "title": "Re：Beyond the End of a Dream",
+        "bpm": "168",
+        "genre": "Eurobeat",
+        "composer": "uma vs. モリモリあつし Remixed by uma feat. ましろ",
+        "illustrator": "masiro vs. adaptor",
+        "version": {
+            "x": 4,
+            "y": 13,
+            "z": -1
+        },
+        "charts": {
+            "detected": 5,
+            "invaded": 11.5,
+            "massive": 15.7
+        }
+    },
+    {
+        "songId": "s/reendluca",
+        "title": "Re：End of a Dream (LucaProject Remix)",
+        "bpm": "183",
+        "genre": "Ethnic Waltz",
+        "composer": "uma vs. モリモリあつし Remixed by LucaProject",
+        "illustrator": "masiro vs. adaptor + Frothylg",
+        "version": {
+            "x": 4,
+            "y": 13,
+            "z": -1
+        },
+        "charts": {
+            "detected": 6,
+            "invaded": 12,
+            "massive": 15.7
+        }
+    },
+    {
+        "songId": "s/reendpirendora",
+        "title": "Re：End of a Dream (ぴれんどらー Re：mix)",
+        "bpm": "165-242",
+        "genre": "FullFlavor",
+        "composer": "uma vs. モリモリあつし Remixed by ぴれんどらー",
+        "illustrator": "masiro vs. adaptor + Frothylg",
+        "version": {
+            "x": 4,
+            "y": 13,
+            "z": -1
+        },
+        "charts": {
+            "detected": 7,
+            "invaded": 13,
+            "massive": 16.5
+        }
+    },
+    {
+        "songId": "s/reendgrg",
+        "title": "Re：End of a Dream (GRG REMIX)",
+        "bpm": "216",
+        "genre": "HARD RENAISSANCE",
+        "composer": "uma vs. モリモリあつし Remixed by ガリガリさむし",
+        "illustrator": "未早",
+        "version": {
+            "x": 4,
+            "y": 13,
+            "z": -1
+        },
+        "charts": {
+            "detected": 8,
+            "invaded": 13.9,
+            "massive": 16.8
+        }
+    },
+    {
         "songId": "s/beyondthetimeline",
         "title": "タイムラインの向こう",
         "bpm": "173",
@@ -1430,7 +1610,7 @@
     {
         "songId": "s/glassage",
         "title": "Glassage",
-        "bpm": "168",
+        "bpm": "174",
         "genre": "Artcore",
         "composer": "7mai",
         "illustrator": "C4Cat",
@@ -6350,6 +6530,60 @@
         }
     },
     {
+        "songId": "s/lnguistics",
+        "title": "ln(guis·tics)",
+        "bpm": "175",
+        "genre": "Game Music",
+        "composer": "Sephid",
+        "illustrator": "AlexDunk",
+        "version": {
+            "x": 4,
+            "y": 12,
+            "z": 1
+        },
+        "charts": {
+            "detected": 5,
+            "invaded": 11.5,
+            "massive": 15.6
+        }
+    },
+    {
+        "songId": "s/remnath",
+        "title": "Remnath",
+        "bpm": "187",
+        "genre": "Game Music",
+        "composer": "ぺのれり",
+        "illustrator": "AlexDunk",
+        "version": {
+            "x": 4,
+            "y": 12,
+            "z": 1
+        },
+        "charts": {
+            "detected": 5,
+            "invaded": 12.5,
+            "massive": 15.8
+        }
+    },
+    {
+        "songId": "s/brainpower2025",
+        "title": "Brain Power (2k25 REMIX)",
+        "bpm": "180",
+        "genre": "Neon Flux",
+        "composer": "NOMA",
+        "illustrator": "榎宮祐 / Issei Yoshida",
+        "version": {
+            "x": 5,
+            "y": 0,
+            "z": -1
+        },
+        "charts": {
+            "detected": 0,
+            "invaded": 0,
+            "massive": 0
+        }
+    },
+    {
         "songId": "s/subterraneanblastoff",
         "title": "Subterranean Blastoff",
         "bpm": "195",
@@ -7004,6 +7238,78 @@
         }
     },
     {
+        "songId": "s/forcedimension",
+        "title": "Force Dimension",
+        "bpm": "145",
+        "genre": "Psychedelic Trance",
+        "composer": "LV.4",
+        "illustrator": "U11",
+        "version": {
+            "x": 5,
+            "y": 0,
+            "z": -1
+        },
+        "charts": {
+            "detected": 0,
+            "invaded": 0,
+            "massive": 0
+        }
+    },
+    {
+        "songId": "s/reincarnate",
+        "title": "Reincarnate",
+        "bpm": "160",
+        "genre": "Techcore / Trap",
+        "composer": "rejection",
+        "illustrator": "爻绎",
+        "version": {
+            "x": 5,
+            "y": 0,
+            "z": -1
+        },
+        "charts": {
+            "detected": 0,
+            "invaded": 0,
+            "massive": 0
+        }
+    },
+    {
+        "songId": "s/akhirah",
+        "title": "Akhirah",
+        "bpm": "145-135",
+        "genre": "Dubstep / Trap",
+        "composer": "ZxNX",
+        "illustrator": "玛啾",
+        "version": {
+            "x": 5,
+            "y": 0,
+            "z": -1
+        },
+        "charts": {
+            "detected": 0,
+            "invaded": 0,
+            "massive": 0
+        }
+    },
+    {
+        "songId": "s/microcosmicevolution",
+        "title": "Microcosmic Evolution",
+        "bpm": "180",
+        "genre": "Psycore",
+        "composer": "polysha + daph",
+        "illustrator": "恐鸟鸣泣之时",
+        "version": {
+            "x": 5,
+            "y": 0,
+            "z": -1
+        },
+        "charts": {
+            "detected": 0,
+            "invaded": 0,
+            "massive": 0
+        }
+    },
+    {
         "songId": "s/classmemories",
         "title": "Class Memories",
         "bpm": "145",
@@ -7236,6 +7542,24 @@
             "detected": 4,
             "invaded": 8,
             "massive": 14
+        }
+    },
+    {
+        "songId": "s/goodlife",
+        "title": "Good Life",
+        "bpm": "130",
+        "genre": "Electro House",
+        "composer": "litmus*",
+        "illustrator": "kazari",
+        "version": {
+            "x": 5,
+            "y": 0,
+            "z": -1
+        },
+        "charts": {
+            "detected": 0,
+            "invaded": 0,
+            "massive": 0
         }
     },
     {
@@ -7620,6 +7944,24 @@
         }
     },
     {
+        "songId": "s/matchsticksandcurtain",
+        "title": "燐寸と緞帳",
+        "bpm": "152",
+        "genre": "soirée",
+        "composer": "Juka_Box feat. 綜花",
+        "illustrator": "Juka_Box",
+        "version": {
+            "x": 5,
+            "y": 0,
+            "z": -1
+        },
+        "charts": {
+            "detected": 0,
+            "invaded": 0,
+            "massive": 0
+        }
+    },
+    {
         "songId": "s/cosmicrailroad",
         "title": "CO5M1C R4ILR0AD",
         "bpm": "155",
@@ -7675,7 +8017,7 @@
     },
     {
         "songId": "s/reendofadream",
-        "title": "Re: End of a Dream",
+        "title": "Re：End of a Dream",
         "bpm": "212",
         "genre": "HARD RENAISSANCE",
         "composer": "uma vs. モリモリあつし",

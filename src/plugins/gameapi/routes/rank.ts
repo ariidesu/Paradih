@@ -53,39 +53,17 @@ const rankRoutes: FastifyPluginAsync = async (app) => {
                 return { status: "failed", code: "USER_NOT_FOUND" };
             }
 
+            const specialRanks = app.gameDataService
+                .getRanks()
+                .filter((rank) => rank.id.startsWith("special_"));
+
             return {
                 status: "ok",
-                data: [
-                    "special_megarex_02",
-                    "special_megarex_01",
-                    "special_lanota_02",
-                    "special_lanota_01",
-                    "special_finding_hoppe_02",
-                    "special_finding_hoppe_01",
-                    "special_voez_02",
-                    "special_voez_01",
-                    "special_cytus2_02",
-                    "special_cytus2_01",
-                    "special_wacca_02",
-                    "special_wacca_01",
-                    "special_megarex2_02",
-                    "special_megarex2_01",
-                ].map((id) => ({
-                    id,
-                    is_time_limited: false,
-                    until_time: 0,
-                })).concat([
-                    {
-                        id: "special_diversesystem_02",
-                        is_time_limited: true,
-                        until_time: 1792728000,
-                    },
-                    {
-                        id: "special_diversesystem_01",
-                        is_time_limited: true,
-                        until_time: 1792728000,
-                    },
-                ]),
+                data: specialRanks.map((rank) => ({
+                    id: rank.id,
+                    is_time_limited: rank.untilTime > 0,
+                    until_time: rank.untilTime,
+                })),
             };
         },
     );
@@ -402,7 +380,7 @@ const rankRoutes: FastifyPluginAsync = async (app) => {
 
             let maxClear = 0;
             for (const result of request.user.ranksResult) {
-                if (result.clearState == 2 && result.id.startsWith("common_season02_")) {
+                if (result.clearState == 2 && result.id.startsWith("common_season06_")) {
                     const suffix = Number.parseInt(result.id.split("_").pop() || "0", 10);
                     if (Number.isFinite(suffix)) {
                         maxClear = Math.max(maxClear, suffix);

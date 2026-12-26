@@ -31,10 +31,10 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
             return {
                 status: "OK",
 
-                api_min_ver: 97,
+                api_min_ver: 101,
                 first_login: !request.user.hasSetUsername,
                 last_device_id: (request.headers["x-device-id"] as string) || "",
-                latest_ver: 97,
+                latest_ver: 101,
 
                 battle_token: battleToken,
                 web_token: "",
@@ -819,7 +819,21 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
                 await app.userService.setHasReadOwnedItem(request.user, actualStyleType, item.style_id);
             }
 
-            return { status: "OK" };
+            return {
+                status: "OK",
+                data: {
+                    title: request.user.owned.titles.map((item) => ({
+                        get_time: Math.floor(item.acquiredAt.getTime() / 1000),
+                        id: item.id,
+                        is_new: item.new,
+                    })),
+                    background: request.user.owned.backgrounds.map((item) => ({
+                        get_time: Math.floor(item.acquiredAt.getTime() / 1000),
+                        id: item.id,
+                        is_new: item.new,
+                    })),
+                },
+            };
         }
     )
 };
