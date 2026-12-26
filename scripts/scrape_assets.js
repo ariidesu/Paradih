@@ -24,6 +24,39 @@ async function download(url, outPath) {
     await streamPipeline(response.body, fs.createWriteStream(outPath));
 }
 
+function mergeHotfixTitleTexts(translationData, outPath) {
+    if (!translationData || typeof translationData !== "object" || !fs.existsSync(outPath)) {
+        return;
+    }
+    const langs = new Set(["en", "zh", "tc", "jp"]);
+    const titles = JSON.parse(fs.readFileSync(outPath, "utf-8"));
+    let updated = 0;
+    for (const [lang, entries] of Object.entries(translationData)) {
+        if (!langs.has(lang) || !entries || typeof entries !== "object") continue;
+        for (const [key, value] of Object.entries(entries)) {
+            if (typeof value !== "string" || !value.trim()) continue;
+            let tid = null;
+            let field = null;
+            if (key.startsWith("achv_title__")) {
+                tid = key.slice("achv_title__".length);
+                field = "text";
+            } else if (key.startsWith("achv_title_way__")) {
+                tid = key.slice("achv_title_way__".length);
+                field = "way";
+            }
+            if (!tid || !field) continue;
+            titles[tid] = titles[tid] || {};
+            titles[tid][field] = titles[tid][field] || {};
+            titles[tid][field][lang] = value.trim();
+            updated++;
+        }
+    }
+    if (updated > 0) {
+        fs.writeFileSync(outPath, JSON.stringify(titles, null, 2) + "\n");
+        console.log(`Merged ${updated} hotfix title translations into ${outPath}`);
+    }
+}
+
 async function downloadEncryptedDataResponse(url, outPath) {
     const data = (await request(url)).data;
     const dir = outPath.split("/").slice(0, -1).join("/");
@@ -31,6 +64,7 @@ async function downloadEncryptedDataResponse(url, outPath) {
         fs.mkdirSync(dir, { recursive: true });
     }
     fs.writeFileSync(outPath, JSON.stringify(data, null, 4));
+    return data;
 }
 
 async function requestHot() {
@@ -58,10 +92,11 @@ async function requestHot() {
         );
     }
     console.log(`Downloading translation.json...`);
-    await downloadEncryptedDataResponse(
+    const translationData = await downloadEncryptedDataResponse(
         "/server/hotassets/translation",
         "../data/translation.json"
     );
+    mergeHotfixTitleTexts(translationData, "../data/title_texts.json");
     console.log(`Downloading songmeta.json...`);
     await downloadEncryptedDataResponse(
         "/server/hotassets/songmeta",

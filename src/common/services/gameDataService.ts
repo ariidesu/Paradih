@@ -201,8 +201,15 @@ export interface RogueData {
     };
 }
 
+interface TitleTextEntry {
+    text?: { en?: string; zh?: string; tc?: string; jp?: string };
+    way?: { en?: string; zh?: string; tc?: string; jp?: string };
+}
+
 export interface GameData {
     titles: string[];
+    titleTexts: Record<string, TitleTextEntry>;
+    storyLevels: Record<string, number[]>;
     backgrounds: string[];
     purchases: Record<string, PurchaseItem>;
     gears: GearData[];
@@ -232,6 +239,8 @@ export interface GameData {
 
 export function buildGameDataService(app: FastifyInstance) {
     const titlesPath = path.join(__dirname, "../../../data/titles.json");
+    const titleTextsPath = path.join(__dirname, "../../../data/title_texts.json");
+    const storyLevelsPath = path.join(__dirname, "../../../data/story_levels.json");
     const backgroundsPath = path.join(__dirname, "../../../data/backgrounds.json");
     const purchasesPath = path.join(__dirname, "../../../data/purchases.json");
     const gearsPath = path.join(__dirname, "../../../data/gears.json");
@@ -252,6 +261,10 @@ export function buildGameDataService(app: FastifyInstance) {
 
     let gameData: GameData = {
         titles: JSON.parse(readFileSync(titlesPath, "utf8")),
+        titleTexts: existsSync(titleTextsPath)
+            ? JSON.parse(readFileSync(titleTextsPath, "utf8"))
+            : {},
+        storyLevels: JSON.parse(readFileSync(storyLevelsPath, "utf8")),
         backgrounds: JSON.parse(readFileSync(backgroundsPath, "utf8")),
         purchases: JSON.parse(readFileSync(purchasesPath, "utf8")),
         gears: JSON.parse(readFileSync(gearsPath, "utf8")),
@@ -322,6 +335,27 @@ export function buildGameDataService(app: FastifyInstance) {
 
         getTranslations(): TranslationData {
             return gameData.translation;
+        },
+
+        getTitleText(id?: string | null, lang: "en" | "zh" | "tc" | "jp" = "en"): string | null {
+            if (!id) return null;
+            const entry = gameData.titleTexts[id];
+            return entry?.text?.[lang] || entry?.text?.en || null;
+        },
+
+        /**
+         * The "Lv." on the profile card. The game has no stored level: it adds up, for every story chapter in the
+         * save, how many exploration tiers (StoryMeta rewardLevels.cumsumExplore) the chapter's points have reached.
+         */
+        getPlayerLevel(saveData?: Map<string, unknown> | Record<string, unknown> | null): number {
+            const entries = saveData instanceof Map ? saveData.entries() : Object.entries(saveData ?? {});
+            let level = 0;
+            for (const [key, points] of entries) {
+                if (!key.startsWith("/storyexp/")) continue;
+                const tiers = gameData.storyLevels[key.slice("/storyexp/".length)] ?? [];
+                level += tiers.filter((tier) => tier <= Number(points)).length;
+            }
+            return level;
         },
 
         getSongMeta(): SongMetaData {

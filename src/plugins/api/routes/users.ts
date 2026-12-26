@@ -18,20 +18,37 @@ function extractActiveSkin(saveData: Map<string, any> | Record<string, any> | un
 }
 
 const usersRoutes: FastifyPluginAsync = async (app) => {
-    async function formatUser(user: UserDoc, activeSkin?: string) {
-        let skin = activeSkin;
-        if (skin === undefined) {
-            const save = await app.models.UserSave.findOne({ userId: user._id }).lean();
-            skin = extractActiveSkin(save?.data as any);
-        }
+    function formatStyle(style: { title?: string; background?: string } | null | undefined) {
+        if (!style) return style ?? null;
+        return {
+            title: style.title,
+            titleText: app.gameDataService.getTitleText(style.title),
+            background: style.background,
+        };
+    }
+
+    async function getSaveInfo(userIds: UserDoc["_id"][]) {
+        const saves = userIds.length ? await app.models.UserSave.find({ userId: { $in: userIds } }).lean() : [];
+        const byUserId = new Map(
+            saves.map((s) => [
+                String(s.userId),
+                { activeSkin: extractActiveSkin(s.data as any), level: app.gameDataService.getPlayerLevel(s.data as any) },
+            ]),
+        );
+        return (userId: UserDoc["_id"]) => byUserId.get(String(userId)) ?? { activeSkin: "para/default", level: 0 };
+    }
+
+    async function formatUser(user: UserDoc, saveInfo?: { activeSkin: string; level: number }) {
+        const { activeSkin, level } = saveInfo ?? (await getSaveInfo([user._id]))(user._id);
         return {
             _id: user._id,
             username: user.username,
             usernameCode: user.usernameCode,
             rating: user.rating,
             eco: user.eco,
-            style: user.style,
-            activeSkin: skin,
+            style: formatStyle(user.style),
+            activeSkin,
+            level,
             prdOnlineActive: isPrdOnlineActive(app, user),
             owned: user.owned,
             createdAt: user.createdAt.getTime(),
@@ -57,12 +74,7 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
                     .lean(),
             ]);
 
-            const saves = users.length
-                ? await app.models.UserSave.find({ userId: { $in: users.map((u) => u._id) } }).lean()
-                : [];
-            const skinByUserId = new Map<string, string>(
-                saves.map((s) => [String(s.userId), extractActiveSkin(s.data as any)]),
-            );
+            const saveInfo = await getSaveInfo(users.map((u) => u._id));
 
             return {
                 code: "OK",
@@ -74,8 +86,8 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
                         username: u.username,
                         usernameCode: u.usernameCode,
                         rating: u.rating,
-                        style: u.style,
-                        activeSkin: skinByUserId.get(String(u._id)) ?? "para/default",
+                        style: formatStyle(u.style),
+                        ...saveInfo(u._id),
                         prdOnlineActive: isPrdOnlineActive(app, u),
                     })),
                 },
@@ -159,17 +171,12 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
                 }
             }
 
-            const saves = users.length
-                ? await app.models.UserSave.find({ userId: { $in: users.map((u) => u._id) } }).lean()
-                : [];
-            const skinByUserId = new Map<string, string>(
-                saves.map((s) => [String(s.userId), extractActiveSkin(s.data as any)]),
-            );
+            const saveInfo = await getSaveInfo(users.map((user) => user._id));
 
             return {
                 code: "OK",
                 data: await Promise.all(
-                    users.map((user) => formatUser(user, skinByUserId.get(String(user._id)) ?? "para/default")),
+                    users.map((user) => formatUser(user, saveInfo(user._id))),
                 ),
             };
         }
