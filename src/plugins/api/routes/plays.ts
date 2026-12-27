@@ -1,4 +1,5 @@
 import { FastifyPluginAsync } from "fastify";
+import { isPrdOnlineActive, playerCards } from "../playerCards";
 
 function formatPlay(play: any) {
     return {
@@ -29,6 +30,8 @@ function normalizeChartId(chartId: string): string {
 }
 
 const playRoutes: FastifyPluginAsync = async (app) => {
+    const { formatStyle, getSaveInfo } = playerCards(app);
+
     app.get(
         "/query",
         { preHandler: app.authService.verifyApiKey },
@@ -148,10 +151,11 @@ const playRoutes: FastifyPluginAsync = async (app) => {
             const docs = (agg?.entries ?? []) as any[];
             const users = docs.length
                 ? await app.models.User.find({ _id: { $in: docs.map((d) => d.userId) } })
-                      .select("_id username usernameCode rating style")
+                      .select("_id username usernameCode rating style prdOnline prdOnlineTime")
                       .lean()
                 : [];
             const userMap = new Map<string, any>(users.map((u) => [String(u._id), u]));
+            const saveInfo = await getSaveInfo(users.map((u) => u._id));
 
             return {
                 code: "OK",
@@ -165,6 +169,8 @@ const playRoutes: FastifyPluginAsync = async (app) => {
                             username: u?.username ?? "Unknown",
                             usernameCode: u?.usernameCode ?? null,
                             userRating: u?.rating ?? 0,
+                            style: formatStyle(u?.style),
+                            ...(u && { ...saveInfo(u._id), prdOnlineActive: isPrdOnlineActive(app, u) }),
                             ...formatPlay(doc),
                         };
                     }),
