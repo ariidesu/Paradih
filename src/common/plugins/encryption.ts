@@ -68,6 +68,7 @@ export default fp<{ aesKey: Buffer }>(async (fastify, opts) => {
             } else stringPayload = payload as string;
 
             const encryptedPayload = encrypt(stringPayload, AES_KEY);
+            reply.header("content-type", "application/octet-stream");
             reply.removeHeader("content-encoding");
             reply.removeHeader("content-length");
             return encryptedPayload;

@@ -220,7 +220,7 @@ export interface RogueNodeResult {
     accepted_attempt_id: string;
     node_score: number;
     total_score_after: number;
-    score_breakdown: RogueScoreBreakdown;
+    score_breakdown: RogueScoreBreakdown | null;
     san_before_cards: number;
     san_after_cards: number;
     san_after_play: number;
@@ -1246,7 +1246,7 @@ export function buildRogueService(app: FastifyInstance) {
             }
             const run = await findUserRunOrThrow(user, body.play_id);
             if (run.runStatus !== "active" || run.activeNode !== null) {
-                throw new RogueApiError(409, "INVALID_STATE");
+                throw new RogueApiError(409, "STATE_CONFLICT");
             }
 
             const nodeMap = (run.nodeMap || []) as RogueNodeMapEntry[];
@@ -1339,7 +1339,7 @@ export function buildRogueService(app: FastifyInstance) {
                 active.node.node_id !== body.node_id ||
                 active.node_progress.phase !== "preparing"
             ) {
-                throw new RogueApiError(409, "INVALID_STATE");
+                throw new RogueApiError(409, "STATE_CONFLICT");
             }
 
             const uniqueIds = new Set(body.card_instance_ids);
@@ -2051,21 +2051,7 @@ export function buildRogueService(app: FastifyInstance) {
                 contribMult.set(instId, myMult);
             }
 
-            // Evaluate passive buff_golden_log vs on_play_start buff_normal_log
-            const hasGoldenLog = activeCardBuffs.some((b) => b.effect_id === "buff_golden_log");
-            const normalLogBuffs = activeCardBuffs.filter((b) => b.effect_id === "buff_normal_log");
-            const blocksSuddenDeath = activeCardBuffs.some((b) => b.effect_id === "buff_log_original");
-            if (normalLogBuffs.length >= 3 && !hasGoldenLog && !blocksSuddenDeath) {
-                const protectedSan =
-                    protectionEffects.length > 0
-                        ? Number(protectionEffects[0].params.protected_san ?? 10000)
-                        : 0;
-                const dmg = Math.max(0, currentSan - protectedSan);
-                if (dmg > 0) {
-                    applySanDelta(-dmg, normalLogBuffs[0].source_card_instance_id, "buff_normal_log");
-                }
-            }
-
+            // Note: buff_normal_log (trigger: "on_play_start") is evaluated by RogueGameplaySan on play start.
             // Build score_context
             let totalCardBase = 0;
             let totalMultDelta = 0;
@@ -2162,6 +2148,7 @@ export function buildRogueService(app: FastifyInstance) {
                 started_at: settledAt,
             };
 
+            active.node.icon_ids = [...iconIds];
             active.node_progress = {
                 node_id: active.node.node_id,
                 phase: "playing",
@@ -2204,7 +2191,7 @@ export function buildRogueService(app: FastifyInstance) {
                 !active.current_attempt ||
                 active.current_attempt.attempt_id !== body.attempt_id
             ) {
-                throw new RogueApiError(409, "INVALID_STATE");
+                throw new RogueApiError(409, "STATE_CONFLICT");
             }
 
             const snap = active.play_start_snapshot!;
@@ -2301,7 +2288,7 @@ export function buildRogueService(app: FastifyInstance) {
                 !active.play_start_snapshot ||
                 !active.card_settlement
             ) {
-                throw new RogueApiError(409, "INVALID_STATE");
+                throw new RogueApiError(409, "STATE_CONFLICT");
             }
 
             const snap = active.play_start_snapshot;
@@ -2317,7 +2304,8 @@ export function buildRogueService(app: FastifyInstance) {
                     (b) =>
                         b.effect_id === "buff_log_original" ||
                         b.effect_id === "buff_suddendeath" ||
-                        b.effect_id === "buff_corian_sweet",
+                        b.effect_id === "buff_corian_sweet" ||
+                        b.effect_id === "buff_normal_log",
                 );
             if (!hasSpecialSanRules && body.completed) {
                 const expectedDamage =
@@ -2347,8 +2335,27 @@ export function buildRogueService(app: FastifyInstance) {
             const settledAt = nowSec();
             active.current_attempt.status = "accepted";
 
-            // Failed / SAN depleted -> end run immediately
+            // Failed / SAN depleted -> end run immediately with full NodeResult for client IsAccepted check
             if (!body.completed || body.end_reason === "san_depleted" || sanAfterPlay <= 0) {
+                const failedNodeResult: RogueNodeResult = {
+                    node_id: active.node.node_id,
+                    accepted_attempt_id: active.current_attempt.attempt_id,
+                    node_score: 0,
+                    total_score_after: run.totalScore,
+                    score_breakdown: null,
+                    san_before_cards: active.card_settlement.san_before,
+                    san_after_cards: active.card_settlement.san_after,
+                    san_after_play: sanAfterPlay,
+                    server_post_play_san_delta: 0,
+                    san_after_settlement: sanAfterPlay,
+                    settled_at: settledAt,
+                    performance,
+                    protection_usage: Array.isArray(body.protection_usage) ? body.protection_usage : [],
+                    conditions: { fc: false, ad: false },
+                    card_changes: [],
+                    san_changes: [],
+                };
+                active.node_result = failedNodeResult;
                 active.node_progress = {
                     node_id: active.node.node_id,
                     phase: "closed",
@@ -2360,10 +2367,10 @@ export function buildRogueService(app: FastifyInstance) {
                 run.lastNodeResult = {
                     node_id: active.node.node_id,
                     outcome: "failed",
-                    result: null,
+                    result: failedNodeResult,
                     reward: null,
                 };
-                run.san = 0;
+                run.san = sanAfterPlay;
                 run.markModified("nodes");
                 run.markModified("lastNodeResult");
 
@@ -2611,7 +2618,7 @@ export function buildRogueService(app: FastifyInstance) {
                 active.reward.offer_id !== body.offer_id ||
                 active.reward.stage !== "choice_pending"
             ) {
-                throw new RogueApiError(409, "INVALID_STATE");
+                throw new RogueApiError(409, "STATE_CONFLICT");
             }
 
             if (body.choice === "card") {
@@ -2688,7 +2695,7 @@ export function buildRogueService(app: FastifyInstance) {
                 active.reward.offer_id !== body.offer_id ||
                 active.reward.stage !== "card_pending"
             ) {
-                throw new RogueApiError(409, "INVALID_STATE");
+                throw new RogueApiError(409, "STATE_CONFLICT");
             }
 
             const candidates = active.reward.candidate_card_ids || [];
@@ -2742,7 +2749,7 @@ export function buildRogueService(app: FastifyInstance) {
         async abandonPlay(user: UserDoc, body: { play_id?: unknown } | undefined) {
             const run = await findUserRunOrThrow(user, body?.play_id);
             if (run.runStatus !== "active") {
-                throw new RogueApiError(409, "INVALID_STATE");
+                throw new RogueApiError(409, "STATE_CONFLICT");
             }
 
             const active = run.activeNode as RogueNodeView | null;
