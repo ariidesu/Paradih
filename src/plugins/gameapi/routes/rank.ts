@@ -5,6 +5,7 @@ interface RankQueryInfo {
     clear_state: number;
     fc_ad_state: number;
     get_reward_id_list: string[];
+    is_passed: boolean | null;
     max_view_chart_count: number;
     pass_star_count: number;
     play_cost: number;
@@ -166,15 +167,33 @@ const rankRoutes: FastifyPluginAsync = async (app) => {
                 return { status: "error", msg: "Rank not found" };
             }
 
+            const ownedTitleIds = new Set(request.user!.owned.titles.map((t) => t.id));
+            const ownedBgIds = new Set(request.user!.owned.backgrounds.map((b) => b.id));
+
             const data: RankQueryInfo[] = rankIdList.map((rankId) => {
                 const result = request.user!.ranksResult.find((item) => item.id === rankId);
                 const rankData = app.gameDataService.getRankData(rankId)!;
+                const claimedSet = new Set(result?.claimedRewards ?? []);
+                for (const reward of rankData.rewards) {
+                    if (
+                        reward.reward.type === "title" &&
+                        ownedTitleIds.has(String(reward.reward.value))
+                    ) {
+                        claimedSet.add(reward.id);
+                    } else if (
+                        reward.reward.type === "background" &&
+                        ownedBgIds.has(String(reward.reward.value))
+                    ) {
+                        claimedSet.add(reward.id);
+                    }
+                }
 
                 return {
                     id: rankId,
                     clear_state: result?.clearState ?? 0,
                     fc_ad_state: result?.fcAdState ?? 0,
-                    get_reward_id_list: result?.claimedRewards ?? [],
+                    get_reward_id_list: Array.from(claimedSet),
+                    is_passed: result?.clearState === 2 ? true : null,
                     max_view_chart_count: result?.maxViewChartCount ?? 0,
                     pass_star_count: result?.passedStars ?? 0,
                     play_cost: rankData.cost,
@@ -229,10 +248,10 @@ const rankRoutes: FastifyPluginAsync = async (app) => {
             // We will just treat the existing session as finished.
             await app.userService.setRankSession(
                 request.user,
-                newSession._id as string,
+                newSession.id,
             );
 
-            return { status: "ok", play_id: newSession._id };
+            return { status: "ok", play_id: newSession.id };
         },
     );
 
@@ -332,11 +351,17 @@ const rankRoutes: FastifyPluginAsync = async (app) => {
                     if (reward.reward.type == "dp") {
                         await app.userService.addEconomy(request.user, "dp", reward.reward.value as number);
                     } else if (reward.reward.type == "title") {
-                        await app.userService.addOwnedItem(request.user, "titles", reward.reward.value as string);
-                        gotNewStyle = true;
+                        const alreadyOwned = request.user.owned.titles.some((t) => t.id === reward.reward.value);
+                        if (!alreadyOwned) {
+                            await app.userService.addOwnedItem(request.user, "titles", reward.reward.value as string);
+                            gotNewStyle = true;
+                        }
                     } else if (reward.reward.type == "background") {
-                        await app.userService.addOwnedItem(request.user, "backgrounds", reward.reward.value as string);
-                        gotNewStyle = true;
+                        const alreadyOwned = request.user.owned.backgrounds.some((b) => b.id === reward.reward.value);
+                        if (!alreadyOwned) {
+                            await app.userService.addOwnedItem(request.user, "backgrounds", reward.reward.value as string);
+                            gotNewStyle = true;
+                        }
                     }
                 } catch (_) {}
             }
