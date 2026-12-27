@@ -80,7 +80,7 @@ const unauthenticatedUserRoutes: FastifyPluginAsync = async (app) => {
             }
 
             const authToken = app.authService.issueAuthToken(
-                user._id as string,
+                user.id,
                 user.email,
             );
             return {
@@ -104,7 +104,7 @@ const unauthenticatedUserRoutes: FastifyPluginAsync = async (app) => {
                 return { status: "failed", code: "EMAIL_OR_PASSWORD_MISMATCH" };
             }
 
-            const authToken = app.authService.issueAuthToken(user._id as string, email);
+            const authToken = app.authService.issueAuthToken(user.id, email);
             return { status: "success", code: "OK", data: { authToken } };
         }
     );
@@ -140,7 +140,7 @@ const unauthenticatedUserRoutes: FastifyPluginAsync = async (app) => {
                 return { status: "failed", code: "USER_NOT_FOUND" };
             }
 
-            const authToken = app.authService.issueAuthToken(user._id as string, email);
+            const authToken = app.authService.issueAuthToken(user.id, email);
             return { status: "success", code: "OK", data: { authToken } };
         }
     );
@@ -155,7 +155,7 @@ const unauthenticatedUserRoutes: FastifyPluginAsync = async (app) => {
                 return { status: "failed", code: "USER_NOT_FOUND" };
             }
 
-            const authToken = app.authService.issueAuthToken(request.user._id as string, request.user.email);
+            const authToken = app.authService.issueAuthToken(request.user.id, request.user.email);
             return { status: "success", code: "OK", data: { authToken } };
         }
     );

@@ -27,7 +27,7 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
                 return { status: "failed", code: "USER_NOT_FOUND" };
             }
 
-            const battleToken = await app.authService.issueBattleToken(request.user._id as string, request.user.email)
+            const battleToken = await app.authService.issueBattleToken(request.user.id, request.user.email)
             return {
                 status: "OK",
 

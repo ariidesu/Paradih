@@ -38,7 +38,7 @@ export function buildRankPlayService(app: FastifyInstance) {
 
             await RankPlay.findByIdAndUpdate(user.currentRankSession, {
                 $inc: { score: playResult.score },
-                $addToSet: { resultIds: playResult._id },
+                $addToSet: { resultIds: playResult.id },
             });
         },
     };

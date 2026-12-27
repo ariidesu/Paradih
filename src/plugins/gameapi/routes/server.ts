@@ -33,7 +33,8 @@ interface UploadResultRequest {
 }
 
 const serverRoutes: FastifyPluginAsync = async (app) => {
-    app.get("/check", async (request, reply) => {
+    app.get("/check", async (_request, reply) => {
+        reply.code(204);
         return;
     });
 
@@ -115,7 +116,7 @@ const serverRoutes: FastifyPluginAsync = async (app) => {
             return {
                 status: "OK",
 
-                result_id: newResultEntry._id,
+                result_id: newResultEntry.id,
                 play_statistic: {
                     decrypted: stats.totalDecrypted,
                     received: stats.totalReceived,

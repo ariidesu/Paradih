@@ -58,7 +58,7 @@ const battleWs: FastifyPluginAsync = async (app) => {
                     }
 
                     if (!initialized) {
-                        const playerId = String(request.user!._id);
+                        const playerId = request.user!.id;
                         const userSave = (await app.userSaveService.getSave(request.user!)).data;
                         if (socket.readyState !== 1) return;
                         const activeCharacter = (userSave.get("/dict/currentCharacter") as string) ?? "para";
