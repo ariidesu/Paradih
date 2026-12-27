@@ -79,8 +79,7 @@ export function buildMailService(app: FastifyInstance) {
                 }
             }
 
-            const mails = await this.getMails(user);
-            return mails.filter((mail) => !this.hasReadMail(user, mail.id));
+            return await this.getMails(user);
         },
 
         async claimMail(user: UserDoc, mailId: string): Promise<void> {
@@ -141,7 +140,7 @@ export function buildMailService(app: FastifyInstance) {
                     "The Key",
                     "Please save it properly.",
                     false,
-                    [(user._id as any).toString()],
+                    [user.id],
                     new Date(Date.now() + 999999999),
                     [{ type: "background", count: 1, id: "BGEverlastingRain" }],
                     []
