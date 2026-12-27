@@ -15,6 +15,11 @@
             "detected": 1,
             "invaded": 6,
             "massive": 10.5
+        },
+        "charters": {
+            "detected": "AxEradaS",
+            "invaded": "AxEradaS",
+            "massive": "AxEradaS"
         }
     },
     {
@@ -33,6 +38,11 @@
             "detected": 3,
             "invaded": 8,
             "massive": 12
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -51,6 +61,11 @@
             "detected": 4,
             "invaded": 9,
             "massive": 13.3
+        },
+        "charters": {
+            "detected": "AxEradaS",
+            "invaded": "AxEradaS",
+            "massive": "AxEradaS"
         }
     },
     {
@@ -69,6 +84,11 @@
             "detected": 5,
             "invaded": 10.5,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -87,6 +107,11 @@
             "detected": 2,
             "invaded": 9.5,
             "massive": 13.9
+        },
+        "charters": {
+            "detected": "SR::void",
+            "invaded": "SR::void",
+            "massive": "SR::void"
         }
     },
     {
@@ -105,6 +130,11 @@
             "detected": 2,
             "invaded": 9,
             "massive": 13.5
+        },
+        "charters": {
+            "detected": "3rd Revision",
+            "invaded": "3rd Revision",
+            "massive": "3rd Revision"
         }
     },
     {
@@ -123,6 +153,11 @@
             "detected": 3,
             "invaded": 8,
             "massive": 12
+        },
+        "charters": {
+            "detected": "AX -il est temps-",
+            "invaded": "AX -il est temps-",
+            "massive": "AX -il est temps-"
         }
     },
     {
@@ -141,6 +176,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "AX -la bataille-",
+            "invaded": "AX -la bataille-",
+            "massive": "AX -la bataille-"
         }
     },
     {
@@ -159,6 +199,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 16
+        },
+        "charters": {
+            "detected": "3NDrez",
+            "invaded": "3NDrez",
+            "massive": "3NDrez"
         }
     },
     {
@@ -177,6 +222,11 @@
             "detected": 5,
             "invaded": 10,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -195,6 +245,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.9
+        },
+        "charters": {
+            "detected": "Kretz",
+            "invaded": "Kretz",
+            "massive": "Kretz"
         }
     },
     {
@@ -213,6 +268,11 @@
             "detected": 4,
             "invaded": 11,
             "massive": 15.1
+        },
+        "charters": {
+            "detected": "再瞬【無】",
+            "invaded": "再瞬【散】",
+            "massive": "再瞬【零】"
         }
     },
     {
@@ -231,6 +291,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "Kretz vs. SR"
         }
     },
     {
@@ -249,6 +314,11 @@
             "detected": 4,
             "invaded": 11.5,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "[onil]",
+            "invaded": "[onil]",
+            "massive": "[onil] (SR Edit)"
         }
     },
     {
@@ -267,6 +337,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 16.1
+        },
+        "charters": {
+            "detected": "[AЯΞXA]",
+            "invaded": "[AЯΞXA]",
+            "massive": "[AЯΞXA]"
         }
     },
     {
@@ -285,6 +360,11 @@
             "detected": 5,
             "invaded": 9.5,
             "massive": 13.5
+        },
+        "charters": {
+            "detected": "Final Survivor",
+            "invaded": "Paradox World",
+            "massive": "Virtual Souls"
         }
     },
     {
@@ -303,6 +383,11 @@
             "detected": 1,
             "invaded": 7,
             "massive": 13
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -321,6 +406,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.7
+        },
+        "charters": {
+            "detected": "AX ～降灰に遭う～",
+            "invaded": "AX ～降灰に遭う～",
+            "massive": "AX ～降灰に遭う～"
         }
     },
     {
@@ -339,6 +429,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 15
+        },
+        "charters": {
+            "detected": "AX ～最果の祈り～",
+            "invaded": "AX ～最果の祈り～",
+            "massive": "AX ～最果の祈り～"
         }
     },
     {
@@ -357,6 +452,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "sFectrum",
+            "invaded": "sFectrum",
+            "massive": "sFectrum"
         }
     },
     {
@@ -375,6 +475,11 @@
             "detected": 4,
             "invaded": 11,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "ScendRez [木]",
+            "invaded": "ScendRez [林]",
+            "massive": "ScendRez [森]"
         }
     },
     {
@@ -393,6 +498,11 @@
             "detected": 6,
             "invaded": 13,
             "massive": 16.7
+        },
+        "charters": {
+            "detected": "DENGEKI AKUMA [α]",
+            "invaded": "DENGEKI AKUMA [β]",
+            "massive": "DENGEKI AKUMA [γ]"
         }
     },
     {
@@ -411,6 +521,11 @@
             "detected": 5,
             "invaded": 13.7,
             "massive": 16.9
+        },
+        "charters": {
+            "detected": "DENGEKI AKUMA [α]",
+            "invaded": "DENGEKI AKUMA [β]",
+            "massive": "DENGEKI AKUMA [γ]"
         }
     },
     {
@@ -429,6 +544,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 14.4
+        },
+        "charters": {
+            "detected": "真理回响",
+            "invaded": "真理回响",
+            "massive": "真理回响"
         }
     },
     {
@@ -447,6 +567,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.6
+        },
+        "charters": {
+            "detected": "AX -Past of the Tower-",
+            "invaded": "AX -Past of the Tower-",
+            "massive": "AX -Past of the Tower-"
         }
     },
     {
@@ -465,6 +590,11 @@
             "detected": 3,
             "invaded": 8,
             "massive": 15.2
+        },
+        "charters": {
+            "detected": "凛源 - Ίρις -",
+            "invaded": "凛源 - Ίρις -",
+            "massive": "凛源 - Ίρις -"
         }
     },
     {
@@ -483,6 +613,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "4th Descension",
+            "invaded": "4th Descension",
+            "massive": "4th Descension"
         }
     },
     {
@@ -501,6 +636,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "DENGEKI AKUMA*AWAKEN",
+            "invaded": "DENGEKI AKUMA*AWAKEN",
+            "massive": "DENGEKI AKUMA*AWAKEN"
         }
     },
     {
@@ -519,6 +659,11 @@
             "detected": 7,
             "invaded": 13.9,
             "massive": 16.9
+        },
+        "charters": {
+            "detected": "▲ Observation I :: Dissonance ▲",
+            "invaded": "▲ Observation II :: Disturbance ▲",
+            "massive": "▲ Observation III :: Deliverance ▲"
         }
     },
     {
@@ -537,6 +682,11 @@
             "detected": 9,
             "invaded": 14.7,
             "massive": 17.4
+        },
+        "charters": {
+            "detected": "▼ CREATION :: The Besieged ▼",
+            "invaded": "▼ CREATION :: The Bewitched ▼",
+            "massive": "▼ CREATION :: The Betrayed ▼"
         }
     },
     {
@@ -555,6 +705,11 @@
             "detected": 1,
             "invaded": 7,
             "massive": 13.2
+        },
+        "charters": {
+            "detected": "Last Nocturne",
+            "invaded": "Last Nocturne",
+            "massive": "Last Nocturne"
         }
     },
     {
@@ -573,6 +728,11 @@
             "detected": 2,
             "invaded": 8,
             "massive": 13.6
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -591,6 +751,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -609,6 +774,11 @@
             "detected": 5,
             "invaded": 12.5,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "AXERA",
+            "invaded": "AXERA",
+            "massive": "AXERA"
         }
     },
     {
@@ -627,6 +797,11 @@
             "detected": 3,
             "invaded": 10.5,
             "massive": 14.3
+        },
+        "charters": {
+            "detected": "mitanashi",
+            "invaded": "mitanashi",
+            "massive": "mitanashi"
         }
     },
     {
@@ -645,6 +820,11 @@
             "detected": 4,
             "invaded": 11,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "NEO: SILEARY",
+            "invaded": "NEO: SILEARY",
+            "massive": "NEO: SILEARY"
         }
     },
     {
@@ -663,6 +843,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "LINO THE MINER",
+            "invaded": "LINO THE MINER",
+            "massive": "LINO THE MINER"
         }
     },
     {
@@ -681,6 +866,11 @@
             "detected": 5,
             "invaded": 12.5,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "Sudden Reversal",
+            "invaded": "Sudden Reversal",
+            "massive": "Sudden Reversal"
         }
     },
     {
@@ -699,6 +889,11 @@
             "detected": 6,
             "invaded": 13.5,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "A'qserA as \"Don Quijote\"",
+            "invaded": "A'qserA as \"Don Quijote\"",
+            "massive": "A'qserA as \"Don Quijote\""
         }
     },
     {
@@ -718,6 +913,12 @@
             "invaded": 14,
             "massive": 16.7,
             "reboot": 17.1
+        },
+        "charters": {
+            "detected": "THE GIANT MACHINE",
+            "invaded": "THE GIANT MACHINE \"MTNS-1441\"",
+            "massive": "MECHANIST 77-7 \"DENGEKI armored vs. Alter-X\"",
+            "reboot": "ENF-90"
         }
     },
     {
@@ -736,6 +937,12 @@
             "detected": 0,
             "invaded": 0,
             "massive": 0
+        },
+        "charters": {
+            "detected": "???",
+            "invaded": "???",
+            "massive": "???",
+            "reboot": "???"
         }
     },
     {
@@ -754,6 +961,11 @@
             "detected": 0,
             "invaded": 0,
             "massive": 0
+        },
+        "charters": {
+            "detected": "???",
+            "invaded": "???",
+            "massive": "???"
         }
     },
     {
@@ -772,6 +984,11 @@
             "detected": 0,
             "invaded": 0,
             "massive": 0
+        },
+        "charters": {
+            "detected": "???",
+            "invaded": "???",
+            "massive": "???"
         }
     },
     {
@@ -790,6 +1007,11 @@
             "detected": 0,
             "invaded": 0,
             "massive": 0
+        },
+        "charters": {
+            "detected": "???",
+            "invaded": "???",
+            "massive": "???"
         }
     },
     {
@@ -808,6 +1030,11 @@
             "detected": 0,
             "invaded": 0,
             "massive": 0
+        },
+        "charters": {
+            "detected": "???",
+            "invaded": "???",
+            "massive": "???"
         }
     },
     {
@@ -826,6 +1053,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.7
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -844,6 +1076,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "AXERA -edge of dreamscape-",
+            "invaded": "AXERA -edge of dreamscape-",
+            "massive": "AXERA -edge of dreamscape-"
         }
     },
     {
@@ -862,6 +1099,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "Sileary：Travels in a Dream",
+            "invaded": "Sileary：Travels in a Dream",
+            "massive": "Sileary：Travels in a Dream"
         }
     },
     {
@@ -880,6 +1122,11 @@
             "detected": 7,
             "invaded": 13,
             "massive": 16.5
+        },
+        "charters": {
+            "detected": "mitanashi",
+            "invaded": "lino",
+            "massive": "(Re：)no ⇅ (mix)tanashi"
         }
     },
     {
@@ -898,6 +1145,11 @@
             "detected": 8,
             "invaded": 13.9,
             "massive": 16.8
+        },
+        "charters": {
+            "detected": "Sequel：deCade after an END",
+            "invaded": "Sequel：deCade after an END",
+            "massive": "Sequel：deCade after an END"
         }
     },
     {
@@ -917,6 +1169,12 @@
             "invaded": 10.5,
             "massive": 14.2,
             "reboot": 15
+        },
+        "charters": {
+            "detected": "Sileary",
+            "invaded": "Sileary",
+            "massive": "AXERA \"Cheer up!!\"",
+            "reboot": "TangScend"
         }
     },
     {
@@ -935,6 +1193,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 14.7
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "SILEARY"
         }
     },
     {
@@ -953,6 +1216,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "THE DREAMER \"MT\"",
+            "invaded": "THE DREAMER \"AX\"",
+            "massive": "AXERA × 再瞬 vs. 観無 × mitanashi"
         }
     },
     {
@@ -971,6 +1239,11 @@
             "detected": 6,
             "invaded": 13.4,
             "massive": 16.5
+        },
+        "charters": {
+            "detected": "lino_effort=\"high\"",
+            "invaded": "lino_effort=\"xhigh\"",
+            "massive": "lino_effort=\"max\""
         }
     },
     {
@@ -989,6 +1262,11 @@
             "detected": 3,
             "invaded": 8.5,
             "massive": 14.6
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -1007,6 +1285,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 15.1
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -1025,6 +1308,11 @@
             "detected": 2,
             "invaded": 11.5,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "ScendRez",
+            "invaded": "mitanashi",
+            "massive": "SRMT -Improvisé-"
         }
     },
     {
@@ -1043,6 +1331,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 16
+        },
+        "charters": {
+            "detected": "Francesca //rev. SR",
+            "invaded": "Francesca",
+            "massive": "Francesca"
         }
     },
     {
@@ -1061,6 +1354,11 @@
             "detected": 8,
             "invaded": 13.7,
             "massive": 16.7
+        },
+        "charters": {
+            "detected": "Alter-X as \"世界への献身\"",
+            "invaded": "Alter-X as \"世界への献身\"",
+            "massive": "Alter-X as \"世界への献身\""
         }
     },
     {
@@ -1079,6 +1377,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.9
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -1097,6 +1400,11 @@
             "detected": 5,
             "invaded": 10.5,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "あめもりさえ //rev. SR",
+            "invaded": "あめもりさえ",
+            "massive": "あめもりさえ //rev. SR"
         }
     },
     {
@@ -1115,6 +1423,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "AXERA",
+            "invaded": "AXERA",
+            "massive": "AXERA"
         }
     },
     {
@@ -1133,6 +1446,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 16.1
+        },
+        "charters": {
+            "detected": "ScrewCat",
+            "invaded": "Sileary",
+            "massive": "Sileary vs ScrewCat"
         }
     },
     {
@@ -1151,6 +1469,11 @@
             "detected": 7,
             "invaded": 13.6,
             "massive": 16.6
+        },
+        "charters": {
+            "detected": "Sileary",
+            "invaded": "ScendRez",
+            "massive": "ScendRez & Sileary"
         }
     },
     {
@@ -1169,6 +1492,11 @@
             "detected": 5,
             "invaded": 10.5,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "SCREWCAT",
+            "invaded": "SCREWCAT",
+            "massive": "SCREWCAT"
         }
     },
     {
@@ -1187,6 +1515,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 16.5
+        },
+        "charters": {
+            "detected": "The Platinum -COP 2026-",
+            "invaded": "The Platinum -COP 2026-",
+            "massive": "The Platinum -COP 2026-"
         }
     },
     {
@@ -1205,6 +1538,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 16.2
+        },
+        "charters": {
+            "detected": "＊･ﾟScendRez +｡.ﾟ",
+            "invaded": "＊･ﾟScendRez +｡.ﾟ",
+            "massive": "＊･ﾟScendRez +｡.ﾟ"
         }
     },
     {
@@ -1223,6 +1561,11 @@
             "detected": 8,
             "invaded": 14,
             "massive": 16.8
+        },
+        "charters": {
+            "detected": "Alter-X as \"L'espoir, la passion et l'amour\"",
+            "invaded": "Alter-X as \"L'espoir, la passion et l'amour\"",
+            "massive": "Alter-X as \"L'espoir, la passion et l'amour\""
         }
     },
     {
@@ -1242,6 +1585,12 @@
             "invaded": 14.2,
             "massive": 16.7,
             "reboot": 17.2
+        },
+        "charters": {
+            "detected": "Nox Silva",
+            "invaded": "Nox Silva",
+            "massive": "Nox Silva",
+            "reboot": "Nox Silva"
         }
     },
     {
@@ -1260,6 +1609,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 14.3
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -1279,6 +1633,12 @@
             "invaded": 11.5,
             "massive": 14.9,
             "reboot": 15.9
+        },
+        "charters": {
+            "detected": "mitanashi",
+            "invaded": "mitanashi",
+            "massive": "mitanashi",
+            "reboot": "mitanashi \"Adieu.\""
         }
     },
     {
@@ -1297,6 +1657,11 @@
             "detected": 6,
             "invaded": 11.5,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "TangScend @Memme粉丝"
         }
     },
     {
@@ -1315,6 +1680,11 @@
             "detected": 7,
             "invaded": 13.5,
             "massive": 16.8
+        },
+        "charters": {
+            "detected": "Latency and TangScend",
+            "invaded": "Horiztar or TangScend",
+            "massive": "Latency and TangScend, please."
         }
     },
     {
@@ -1334,6 +1704,12 @@
             "invaded": 10,
             "massive": 14.5,
             "reboot": 15.4
+        },
+        "charters": {
+            "detected": "Sileary",
+            "invaded": "Sileary",
+            "massive": "Sileary",
+            "reboot": "PANDA×PENGUiN"
         }
     },
     {
@@ -1352,6 +1728,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "TangScend @Memme粉丝",
+            "invaded": "TangScend @Memme粉丝",
+            "massive": "凛时工"
         }
     },
     {
@@ -1370,6 +1751,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "团身旋猫 (ScrewCat)",
+            "invaded": "团身旋猫 (ScrewCat)",
+            "massive": "团身旋猫 (ScrewCat)"
         }
     },
     {
@@ -1388,6 +1774,11 @@
             "detected": 7,
             "invaded": 13.8,
             "massive": 16.6
+        },
+        "charters": {
+            "detected": "AXERA -OVERLiGHTSPEED-",
+            "invaded": "AXERA -OVERLiGHTSPEED-",
+            "massive": "AXERA -OVERLiGHTSPEED-"
         }
     },
     {
@@ -1406,6 +1797,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "'+ Re:Identified +'",
+            "invaded": "'+ Re:Identified +'",
+            "massive": "'+ Re:Identified +'"
         }
     },
     {
@@ -1424,6 +1820,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "SILEARY∴HEARTWINGE",
+            "invaded": "SILEARY∴HEARTWINGE",
+            "massive": "SILEARY∴HEARTWINGE"
         }
     },
     {
@@ -1442,6 +1843,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "再瞬【灯】",
+            "invaded": "再瞬【灯】",
+            "massive": "再瞬【灯】"
         }
     },
     {
@@ -1460,6 +1866,11 @@
             "detected": 7,
             "invaded": 13,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -1478,6 +1889,11 @@
             "detected": 8,
             "invaded": 13.9,
             "massive": 16.8
+        },
+        "charters": {
+            "detected": "影戾森雷",
+            "invaded": "影戾森雷",
+            "massive": "影戾森雷"
         }
     },
     {
@@ -1496,6 +1912,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 14.3
+        },
+        "charters": {
+            "detected": "rv[Pray]sic",
+            "invaded": "rv[Pray]sic",
+            "massive": "rv[Pray]sic"
         }
     },
     {
@@ -1514,6 +1935,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 14.2
+        },
+        "charters": {
+            "detected": "凛源",
+            "invaded": "凛源",
+            "massive": "凛源"
         }
     },
     {
@@ -1532,6 +1958,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "TangScend in the Rain",
+            "invaded": "TangScend in the Rain",
+            "massive": "TangScend in the Rain"
         }
     },
     {
@@ -1550,6 +1981,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "axera [doppel]",
+            "invaded": "axera [doppel]",
+            "massive": "axera [doppel]"
         }
     },
     {
@@ -1569,6 +2005,12 @@
             "invaded": 13.4,
             "massive": 16.7,
             "reboot": 15.8
+        },
+        "charters": {
+            "detected": "TangScend [Mechanē]",
+            "invaded": "TangScend [Mechanē]",
+            "massive": "TangScend [Mechanē]",
+            "reboot": "[A faraway shadow.]"
         }
     },
     {
@@ -1587,6 +2029,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.7
+        },
+        "charters": {
+            "detected": "TPRT Wen",
+            "invaded": "TPRT Wen",
+            "massive": "TPRT Wen+SR"
         }
     },
     {
@@ -1605,6 +2052,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "明日+SR",
+            "invaded": "明日",
+            "massive": "明日+SR"
         }
     },
     {
@@ -1623,6 +2075,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "AXERA",
+            "invaded": "AXERA",
+            "massive": "AXERA"
         }
     },
     {
@@ -1641,6 +2098,11 @@
             "detected": 6,
             "invaded": 11,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "夜の隙間(A)",
+            "invaded": "夜の隙間(A)",
+            "massive": "夜の隙間(A) //rev. SR"
         }
     },
     {
@@ -1659,6 +2121,11 @@
             "detected": 7,
             "invaded": 13.9,
             "massive": 16.2
+        },
+        "charters": {
+            "detected": "AuRousKiNN feat. Sileary //rev. SR",
+            "invaded": "Sileary",
+            "massive": "AuRousKiNN feat. Sileary //rev. SR"
         }
     },
     {
@@ -1677,6 +2144,11 @@
             "detected": 3,
             "invaded": 8.5,
             "massive": 12.5
+        },
+        "charters": {
+            "detected": "RvPloysic",
+            "invaded": "RvPloysic",
+            "massive": "RvPloysic"
         }
     },
     {
@@ -1695,6 +2167,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 14.9
+        },
+        "charters": {
+            "detected": "RAIGEKI AKUMA -Kälte-",
+            "invaded": "RAIGEKI AKUMA -Kälte-",
+            "massive": "RAIGEKI AKUMA -Kälte-"
         }
     },
     {
@@ -1713,6 +2190,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "観無「天球儀」",
+            "invaded": "観無「天球儀」",
+            "massive": "観無「天球儀」"
         }
     },
     {
@@ -1731,6 +2213,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "凛源 - Fimbulvetr -",
+            "invaded": "凛源 - Fimbulvetr -",
+            "massive": "凛源 - Fimbulvetr -"
         }
     },
     {
@@ -1749,6 +2236,11 @@
             "detected": 7,
             "invaded": 13.7,
             "massive": 16.5
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "SRAX \"White Transparency\""
         }
     },
     {
@@ -1767,6 +2259,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.7
+        },
+        "charters": {
+            "detected": "S[C204]Rez #第1世界線",
+            "invaded": "S[C204]Rez #第1世界線",
+            "massive": "S[C204]Rez #第1世界線"
         }
     },
     {
@@ -1786,6 +2283,12 @@
             "invaded": 12.5,
             "massive": 15.5,
             "reboot": 16.5
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "mitanashi",
+            "massive": "AXERA & mitanashi",
+            "reboot": "凛源"
         }
     },
     {
@@ -1804,6 +2307,11 @@
             "detected": 6,
             "invaded": 13.5,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "Syarcheun vs. Rhezobar「Astral Epic」"
         }
     },
     {
@@ -1822,6 +2330,11 @@
             "detected": 7,
             "invaded": 13.6,
             "massive": 16.7
+        },
+        "charters": {
+            "detected": "AXERA",
+            "invaded": "Sileary",
+            "massive": "Sileary ♢ AXERA"
         }
     },
     {
@@ -1840,6 +2353,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "Sileary",
+            "invaded": "Sileary",
+            "massive": "lino"
         }
     },
     {
@@ -1858,6 +2376,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "Femon, lino, TangScend"
         }
     },
     {
@@ -1877,6 +2400,12 @@
             "invaded": 12,
             "massive": 15.4,
             "reboot": 16.5
+        },
+        "charters": {
+            "detected": "凛源",
+            "invaded": "凛源",
+            "massive": "凛源",
+            "reboot": "脳天DENGEKI"
         }
     },
     {
@@ -1895,6 +2424,11 @@
             "detected": 7,
             "invaded": 13.8,
             "massive": 16.7
+        },
+        "charters": {
+            "detected": "AXERA",
+            "invaded": "AXERA",
+            "massive": "SRAX \"Black Rook\""
         }
     },
     {
@@ -1913,6 +2447,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 13.8
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -1932,6 +2471,12 @@
             "invaded": 10,
             "massive": 14.7,
             "reboot": 15.7
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend",
+            "reboot": "TangScend"
         }
     },
     {
@@ -1950,6 +2495,11 @@
             "detected": 5,
             "invaded": 10.5,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "明日",
+            "invaded": "明日",
+            "massive": "明日+SR"
         }
     },
     {
@@ -1968,6 +2518,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "AXERA in nightscape",
+            "invaded": "AXERA in nightscape",
+            "massive": "AXERA in nightscape"
         }
     },
     {
@@ -1986,6 +2541,11 @@
             "detected": 7,
             "invaded": 13.6,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "3.R.E.Z.",
+            "invaded": "3.R.E.Z.",
+            "massive": "3.R.E.Z."
         }
     },
     {
@@ -2004,6 +2564,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.9
+        },
+        "charters": {
+            "detected": "ScrewCat love MilK!",
+            "invaded": "ScrewCat love MilK!",
+            "massive": "ScrewCat love MilK!"
         }
     },
     {
@@ -2022,6 +2587,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "AXERA（10倍濃縮ミルク味）",
+            "invaded": "AXERA（10倍濃縮ミルク味）",
+            "massive": "AXERA（10倍濃縮ミルク味）"
         }
     },
     {
@@ -2040,6 +2610,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "Lactea ScendWhite",
+            "invaded": "Lactea ScendRez",
+            "massive": "Lactea ScendWhite"
         }
     },
     {
@@ -2058,6 +2633,11 @@
             "detected": 7,
             "invaded": 13.4,
             "massive": 16.5
+        },
+        "charters": {
+            "detected": "TPRT Wen",
+            "invaded": "TPRT Wen",
+            "massive": "TPRT Wen+SR"
         }
     },
     {
@@ -2076,6 +2656,11 @@
             "detected": 2,
             "invaded": 7,
             "massive": 13.8
+        },
+        "charters": {
+            "detected": "AXERA \"ONCE UPON A TIME.\"",
+            "invaded": "AXERA \"ONCE UPON A TIME.\"",
+            "massive": "AXERA \"ONCE UPON A TIME.\""
         }
     },
     {
@@ -2094,6 +2679,11 @@
             "detected": 3,
             "invaded": 11,
             "massive": 14.9
+        },
+        "charters": {
+            "detected": "LN",
+            "invaded": "LN",
+            "massive": "LN"
         }
     },
     {
@@ -2112,6 +2702,11 @@
             "detected": 4,
             "invaded": 12,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "SR via 9538 non-divisible cases",
+            "invaded": "SR via 9538 non-divisible cases",
+            "massive": "SR via 9538 non-divisible cases"
         }
     },
     {
@@ -2130,6 +2725,11 @@
             "detected": 5,
             "invaded": 10.5,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "that moment...",
+            "invaded": "that moment...",
+            "massive": "that moment..."
         }
     },
     {
@@ -2148,6 +2748,11 @@
             "detected": 6,
             "invaded": 13.2,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "LN",
+            "invaded": "LN",
+            "massive": "KATA[S]T[R]OPHE"
         }
     },
     {
@@ -2166,6 +2771,11 @@
             "detected": 4,
             "invaded": 9.5,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -2184,6 +2794,11 @@
             "detected": 5,
             "invaded": 10,
             "massive": 15.2
+        },
+        "charters": {
+            "detected": "KLEarth",
+            "invaded": "KLEarth",
+            "massive": "KLEarth『HARDCORE LiVE』"
         }
     },
     {
@@ -2202,6 +2817,11 @@
             "detected": 5,
             "invaded": 12.5,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "AxEradaS",
+            "massive": "SRAX"
         }
     },
     {
@@ -2220,6 +2840,11 @@
             "detected": 6,
             "invaded": 13,
             "massive": 16.2
+        },
+        "charters": {
+            "detected": "So Scend",
+            "invaded": "So Scend",
+            "massive": "So Scend"
         }
     },
     {
@@ -2238,6 +2863,11 @@
             "detected": 7,
             "invaded": 13.9,
             "massive": 16.8
+        },
+        "charters": {
+            "detected": "Sileary ↑LEVEL UP↑",
+            "invaded": "Sileary☆↑↑LEVEL UP↑↑",
+            "massive": "Sileary☆↑↑↑LEVEL UP↑↑↑"
         }
     },
     {
@@ -2256,6 +2886,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.7
+        },
+        "charters": {
+            "detected": "RvPloysic",
+            "invaded": "RvPloysic",
+            "massive": "RvPloysic"
         }
     },
     {
@@ -2274,6 +2909,11 @@
             "detected": 4,
             "invaded": 11.5,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -2292,6 +2932,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "Kretz",
+            "invaded": "lino",
+            "massive": "Kretz & lino"
         }
     },
     {
@@ -2310,6 +2955,11 @@
             "detected": 6,
             "invaded": 13.3,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "BLAZING★LINO",
+            "invaded": "BLAZING★LINO",
+            "massive": "BLAZING★LINO"
         }
     },
     {
@@ -2328,6 +2978,11 @@
             "detected": 7,
             "invaded": 13.7,
             "massive": 16.6
+        },
+        "charters": {
+            "detected": "M.T.N.S. -RAVE! GROOVE!!! SURVIVE!!!!!-",
+            "invaded": "M.T.N.S. -RAVE! GROOVE!!! SURVIVE!!!!!-",
+            "massive": "M.T.N.S. -RAVE! GROOVE!!! SURVIVE!!!!!-"
         }
     },
     {
@@ -2346,6 +3001,11 @@
             "detected": 4,
             "invaded": 9,
             "massive": 14.3
+        },
+        "charters": {
+            "detected": "SILEARY::OBLIVIO",
+            "invaded": "SILEARY::OBLIVIO",
+            "massive": "SILEARY::OBLIVIO"
         }
     },
     {
@@ -2364,6 +3024,11 @@
             "detected": 3,
             "invaded": 8.5,
             "massive": 14.6
+        },
+        "charters": {
+            "detected": "『PIXELinØ』",
+            "invaded": "『PIXELinØ』",
+            "massive": "『PIXELinØ』"
         }
     },
     {
@@ -2382,6 +3047,11 @@
             "detected": 4,
             "invaded": 11.5,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -2400,6 +3070,11 @@
             "detected": 5,
             "invaded": 13.4,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "AX「バイナリの彼方」",
+            "invaded": "AX「バイナリの彼方」",
+            "massive": "AX「バイナリの彼方」"
         }
     },
     {
@@ -2418,6 +3093,11 @@
             "detected": 7,
             "invaded": 14.4,
             "massive": 16.8
+        },
+        "charters": {
+            "detected": "FileName: \"靜末_残響\"",
+            "invaded": "FileName: \"森雷_残響\"",
+            "massive": "FileName: \"靜末_残響_森雷\""
         }
     },
     {
@@ -2436,6 +3116,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 14.2
+        },
+        "charters": {
+            "detected": "AXERA prototype No.-i",
+            "invaded": "AXERA prototype No.-i",
+            "massive": "AXERA prototype No.-i"
         }
     },
     {
@@ -2454,6 +3139,11 @@
             "detected": 4,
             "invaded": 9.5,
             "massive": 14.6
+        },
+        "charters": {
+            "detected": "森雷",
+            "invaded": "森雷",
+            "massive": "森雷"
         }
     },
     {
@@ -2472,6 +3162,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.2
+        },
+        "charters": {
+            "detected": "ScrewCat",
+            "invaded": "ScrewCat",
+            "massive": "ScrewCat"
         }
     },
     {
@@ -2490,6 +3185,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 16
+        },
+        "charters": {
+            "detected": "だってERA",
+            "invaded": "だってERA",
+            "massive": "だってERA"
         }
     },
     {
@@ -2508,6 +3208,11 @@
             "detected": 6,
             "invaded": 13.8,
             "massive": 16.6
+        },
+        "charters": {
+            "detected": "Iu∧əɹʇəp l!uo",
+            "invaded": "Iu∧əɹʇəp l!uo",
+            "massive": "Iu∧əɹʇəp l!uo"
         }
     },
     {
@@ -2526,6 +3231,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 15
+        },
+        "charters": {
+            "detected": "AXERA :: HiT the HEAT!!!",
+            "invaded": "AXERA :: HiT the HEAT!!!",
+            "massive": "AXERA :: HiT the HEAT!!!"
         }
     },
     {
@@ -2544,6 +3254,11 @@
             "detected": 6,
             "invaded": 13.3,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "Source",
+            "invaded": "Gate",
+            "massive": "Drain"
         }
     },
     {
@@ -2562,6 +3277,11 @@
             "detected": 7,
             "invaded": 13.3,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "Scenario Retrospect 0-4",
+            "invaded": "Scenario Retrospect 0-4",
+            "massive": "Scenario Retrospect 0-4"
         }
     },
     {
@@ -2580,6 +3300,11 @@
             "detected": 8,
             "invaded": 13.8,
             "massive": 16.8
+        },
+        "charters": {
+            "detected": "Analysis-X as \"A Rising NOVA\"",
+            "invaded": "Analysis-X as \"A Rising NOVA\"",
+            "massive": "Analysis-X as \"A Rising NOVA\""
         }
     },
     {
@@ -2598,6 +3323,11 @@
             "detected": 8,
             "invaded": 14.1,
             "massive": 16.9
+        },
+        "charters": {
+            "detected": "X-DENGEKI AKUMA [α]",
+            "invaded": "X-DENGEKI AKUMA [β]",
+            "massive": "X-DENGEKI AKUMA [γ]"
         }
     },
     {
@@ -2616,6 +3346,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.7
+        },
+        "charters": {
+            "detected": "Love like Sileary",
+            "invaded": "Love like Sileary",
+            "massive": "Love like Sileary"
         }
     },
     {
@@ -2634,6 +3369,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 15.2
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -2652,6 +3392,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "Tarotora030 vs TangScend",
+            "invaded": "Tarotora030 vs TangScend",
+            "massive": "Tarotora030 vs TangScend"
         }
     },
     {
@@ -2670,6 +3415,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "AXERA@Ciel推し",
+            "invaded": "AXERA@Ciel推し",
+            "massive": "AXERA@Ciel推し"
         }
     },
     {
@@ -2688,6 +3438,11 @@
             "detected": 6,
             "invaded": 13,
             "massive": 16.1
+        },
+        "charters": {
+            "detected": "月刊ScendRez -273.15℃",
+            "invaded": "月刊ScendRez -273.15℃",
+            "massive": "月刊ScendRez -273.15℃"
         }
     },
     {
@@ -2706,6 +3461,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 14.6
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -2724,6 +3484,11 @@
             "detected": 4,
             "invaded": 11,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "RvPloysic",
+            "invaded": "RvPloysic",
+            "massive": "RvPloysic"
         }
     },
     {
@@ -2742,6 +3507,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "AXERA",
+            "invaded": "AXERA",
+            "massive": "AXERA"
         }
     },
     {
@@ -2760,6 +3530,11 @@
             "detected": 7,
             "invaded": 13.3,
             "massive": 16.5
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -2778,6 +3553,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 14.2
+        },
+        "charters": {
+            "detected": "AX // 立入禁止 //",
+            "invaded": "AX // 立入禁止 //",
+            "massive": "AX // 立入禁止 //"
         }
     },
     {
@@ -2796,6 +3576,11 @@
             "detected": 4,
             "invaded": 11,
             "massive": 15.1
+        },
+        "charters": {
+            "detected": "mitanashi -Finite-",
+            "invaded": "mitanashi -Finite-",
+            "massive": "mitanashi -Finite-"
         }
     },
     {
@@ -2814,6 +3599,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 16
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -2832,6 +3622,11 @@
             "detected": 6,
             "invaded": 13.1,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "TangScend -the Artisan-",
+            "invaded": "TangScend -the Artisan-",
+            "massive": "TangScend [2555] -the Artisan-"
         }
     },
     {
@@ -2850,6 +3645,11 @@
             "detected": 4,
             "invaded": 9.5,
             "massive": 14.6
+        },
+        "charters": {
+            "detected": "凛源",
+            "invaded": "凛源",
+            "massive": "凛源"
         }
     },
     {
@@ -2868,6 +3668,11 @@
             "detected": 5,
             "invaded": 10.5,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -2886,6 +3691,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 16
+        },
+        "charters": {
+            "detected": "森雷",
+            "invaded": "靜末",
+            "massive": "靜末森雷"
         }
     },
     {
@@ -2904,6 +3714,11 @@
             "detected": 6,
             "invaded": 13.4,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "再瞬【斬】",
+            "invaded": "再瞬【鋭斬】",
+            "massive": "再瞬【快斬】"
         }
     },
     {
@@ -2922,6 +3737,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.9
+        },
+        "charters": {
+            "detected": "PureWhite",
+            "invaded": "PureWhite",
+            "massive": "PureWhite"
         }
     },
     {
@@ -2940,6 +3760,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "def __init__(self):\n    self.note_designer = \"AK“",
+            "invaded": "def __init__(self):\n    self.note_designer = \"AK\"",
+            "massive": "def __init__(self):\n    self.note_designer = \"AK\""
         }
     },
     {
@@ -2958,6 +3783,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "LapeNxY",
+            "invaded": "LapeNxY",
+            "massive": "LapeNxY_SR"
         }
     },
     {
@@ -2976,6 +3806,11 @@
             "detected": 6,
             "invaded": 13.2,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "？かすで",
+            "invaded": "Dizzy ScrewCat?",
+            "massive": "？かすで vs Dizzy ScrewCat?"
         }
     },
     {
@@ -2994,6 +3829,11 @@
             "detected": 7,
             "invaded": 13.9,
             "massive": 16.8
+        },
+        "charters": {
+            "detected": "Wheel of Tuner",
+            "invaded": "For the Tune Wheelers!",
+            "massive": "4.T.U.N.A.地表最強後援会"
         }
     },
     {
@@ -3012,6 +3852,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 13.6
+        },
+        "charters": {
+            "detected": "SCENDREX-085-01",
+            "invaded": "SCENDREX-085-01",
+            "massive": "SCENDREX-085-01"
         }
     },
     {
@@ -3030,6 +3875,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 14.2
+        },
+        "charters": {
+            "detected": "Dance with me!!! ——AXERA",
+            "invaded": "Dance with me!!! ——AXERA",
+            "massive": "Dance with me!!! ——AXERA"
         }
     },
     {
@@ -3048,6 +3898,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "AXERA",
+            "invaded": "AXERA",
+            "massive": "LUNATIC MITANASHI & CRAZY AXERA"
         }
     },
     {
@@ -3066,6 +3921,11 @@
             "detected": 5,
             "invaded": 12.5,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "AxEradaS",
+            "invaded": "TangScend",
+            "massive": "SRAX"
         }
     },
     {
@@ -3084,6 +3944,11 @@
             "detected": 6,
             "invaded": 13.2,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "SILEARY (｜",
+            "invaded": "SILEARY (・ω｜",
+            "massive": "SILEARY (・ω・)"
         }
     },
     {
@@ -3102,6 +3967,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 13.8
+        },
+        "charters": {
+            "detected": "RvPloysic",
+            "invaded": "RvPloysic",
+            "massive": "RvPloysic"
         }
     },
     {
@@ -3120,6 +3990,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 14
+        },
+        "charters": {
+            "detected": "凛源",
+            "invaded": "凛源",
+            "massive": "凛源"
         }
     },
     {
@@ -3138,6 +4013,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "lino",
+            "massive": "lino & TangScend"
         }
     },
     {
@@ -3156,6 +4036,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "SCENDREX-159 ULTIMATE",
+            "invaded": "SCENDREX-159 ULTIMATE",
+            "massive": "SCENDREX-159 ULTIMATE"
         }
     },
     {
@@ -3174,6 +4059,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 16.2
+        },
+        "charters": {
+            "detected": "Jizici the BLUE",
+            "invaded": "Jizici the BREAK",
+            "massive": "Jizici the BRIGHT (supported by TangScend)"
         }
     },
     {
@@ -3192,6 +4082,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 14.7
+        },
+        "charters": {
+            "detected": "AXERA#4345",
+            "invaded": "AXERA#4345",
+            "massive": "AXERA#4345"
         }
     },
     {
@@ -3210,6 +4105,11 @@
             "detected": 5,
             "invaded": 10,
             "massive": 15.1
+        },
+        "charters": {
+            "detected": "PureWhite",
+            "invaded": "PureWhite",
+            "massive": "PureWhite+SR"
         }
     },
     {
@@ -3228,6 +4128,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 16.2
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -3246,6 +4151,11 @@
             "detected": 7,
             "invaded": 13.1,
             "massive": 16.7
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -3264,6 +4174,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "mitanashi",
+            "invaded": "mitanashi",
+            "massive": "mitanashi -Emotion 125%-"
         }
     },
     {
@@ -3282,6 +4197,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "森雷.silent",
+            "invaded": "靜末..silently",
+            "massive": "靜末...silence"
         }
     },
     {
@@ -3300,6 +4220,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "LN",
+            "invaded": "LN",
+            "massive": "LN"
         }
     },
     {
@@ -3318,6 +4243,11 @@
             "detected": 8,
             "invaded": 13.9,
             "massive": 16.8
+        },
+        "charters": {
+            "detected": "Alpha on crucifiX",
+            "invaded": "ApocalypX SavioR",
+            "massive": "Sense of wondeR"
         }
     },
     {
@@ -3336,6 +4266,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 13.9
+        },
+        "charters": {
+            "detected": "Sileary",
+            "invaded": "Sileary",
+            "massive": "Sileary[myth ver.]"
         }
     },
     {
@@ -3354,6 +4289,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 15.2
+        },
+        "charters": {
+            "detected": "ScendRez",
+            "invaded": "ScendRez",
+            "massive": "ScendRez"
         }
     },
     {
@@ -3372,6 +4312,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -3390,6 +4335,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "The Kretz's Return",
+            "invaded": "The Kretz's Return",
+            "massive": "The Kretz's Return"
         }
     },
     {
@@ -3408,6 +4358,11 @@
             "detected": 4,
             "invaded": 11.5,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "PureWhite -ENERGY!-",
+            "invaded": "PureWhite -ENERGY!-",
+            "massive": "PureWhite+SR -ENERGY!-"
         }
     },
     {
@@ -3426,6 +4381,11 @@
             "detected": 5,
             "invaded": 12.5,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -3444,6 +4404,11 @@
             "detected": 6,
             "invaded": 13.4,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "AXERA as \"THE SLIDER MAKER\"",
+            "invaded": "AXERA as \"THE SLIDER MAKER\"",
+            "massive": "AXERA as \"THE SLIDER MAKER\""
         }
     },
     {
@@ -3462,6 +4427,11 @@
             "detected": 7,
             "invaded": 13.7,
             "massive": 16.8
+        },
+        "charters": {
+            "detected": "li[χ]no",
+            "invaded": "li[χ]no",
+            "massive": "li[χ]no"
         }
     },
     {
@@ -3480,6 +4450,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.9
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -3498,6 +4473,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "AXERA",
+            "invaded": "AXERA",
+            "massive": "AXERA"
         }
     },
     {
@@ -3516,6 +4496,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -3534,6 +4519,11 @@
             "detected": 7,
             "invaded": 13.3,
             "massive": 16.7
+        },
+        "charters": {
+            "detected": "亞金",
+            "invaded": "亞金",
+            "massive": "亞金"
         }
     },
     {
@@ -3552,6 +4542,11 @@
             "detected": 2,
             "invaded": 8.5,
             "massive": 13.1
+        },
+        "charters": {
+            "detected": "RvPloysic",
+            "invaded": "RvPloysic",
+            "massive": "RvPloysic"
         }
     },
     {
@@ -3570,6 +4565,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.6
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -3588,6 +4588,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 15.1
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -3606,6 +4611,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "mitanashi",
+            "invaded": "mitanashi",
+            "massive": "[A]xera || mitanash[I]"
         }
     },
     {
@@ -3624,6 +4634,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.4
+        },
+        "charters": {
+            "detected": "AXERA",
+            "invaded": "AXERA",
+            "massive": "AXERA"
         }
     },
     {
@@ -3642,6 +4657,11 @@
             "detected": 3,
             "invaded": 11,
             "massive": 15.1
+        },
+        "charters": {
+            "detected": "ScendRez｜д•´)!!",
+            "invaded": "ScendRez｜д•´)!!",
+            "massive": "AXERA. ( ΦωΦ )✧"
         }
     },
     {
@@ -3660,6 +4680,11 @@
             "detected": 4,
             "invaded": 12,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -3678,6 +4703,11 @@
             "detected": 5,
             "invaded": 10,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -3696,6 +4726,11 @@
             "detected": 7,
             "invaded": 13.9,
             "massive": 16.6
+        },
+        "charters": {
+            "detected": "Alter-X as \"The cyTus Observer\"",
+            "invaded": "Alter-X as \"The cyTus Observer\"",
+            "massive": "Alter-X as \"The cyTus Observer\""
         }
     },
     {
@@ -3714,6 +4749,11 @@
             "detected": 2,
             "invaded": 8.5,
             "massive": 13.6
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -3732,6 +4772,11 @@
             "detected": 4,
             "invaded": 9,
             "massive": 14.7
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "MTNS「闇焔」AX"
         }
     },
     {
@@ -3750,6 +4795,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "凛源",
+            "invaded": "凛源",
+            "massive": "凛源"
         }
     },
     {
@@ -3768,6 +4818,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -3786,6 +4841,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 16.2
+        },
+        "charters": {
+            "detected": "RvPloysic",
+            "invaded": "PureWhite+SR",
+            "massive": "PloysicWhite+SR"
         }
     },
     {
@@ -3804,6 +4864,11 @@
             "detected": 4,
             "invaded": 9.5,
             "massive": 14.1
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -3822,6 +4887,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.6
+        },
+        "charters": {
+            "detected": "雛菊項鏈",
+            "invaded": "雛菊項鏈",
+            "massive": "雛菊項鏈"
         }
     },
     {
@@ -3840,6 +4910,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "TangScend",
+            "massive": "SRLN -achromatic-"
         }
     },
     {
@@ -3858,6 +4933,11 @@
             "detected": 6,
             "invaded": 11,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino and KLEarth in AXERA's fantasy"
         }
     },
     {
@@ -3876,6 +4956,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 16.2
+        },
+        "charters": {
+            "detected": "ACCELERATE_4",
+            "invaded": "ACCELERATE_4",
+            "massive": "FORWARD_3"
         }
     },
     {
@@ -3894,6 +4979,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 13.3
+        },
+        "charters": {
+            "detected": "Dance with you. ——mitanashi",
+            "invaded": "Dance with you. ——mitanashi",
+            "massive": "Dance with you. ——mitanashi"
         }
     },
     {
@@ -3912,6 +5002,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "再瞬、「ソラ」の上。",
+            "invaded": "再瞬、「ソラ」の上。",
+            "massive": "再瞬、「ソラ」の上。"
         }
     },
     {
@@ -3930,6 +5025,11 @@
             "detected": 5,
             "invaded": 10.5,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -3948,6 +5048,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -3966,6 +5071,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "mitanashi, the little match girl",
+            "invaded": "mitanashi, the little match girl",
+            "massive": "mitanashi, the little match girl"
         }
     },
     {
@@ -3984,6 +5094,11 @@
             "detected": 4,
             "invaded": 12.5,
             "massive": 14.9
+        },
+        "charters": {
+            "detected": "AXERA: \"LOG in\" the SPHERE!!",
+            "invaded": "AXERA: \"LOG in\" the SPHERE!!",
+            "massive": "AXERA: \"LOG in\" the SPHERE!!"
         }
     },
     {
@@ -4002,6 +5117,11 @@
             "detected": 5,
             "invaded": 10,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "ＡＬＴＶ"
         }
     },
     {
@@ -4020,6 +5140,11 @@
             "detected": 6,
             "invaded": 11.5,
             "massive": 16.5
+        },
+        "charters": {
+            "detected": "Kretz",
+            "invaded": "Kretz",
+            "massive": "Kretz"
         }
     },
     {
@@ -4038,6 +5163,11 @@
             "detected": 7,
             "invaded": 13.8,
             "massive": 16.6
+        },
+        "charters": {
+            "detected": "Alter-X as \"the ENDSTAR 001\"",
+            "invaded": "Alter-X as \"the ENDSTAR 001\"",
+            "massive": "Alter-X as \"the ENDSTAR 001\""
         }
     },
     {
@@ -4056,6 +5186,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 13.6
+        },
+        "charters": {
+            "detected": "Jizici -II: the Root-",
+            "invaded": "Jizici -III: the Rain-",
+            "massive": "Jizici -IV: the Rover-"
         }
     },
     {
@@ -4074,6 +5209,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 15.1
+        },
+        "charters": {
+            "detected": "mitanashi: 星を探して",
+            "invaded": "mitanashi: 星を探して",
+            "massive": "mitanashi: 星を探して"
         }
     },
     {
@@ -4092,6 +5232,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -4110,6 +5255,11 @@
             "detected": 7,
             "invaded": 13.7,
             "massive": 16.6
+        },
+        "charters": {
+            "detected": "再瞬【碧】",
+            "invaded": "再瞬【碧】",
+            "massive": "再瞬【碧】"
         }
     },
     {
@@ -4128,6 +5278,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "AuRousKiNN",
+            "invaded": "AuRousKiNN",
+            "massive": "AuRousKiNN"
         }
     },
     {
@@ -4146,6 +5301,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "Adashiの友人",
+            "invaded": "Adashiの友人",
+            "massive": "Adashiの友人"
         }
     },
     {
@@ -4164,6 +5324,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "凛源",
+            "invaded": "凛源",
+            "massive": "- 凛源 ※ 再瞬 -"
         }
     },
     {
@@ -4182,6 +5347,11 @@
             "detected": 6,
             "invaded": 13.3,
             "massive": 16.5
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -4200,6 +5370,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 14
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -4218,6 +5393,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "SUPER STARS -再☆染☆璃☆森-"
         }
     },
     {
@@ -4236,6 +5416,11 @@
             "detected": 3,
             "invaded": 10.5,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "凛源 - Ζέφυρος -",
+            "invaded": "凛源 - Ζέφυρος -",
+            "massive": "凛源 - Ζέφυρος -"
         }
     },
     {
@@ -4254,6 +5439,11 @@
             "detected": 6,
             "invaded": 13.7,
             "massive": 16.8
+        },
+        "charters": {
+            "detected": "Alter-X as \"第五世：隕\"",
+            "invaded": "Alter-X as \"第五世：隕\"",
+            "massive": "Alter-X as \"第五世：隕\""
         }
     },
     {
@@ -4272,6 +5462,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.7
+        },
+        "charters": {
+            "detected": "AXERA -Phase α-",
+            "invaded": "AXERA -Phase α-",
+            "massive": "AXERA -Phase α-"
         }
     },
     {
@@ -4290,6 +5485,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "アクセラ《八月雨》",
+            "invaded": "アクセラ《八月雨》",
+            "massive": "アクセラ《八月雨》"
         }
     },
     {
@@ -4308,6 +5508,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "TangScend",
+            "massive": "lino vs. TangScend"
         }
     },
     {
@@ -4326,6 +5531,11 @@
             "detected": 7,
             "invaded": 13.4,
             "massive": 16.7
+        },
+        "charters": {
+            "detected": "AxEradaS",
+            "invaded": "TangScend",
+            "massive": "The werewolves \"SRAX\""
         }
     },
     {
@@ -4344,6 +5554,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.4
+        },
+        "charters": {
+            "detected": "lino with Notalium",
+            "invaded": "lino with Notalium",
+            "massive": "lino with Notalium"
         }
     },
     {
@@ -4362,6 +5577,11 @@
             "detected": 3,
             "invaded": 10.5,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "靜末之境",
+            "invaded": "靜末之境",
+            "massive": "靜末之境"
         }
     },
     {
@@ -4380,6 +5600,11 @@
             "detected": 4,
             "invaded": 11.5,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "TangScend -the Tower-",
+            "invaded": "TangScend -the Tower-",
+            "massive": "TangScend [1444] -the Tower-"
         }
     },
     {
@@ -4398,6 +5623,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 16.5
+        },
+        "charters": {
+            "detected": "lino on \"「Ciel」the aircraft\"",
+            "invaded": "lino on \"「Ciel」the aircraft\"",
+            "massive": "lino on \"「Ciel」the aircraft\""
         }
     },
     {
@@ -4416,6 +5646,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 14.6
+        },
+        "charters": {
+            "detected": "凛源",
+            "invaded": "lino",
+            "massive": "凛源（feat.lino）"
         }
     },
     {
@@ -4434,6 +5669,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "感傷幽霊「アクせら」",
+            "invaded": "感傷幽霊「アクせら」",
+            "massive": "感傷幽霊「アクせら」"
         }
     },
     {
@@ -4452,6 +5692,11 @@
             "detected": 3,
             "invaded": 12,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "SCENDREX-149-03",
+            "invaded": "MEGAKretz",
+            "massive": "MEGAKretz vs. SCENDREX-149-03"
         }
     },
     {
@@ -4470,6 +5715,11 @@
             "detected": 4,
             "invaded": 12.5,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "SCENDREX-061-02",
+            "invaded": "SCENDREX-061-02",
+            "massive": "SCENDREX-061-02"
         }
     },
     {
@@ -4488,6 +5738,11 @@
             "detected": 2,
             "invaded": 8,
             "massive": 13.9
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -4506,6 +5761,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "Dance with me? ——AXERA",
+            "invaded": "Dance with me? ——AXERA",
+            "massive": "Dance with me? ——AXERA"
         }
     },
     {
@@ -4524,6 +5784,11 @@
             "detected": 5,
             "invaded": 12.5,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "▁Jizici▁",
+            "invaded": "▂▁Jizici▁▂",
+            "massive": "▃▂▁Jizici+AX▁▂▃"
         }
     },
     {
@@ -4542,6 +5807,11 @@
             "detected": 5,
             "invaded": 12.5,
             "massive": 16
+        },
+        "charters": {
+            "detected": "Mr.AXERA",
+            "invaded": "Mr.AXERA",
+            "massive": "Mr.AXERA ft. MITANASHI"
         }
     },
     {
@@ -4560,6 +5830,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 13.6
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -4578,6 +5853,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 14.1
+        },
+        "charters": {
+            "detected": "Yours beloved, AXERA",
+            "invaded": "Yours beloved, AXERA",
+            "massive": "Yours beloved, AXERA"
         }
     },
     {
@@ -4596,6 +5876,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "Oath of \"X\" -Appeal-",
+            "invaded": "Oath of \"X\" -Attract-",
+            "massive": "Oath of \"X\" -Addict-"
         }
     },
     {
@@ -4614,6 +5899,11 @@
             "detected": 4,
             "invaded": 12,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "SR#ESC_FORBID",
+            "invaded": "SR#ESC_FORBID",
+            "massive": "SR#ESC_FORBID"
         }
     },
     {
@@ -4632,6 +5922,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.5
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -4650,6 +5945,11 @@
             "detected": 4,
             "invaded": 11,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "_鉄 a.k.a TangScend",
+            "invaded": "_鉄 a.k.a TangScend",
+            "massive": "_鉄 a.k.a TangScend"
         }
     },
     {
@@ -4668,6 +5968,11 @@
             "detected": 6,
             "invaded": 11,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "lino∈{Destruction}",
+            "invaded": "lino∈{Destruction}",
+            "massive": "lin∅"
         }
     },
     {
@@ -4686,6 +5991,11 @@
             "detected": 6,
             "invaded": 13,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "Alter-X as \"再瞬。\"",
+            "invaded": "Alter-X as \"再瞬。\"",
+            "massive": "Alter-X as \"再瞬。\""
         }
     },
     {
@@ -4704,6 +6014,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 13.7
+        },
+        "charters": {
+            "detected": "凛源",
+            "invaded": "凛源",
+            "massive": "凛源"
         }
     },
     {
@@ -4722,6 +6037,11 @@
             "detected": 4,
             "invaded": 11.5,
             "massive": 14.9
+        },
+        "charters": {
+            "detected": "再瞬",
+            "invaded": "再瞬",
+            "massive": "再瞬"
         }
     },
     {
@@ -4740,6 +6060,11 @@
             "detected": 4,
             "invaded": 12,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "月刊ScendRez",
+            "invaded": "月刊ScendRez",
+            "massive": "月刊ScendRez"
         }
     },
     {
@@ -4758,6 +6083,11 @@
             "detected": 4,
             "invaded": 11.5,
             "massive": 16.2
+        },
+        "charters": {
+            "detected": "森雷",
+            "invaded": "森雷",
+            "massive": "森雷"
         }
     },
     {
@@ -4776,6 +6106,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 15
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -4794,6 +6129,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 15.2
+        },
+        "charters": {
+            "detected": "紫猫",
+            "invaded": "紫猫",
+            "massive": "紫猫"
         }
     },
     {
@@ -4812,6 +6152,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "AxEradaS",
+            "invaded": "TangScend",
+            "massive": "AxEradaS vs. TangScend"
         }
     },
     {
@@ -4830,6 +6175,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino feat. Alterspect"
         }
     },
     {
@@ -4848,6 +6198,12 @@
             "detected": 3,
             "invaded": 9,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "Jizici",
+            "invaded": "Jizici \\aran氏/",
+            "massive": "Jizici \\大好き/",
+            "reboot": "あめもりさえ //rev. SR"
         }
     },
     {
@@ -4866,6 +6222,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 15.1
+        },
+        "charters": {
+            "detected": "AX as \"Bass Avenger\"",
+            "invaded": "AX as \"Bass Avenger\"",
+            "massive": "AX as \"Bass Avenger\""
         }
     },
     {
@@ -4884,6 +6245,11 @@
             "detected": 5,
             "invaded": 13.5,
             "massive": 16.1
+        },
+        "charters": {
+            "detected": "AX hacked by Alterspect",
+            "invaded": "AX hacked by Alterspect",
+            "massive": "Kretz vs. SR"
         }
     },
     {
@@ -4902,6 +6268,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "Ⅳ:THE EMPEROR/TangScend"
         }
     },
     {
@@ -4920,6 +6291,11 @@
             "detected": 3,
             "invaded": 10.5,
             "massive": 14
+        },
+        "charters": {
+            "detected": "逆染",
+            "invaded": "_i逆E氿/木",
+            "massive": "i_]E氵|丿/-十乀"
         }
     },
     {
@@ -4939,6 +6315,12 @@
             "invaded": 14.3,
             "massive": 14.7,
             "reboot": 16.1
+        },
+        "charters": {
+            "detected": "【警報】再瞬、侵入準備",
+            "invaded": "【警報】再瞬、侵入中",
+            "massive": "【警報】再瞬、侵入完了",
+            "reboot": "【警報】再瞬、再侵入"
         }
     },
     {
@@ -4957,6 +6339,11 @@
             "detected": 6,
             "invaded": 10.5,
             "massive": 16
+        },
+        "charters": {
+            "detected": "凛源",
+            "invaded": "凛源",
+            "massive": "凛源 vs. 山刀"
         }
     },
     {
@@ -4975,6 +6362,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 16.2
+        },
+        "charters": {
+            "detected": "森雷旅人",
+            "invaded": "森雷旅人",
+            "massive": "森雷旅人"
         }
     },
     {
@@ -4993,6 +6385,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 13.9
+        },
+        "charters": {
+            "detected": "逆染：心の願",
+            "invaded": "逆染：心の動",
+            "massive": "再瞬：心の目"
         }
     },
     {
@@ -5012,6 +6409,12 @@
             "invaded": 12,
             "massive": 15.6,
             "reboot": 16.6
+        },
+        "charters": {
+            "detected": "山刀",
+            "invaded": "再瞬",
+            "massive": "再瞬山刀",
+            "reboot": "Kretz vs. SR"
         }
     },
     {
@@ -5030,6 +6433,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "山刀",
+            "invaded": "山刀",
+            "massive": "山刀"
         }
     },
     {
@@ -5048,6 +6456,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 16.2
+        },
+        "charters": {
+            "detected": "凛源",
+            "invaded": "凛源",
+            "massive": "凛源 vs. 山刀"
         }
     },
     {
@@ -5066,6 +6479,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 13.1
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino (AX Flavored Edit)"
         }
     },
     {
@@ -5084,6 +6502,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.3
+        },
+        "charters": {
+            "detected": "AXERA in first love",
+            "invaded": "AXERA lost first love",
+            "massive": "AXERA lost in LOVE"
         }
     },
     {
@@ -5102,6 +6525,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "Kretz vs. SR"
         }
     },
     {
@@ -5120,6 +6548,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 16.1
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "Have a nice day! ——AXERA"
         }
     },
     {
@@ -5138,6 +6571,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.2
+        },
+        "charters": {
+            "detected": "#58C6EB -Perceive-",
+            "invaded": "#E96068 -Encroach-",
+            "massive": "#F28AE9 -Immense-"
         }
     },
     {
@@ -5156,6 +6594,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "再瞬: Reboot (AX 2023 Rebuild)",
+            "invaded": "再瞬: Reboot (AX 2023 Rebuild)",
+            "massive": "再瞬: Reboot (AX 2023 Rebuild)"
         }
     },
     {
@@ -5174,6 +6617,11 @@
             "detected": 4,
             "invaded": 11.5,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -5192,6 +6640,11 @@
             "detected": 7,
             "invaded": 13.8,
             "massive": 16.6
+        },
+        "charters": {
+            "detected": "Status: Denial",
+            "invaded": "Status: Bargaining",
+            "massive": "Status: Acceptance"
         }
     },
     {
@@ -5210,6 +6663,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 14.7
+        },
+        "charters": {
+            "detected": "Kretz",
+            "invaded": "Kretz",
+            "massive": "Kretz"
         }
     },
     {
@@ -5228,6 +6686,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "再瞬: Operation#3714",
+            "invaded": "再瞬: Operation#3714",
+            "massive": "再瞬: Operation#3714"
         }
     },
     {
@@ -5246,6 +6709,11 @@
             "detected": 8,
             "invaded": 8.5,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "ScendRaver inspired by C.",
+            "invaded": "ScendRaver inspired by C.",
+            "massive": "ScendRaver inspired by C."
         }
     },
     {
@@ -5265,6 +6733,12 @@
             "invaded": 11,
             "massive": 16.1,
             "reboot": 16.4
+        },
+        "charters": {
+            "detected": "Ancestral Xhronicle -Eternity-",
+            "invaded": "Ancestral Xhronicle -Eternity-",
+            "massive": "Ancestral Xhronicle -Eternity-",
+            "reboot": "SRLN -Beyond Eternity-"
         }
     },
     {
@@ -5283,6 +6757,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 14.3
+        },
+        "charters": {
+            "detected": "ScendRez @Urban",
+            "invaded": "ScendRez @Journey",
+            "massive": "ScendRez @Life"
         }
     },
     {
@@ -5301,6 +6780,11 @@
             "detected": 5,
             "invaded": 10,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "Jizici+SR",
+            "invaded": "Jizici+SR",
+            "massive": "Jizici+SR"
         }
     },
     {
@@ -5320,6 +6804,12 @@
             "invaded": 10,
             "massive": 15.1,
             "reboot": 15.5
+        },
+        "charters": {
+            "detected": "AxEradaS",
+            "invaded": "AxEradaS",
+            "massive": "AxEradaS",
+            "reboot": "mitanashi [REVERSE v1.0]"
         }
     },
     {
@@ -5338,6 +6828,11 @@
             "detected": 6,
             "invaded": 11.5,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -5356,6 +6851,11 @@
             "detected": 3,
             "invaded": 8.5,
             "massive": 13.6
+        },
+        "charters": {
+            "detected": "リノ",
+            "invaded": "リノ",
+            "massive": "リノ"
         }
     },
     {
@@ -5375,6 +6875,12 @@
             "invaded": 10,
             "massive": 14.6,
             "reboot": 16.2
+        },
+        "charters": {
+            "detected": "AXERA'S SATURDAY",
+            "invaded": "AXERA'S SUNDAY",
+            "massive": "AXERA'S MONDAY",
+            "reboot": "AXERA'S EVERYDAY"
         }
     },
     {
@@ -5393,6 +6899,11 @@
             "detected": 3,
             "invaded": 7,
             "massive": 12.5
+        },
+        "charters": {
+            "detected": "Jizici",
+            "invaded": "Jizici",
+            "massive": "Ah! Jizici! xxx"
         }
     },
     {
@@ -5411,6 +6922,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -5429,6 +6945,11 @@
             "detected": 3,
             "invaded": 7,
             "massive": 12.5
+        },
+        "charters": {
+            "detected": "Jizici",
+            "invaded": "Jizici",
+            "massive": "Jizici"
         }
     },
     {
@@ -5447,6 +6968,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 13.4
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino ft. CN_115",
+            "massive": "lino"
         }
     },
     {
@@ -5465,6 +6991,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "scend.rez",
+            "invaded": "scend.rez",
+            "massive": "scend.rez"
         }
     },
     {
@@ -5483,6 +7014,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15
+        },
+        "charters": {
+            "detected": "再瞬: Act.PR",
+            "invaded": "AXERA: Act.PR",
+            "massive": "再瞬 =resonate= AXERA"
         }
     },
     {
@@ -5501,6 +7037,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 14.1
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -5519,6 +7060,11 @@
             "detected": 4,
             "invaded": 9.5,
             "massive": 14.9
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "Tarotora030+SR"
         }
     },
     {
@@ -5537,6 +7083,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 16.1
+        },
+        "charters": {
+            "detected": "Alterspect (:3)",
+            "invaded": "Alterspect (:3)",
+            "massive": "Alterspect (?!!)"
         }
     },
     {
@@ -5555,6 +7106,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.6
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -5573,6 +7129,11 @@
             "detected": 5,
             "invaded": 8,
             "massive": 13.4
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino+AX"
         }
     },
     {
@@ -5591,6 +7152,11 @@
             "detected": 3,
             "invaded": 8.5,
             "massive": 13.1
+        },
+        "charters": {
+            "detected": "Oh",
+            "invaded": "OK, OK, I know",
+            "massive": "Is that right?"
         }
     },
     {
@@ -5609,6 +7175,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "ScendRez.357",
+            "invaded": "ScendRez.44",
+            "massive": "ScendRez.50"
         }
     },
     {
@@ -5627,6 +7198,11 @@
             "detected": 6,
             "invaded": 11.5,
             "massive": 16.7
+        },
+        "charters": {
+            "detected": "Alter-X as \"Mh'ithrha\"",
+            "invaded": "Alter-X as \"Mh'ithrha\"",
+            "massive": "Alter-X as \"Mh'ithrha\""
         }
     },
     {
@@ -5645,6 +7221,11 @@
             "detected": 4,
             "invaded": 8,
             "massive": 13.2
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -5663,6 +7244,11 @@
             "detected": 5,
             "invaded": 9,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "SR#7FFF00",
+            "invaded": "SR#7FFF00",
+            "massive": "SR#7FFF00"
         }
     },
     {
@@ -5681,6 +7267,11 @@
             "detected": 4,
             "invaded": 9,
             "massive": 13
+        },
+        "charters": {
+            "detected": "Ctymax",
+            "invaded": "Ctymax",
+            "massive": "Ctymax"
         }
     },
     {
@@ -5699,6 +7290,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "Kretz",
+            "invaded": "Kretz",
+            "massive": "Kretz"
         }
     },
     {
@@ -5717,6 +7313,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "Inner Kretz",
+            "invaded": "Inner Kretz",
+            "massive": "Inner Kretz"
         }
     },
     {
@@ -5735,6 +7336,11 @@
             "detected": 5,
             "invaded": 10.5,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "RvPloysic+SR",
+            "invaded": "RvPloysic",
+            "massive": "RvPloysic+SR"
         }
     },
     {
@@ -5753,6 +7359,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 16
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -5771,6 +7382,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.4
+        },
+        "charters": {
+            "detected": "Eastern Ailuropoda Gang",
+            "invaded": "Eastern Ailuropoda Gang",
+            "massive": "Eastern Ailuropoda Gang"
         }
     },
     {
@@ -5789,6 +7405,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 14.3
+        },
+        "charters": {
+            "detected": "AXERA >>",
+            "invaded": "AXERA >>>>",
+            "massive": "AXERA >>>>>>"
         }
     },
     {
@@ -5807,6 +7428,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 14.4
+        },
+        "charters": {
+            "detected": "AX: [PARADIGM] REBOOT",
+            "invaded": "AX: [PARADIGM] REBOOT",
+            "massive": "AX: [PARADIGM] REBOOT"
         }
     },
     {
@@ -5825,6 +7451,11 @@
             "detected": 4,
             "invaded": 8.5,
             "massive": 14.2
+        },
+        "charters": {
+            "detected": "AXERA",
+            "invaded": "AXERA",
+            "massive": "AXERA"
         }
     },
     {
@@ -5843,6 +7474,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 13.8
+        },
+        "charters": {
+            "detected": "TangScend -to the best future-",
+            "invaded": "TangScend -to the best future-",
+            "massive": "TangScend -to the best future-"
         }
     },
     {
@@ -5861,6 +7497,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "SR -XXVИ-",
+            "invaded": "SR -XXVИ-",
+            "massive": "SR -XXVИ-"
         }
     },
     {
@@ -5879,6 +7520,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "mitanashi",
+            "invaded": "mitanashi",
+            "massive": "横丁の中で、mitanashiとAX"
         }
     },
     {
@@ -5897,6 +7543,12 @@
             "detected": 4,
             "invaded": 11,
             "massive": 14.7
+        },
+        "charters": {
+            "detected": "AxEradaS",
+            "invaded": "TangScend",
+            "massive": "AxEradaS vs. TangScend",
+            "reboot": "ScendRez vs. AXERA"
         }
     },
     {
@@ -5915,6 +7567,11 @@
             "detected": 4,
             "invaded": 9.5,
             "massive": 14.4
+        },
+        "charters": {
+            "detected": "AX -Curtain fall-",
+            "invaded": "AX -Curtain fall-",
+            "massive": "AX -Curtain fall-"
         }
     },
     {
@@ -5933,6 +7590,11 @@
             "detected": 2,
             "invaded": 8,
             "massive": 13.3
+        },
+        "charters": {
+            "detected": "凛源",
+            "invaded": "凛源",
+            "massive": "凛源"
         }
     },
     {
@@ -5951,6 +7613,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.2
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "AX -commenced battle-"
         }
     },
     {
@@ -5969,6 +7636,11 @@
             "detected": 4,
             "invaded": 9,
             "massive": 14.6
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -5987,6 +7659,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "Arbarvojaĝanto",
+            "invaded": "Arbarvojaĝanto",
+            "massive": "Arbarvojaĝanto"
         }
     },
     {
@@ -6005,6 +7682,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 13.6
+        },
+        "charters": {
+            "detected": "AXERA?",
+            "invaded": "AXERA...",
+            "massive": "AXERA!"
         }
     },
     {
@@ -6023,6 +7705,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 15
+        },
+        "charters": {
+            "detected": "AX ～世界の響き～",
+            "invaded": "AX ～世界の響き～",
+            "massive": "AX ～世界の響き～"
         }
     },
     {
@@ -6041,6 +7728,11 @@
             "detected": 4,
             "invaded": 8,
             "massive": 12.5
+        },
+        "charters": {
+            "detected": "【Ψ宇航兔[30]】凛源",
+            "invaded": "【Ψ宇航兔[30]】凛源",
+            "massive": "【Ψ宇航兔[30]】凛源"
         }
     },
     {
@@ -6059,6 +7751,11 @@
             "detected": 2,
             "invaded": 7,
             "massive": 12.5
+        },
+        "charters": {
+            "detected": "【Ψ泠泠妻[30]】森雷",
+            "invaded": "【Ψ泠泠妻[30]】森雷",
+            "massive": "【Ψ泠泠妻[30]】森雷"
         }
     },
     {
@@ -6077,6 +7774,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 13.3
+        },
+        "charters": {
+            "detected": "【Ψ储备娘[30]】凛源",
+            "invaded": "【Ψ储备娘[30]】凛源",
+            "massive": "【Ψ储备娘[30]】凛源"
         }
     },
     {
@@ -6095,6 +7797,11 @@
             "detected": 4,
             "invaded": 9.5,
             "massive": 13.8
+        },
+        "charters": {
+            "detected": "【Ψ黒聖徒[30]】紫猫",
+            "invaded": "【Ψ黒聖徒[30]】紫猫",
+            "massive": "【Ψ黒聖徒[30]】紫猫"
         }
     },
     {
@@ -6113,6 +7820,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.5
+        },
+        "charters": {
+            "detected": "AuRousKiNN",
+            "invaded": "RvPloysic",
+            "massive": "AuRousKiNN+RvPloysic"
         }
     },
     {
@@ -6131,6 +7843,11 @@
             "detected": 4,
             "invaded": 11.5,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "AxEradaS -INFERNO-"
         }
     },
     {
@@ -6149,6 +7866,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "SCENDREX-100",
+            "invaded": "SCENDREX-100",
+            "massive": "SCENDREX-100"
         }
     },
     {
@@ -6167,6 +7889,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 14.9
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino ft.凛源"
         }
     },
     {
@@ -6185,6 +7912,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "MITANASHI",
+            "invaded": "MITANASHI",
+            "massive": "AX (MTNS REBOOT)"
         }
     },
     {
@@ -6203,6 +7935,11 @@
             "detected": 5,
             "invaded": 10,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -6221,6 +7958,11 @@
             "detected": 6,
             "invaded": 13.8,
             "massive": 16.6
+        },
+        "charters": {
+            "detected": "TangScend -梦蝶十载-",
+            "invaded": "TangScend -梦蝶十载-",
+            "massive": "TangScend -梦蝶十载-"
         }
     },
     {
@@ -6239,6 +7981,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 16.5
+        },
+        "charters": {
+            "detected": "《试炼：混沌颂歌》～COP 2024～",
+            "invaded": "《试炼：混沌颂歌》～COP 2024～",
+            "massive": "《试炼：混沌颂歌》～COP 2024～"
         }
     },
     {
@@ -6257,6 +8004,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 13.7
+        },
+        "charters": {
+            "detected": "PureWhite -In Memory of SHIKI-",
+            "invaded": "PureWhite -In Memory of SHIKI-",
+            "massive": "PureWhite -In Memory of SHIKI-"
         }
     },
     {
@@ -6275,6 +8027,11 @@
             "detected": 4,
             "invaded": 9,
             "massive": 13.7
+        },
+        "charters": {
+            "detected": "SnowWhite",
+            "invaded": "SnowPloysic",
+            "massive": "Santa Claus \"Merry Christmas\""
         }
     },
     {
@@ -6293,6 +8050,11 @@
             "detected": 3,
             "invaded": 8.5,
             "massive": 13.5
+        },
+        "charters": {
+            "detected": "AxEradaS @Love",
+            "invaded": "AxEradaS @Love",
+            "massive": "AxEradaS @Love"
         }
     },
     {
@@ -6311,6 +8073,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.4
+        },
+        "charters": {
+            "detected": "LaTÜNcy with SR",
+            "invaded": "LaTÜNcy with SR",
+            "massive": "LaTÜNcy with SR"
         }
     },
     {
@@ -6329,6 +8096,11 @@
             "detected": 4,
             "invaded": 11,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "土曜日午後十時超時間旅行亜空世羅",
+            "invaded": "土曜日午後十時超時間旅行亜空世羅",
+            "massive": "土曜日午後十時超時間旅行亜空世羅"
         }
     },
     {
@@ -6347,6 +8119,11 @@
             "detected": 5,
             "invaded": 12.5,
             "massive": 16.5
+        },
+        "charters": {
+            "detected": "DENGEKI emancipated -for COP 2025-",
+            "invaded": "DENGEKI emancipated -for COP 2025-",
+            "massive": "DENGEKI emancipated -for COP 2025-"
         }
     },
     {
@@ -6365,6 +8142,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "TangScend -HYPERDRIVE-",
+            "invaded": "TangScend -HYPERDRIVE-",
+            "massive": "TangScend -HYPERDRIVE-"
         }
     },
     {
@@ -6383,6 +8165,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 15
+        },
+        "charters": {
+            "detected": "AXERA :: IGNITE!!",
+            "invaded": "AXERA :: IGNITE!!",
+            "massive": "AXERA :: IGNITE!!"
         }
     },
     {
@@ -6401,6 +8188,11 @@
             "detected": 2,
             "invaded": 9,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "名無しの宣教師",
+            "invaded": "名無しの宣教師",
+            "massive": "名無しの宣教師"
         }
     },
     {
@@ -6419,6 +8211,11 @@
             "detected": 6,
             "invaded": 13.4,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "PARA*D Dev Team \"AX\"",
+            "invaded": "PARA*D Dev Team \"AX\"",
+            "massive": "PARA*D Dev Team"
         }
     },
     {
@@ -6437,6 +8234,11 @@
             "detected": 3,
             "invaded": 9,
             "massive": 14.7
+        },
+        "charters": {
+            "detected": "Snorkel",
+            "invaded": "Snorkel",
+            "massive": "Snorkel+SR"
         }
     },
     {
@@ -6455,6 +8257,11 @@
             "detected": 2,
             "invaded": 7,
             "massive": 13.7
+        },
+        "charters": {
+            "detected": "TPRT Wen",
+            "invaded": "TPRT Wen",
+            "massive": "TPRT Wen"
         }
     },
     {
@@ -6473,6 +8280,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "!?紫猫?!",
+            "invaded": "!?紫猫?!",
+            "massive": "!?紫猫?!"
         }
     },
     {
@@ -6491,6 +8303,11 @@
             "detected": 7,
             "invaded": 13.8,
             "massive": 16.6
+        },
+        "charters": {
+            "detected": "Forbidden Factor -for COP 2026-",
+            "invaded": "Forbidden Factor -for COP 2026-",
+            "massive": "Forbidden Factor -for COP 2026-"
         }
     },
     {
@@ -6509,6 +8326,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "AXERA :: Evolution of COP",
+            "invaded": "AXERA :: Evolution of COP",
+            "massive": "AXERA :: Evolution of COP"
         }
     },
     {
@@ -6527,6 +8349,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "PANDA×PENGUiN △▽絶対零度へ▽△",
+            "invaded": "PANDA×PENGUiN △▽絶対零度へ▽△",
+            "massive": "PANDA×PENGUiN △▽絶対零度へ▽△"
         }
     },
     {
@@ -6545,6 +8372,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -6563,6 +8395,11 @@
             "detected": 5,
             "invaded": 12.5,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "AXERA",
+            "invaded": "AXERA",
+            "massive": "AXERA"
         }
     },
     {
@@ -6581,6 +8418,11 @@
             "detected": 0,
             "invaded": 0,
             "massive": 0
+        },
+        "charters": {
+            "detected": "???",
+            "invaded": "???",
+            "massive": "???"
         }
     },
     {
@@ -6600,6 +8442,12 @@
             "invaded": 10,
             "massive": 15.5,
             "reboot": 15.8
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend",
+            "reboot": "TangScend REBOOT"
         }
     },
     {
@@ -6619,6 +8467,12 @@
             "invaded": 9,
             "massive": 12.5,
             "reboot": 15.3
+        },
+        "charters": {
+            "detected": "ScendRez",
+            "invaded": "ScendRez",
+            "massive": "ScendRez",
+            "reboot": "Francesca"
         }
     },
     {
@@ -6637,6 +8491,11 @@
             "detected": 5,
             "invaded": 10,
             "massive": 15.2
+        },
+        "charters": {
+            "detected": "axeRadas",
+            "invaded": "axeRadas",
+            "massive": "axeRadas"
         }
     },
     {
@@ -6656,6 +8515,12 @@
             "invaded": 9,
             "massive": 14.2,
             "reboot": 15.7
+        },
+        "charters": {
+            "detected": "Ctymax feat. AX",
+            "invaded": "Ctymax feat. AX",
+            "massive": "Ctymax feat. AX",
+            "reboot": "ScendRez And lino!!"
         }
     },
     {
@@ -6674,6 +8539,11 @@
             "detected": 4,
             "invaded": 9,
             "massive": 14.9
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino+SR"
         }
     },
     {
@@ -6692,6 +8562,11 @@
             "detected": 4,
             "invaded": 11,
             "massive": 14.4
+        },
+        "charters": {
+            "detected": "AX+lino",
+            "invaded": "AX",
+            "massive": "AX+lino"
         }
     },
     {
@@ -6710,6 +8585,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 14.1
+        },
+        "charters": {
+            "detected": "First Strike",
+            "invaded": "Exact Wallbanging",
+            "massive": "Golden Headshot"
         }
     },
     {
@@ -6728,6 +8608,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.9
+        },
+        "charters": {
+            "detected": "ScendRez.SA",
+            "invaded": "ScendRez.SA",
+            "massive": "ScendRez.SA"
         }
     },
     {
@@ -6746,6 +8631,11 @@
             "detected": 5,
             "invaded": 9.5,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "Oath of \"X\" -Awake-",
+            "invaded": "Oath of \"X\" -Alive-",
+            "massive": "Oath of \"X\" -Align-"
         }
     },
     {
@@ -6764,6 +8654,11 @@
             "detected": 3,
             "invaded": 10.5,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "1+1=12",
+            "invaded": "1+1=12.9",
+            "massive": "1+1=13.9"
         }
     },
     {
@@ -6783,6 +8678,12 @@
             "invaded": 9.5,
             "massive": 15.2,
             "reboot": 15.8
+        },
+        "charters": {
+            "detected": "ScendRez",
+            "invaded": "ScendRez",
+            "massive": "ScendRez",
+            "reboot": "ScendRez"
         }
     },
     {
@@ -6801,6 +8702,11 @@
             "detected": 3,
             "invaded": 10.5,
             "massive": 15
+        },
+        "charters": {
+            "detected": "AXERA!",
+            "invaded": "AXERA...",
+            "massive": "AXERA?"
         }
     },
     {
@@ -6819,6 +8725,11 @@
             "detected": 4,
             "invaded": 9.5,
             "massive": 14.2
+        },
+        "charters": {
+            "detected": "存在証明 [A]",
+            "invaded": "存在証明 [E]",
+            "massive": "存在証明 [X]"
         }
     },
     {
@@ -6837,6 +8748,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -6855,6 +8771,11 @@
             "detected": 4,
             "invaded": 8,
             "massive": 15
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -6873,6 +8794,11 @@
             "detected": 5,
             "invaded": 10.5,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "Alterspect: NULL",
+            "invaded": "Alterspect: NULL",
+            "massive": "Alterspect: NULL"
         }
     },
     {
@@ -6891,6 +8817,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "Kretz",
+            "invaded": "Kretz",
+            "massive": "Kretz"
         }
     },
     {
@@ -6909,6 +8840,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "AX: PARADIGM [REBOOT]",
+            "invaded": "AX: PARADIGM [REBOOT]",
+            "massive": "AX: PARADIGM [REBOOT]"
         }
     },
     {
@@ -6927,6 +8863,11 @@
             "detected": 4,
             "invaded": 9.5,
             "massive": 14.1
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -6945,6 +8886,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 14.4
+        },
+        "charters": {
+            "detected": "AXERA@非虚構少年",
+            "invaded": "AXERA@非虚構少年",
+            "massive": "AXERA@非虚構少年"
         }
     },
     {
@@ -6963,6 +8909,11 @@
             "detected": 2,
             "invaded": 7,
             "massive": 12.5
+        },
+        "charters": {
+            "detected": "凛源",
+            "invaded": "凛源",
+            "massive": "凛源"
         }
     },
     {
@@ -6981,6 +8932,11 @@
             "detected": 2,
             "invaded": 7,
             "massive": 12
+        },
+        "charters": {
+            "detected": "再瞬",
+            "invaded": "再瞬",
+            "massive": "再瞬"
         }
     },
     {
@@ -6999,6 +8955,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "Sileary「最初」",
+            "invaded": "Sileary「最初」",
+            "massive": "Sileary「最初」"
         }
     },
     {
@@ -7017,6 +8978,11 @@
             "detected": 5,
             "invaded": 10,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "山刀※空の宝石",
+            "invaded": "山刀※空の宝石",
+            "massive": "山刀※空の宝石"
         }
     },
     {
@@ -7035,6 +9001,11 @@
             "detected": 4,
             "invaded": 11,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "AuRousKiNN+SR",
+            "invaded": "RousKiAuNN+SR",
+            "massive": "uKRisNuoAN+eScneRdz"
         }
     },
     {
@@ -7053,6 +9024,11 @@
             "detected": 4,
             "invaded": 12.5,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -7071,6 +9047,11 @@
             "detected": 2,
             "invaded": 10.5,
             "massive": 14.4
+        },
+        "charters": {
+            "detected": "RvPloysic",
+            "invaded": "RvPloysic",
+            "massive": "RvPloysic"
         }
     },
     {
@@ -7089,6 +9070,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "AXERA -in my best dream-",
+            "invaded": "AXERA -in my best dream-",
+            "massive": "AXERA -in my best dream-"
         }
     },
     {
@@ -7107,6 +9093,11 @@
             "detected": 6,
             "invaded": 13.3,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "Synthesis.detect(); //Note_Designer_SR",
+            "invaded": "Synthesis.invade(); //Note_Designer_SR",
+            "massive": "Synthesis.mass(); //Note_Designer_SR"
         }
     },
     {
@@ -7125,6 +9116,11 @@
             "detected": 4,
             "invaded": 10,
             "massive": 15.2
+        },
+        "charters": {
+            "detected": "Woven Tales of 1096 Nights (Note Des. SR)",
+            "invaded": "Woven Tales of 1096 Nights (Note Des. SR)",
+            "massive": "Woven Tales of 1096 Nights (Note Des. SR)"
         }
     },
     {
@@ -7143,6 +9139,11 @@
             "detected": 8,
             "invaded": 8.5,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "THE PURPLERAVER \"AXERA\"",
+            "invaded": "THE PURPLERAVER \"AXERA\"",
+            "massive": "THE PURPLERAVER \"AXERA\""
         }
     },
     {
@@ -7162,6 +9163,12 @@
             "invaded": 11.5,
             "massive": 15.6,
             "reboot": 16.5
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend -ater-",
+            "reboot": "TangScend -albus-"
         }
     },
     {
@@ -7180,6 +9187,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 16.2
+        },
+        "charters": {
+            "detected": "APOCALYPSIS DESCENDENTIS",
+            "invaded": "APOCALYPSIS DESCENDENTIS",
+            "massive": "APOCALYPSIS DESCENDENTIS"
         }
     },
     {
@@ -7198,6 +9210,11 @@
             "detected": 4,
             "invaded": 12,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "夜の隙間(T)",
+            "invaded": "夜の隙間(I)",
+            "massive": "夜の隙間(P) //rev. SR"
         }
     },
     {
@@ -7217,6 +9234,12 @@
             "invaded": 10.5,
             "massive": 14.6,
             "reboot": 16.6
+        },
+        "charters": {
+            "detected": "Sileary.",
+            "invaded": "Sileary.",
+            "massive": "Kretz.",
+            "reboot": "Sileary \"Is the warmth real?\""
         }
     },
     {
@@ -7235,6 +9258,11 @@
             "detected": 6,
             "invaded": 13,
             "massive": 16.3
+        },
+        "charters": {
+            "detected": "AXERA or mitanashi?",
+            "invaded": "AXERA or mitanashi?",
+            "massive": "AXERA or mitanashi?"
         }
     },
     {
@@ -7253,6 +9281,11 @@
             "detected": 0,
             "invaded": 0,
             "massive": 0
+        },
+        "charters": {
+            "detected": "???",
+            "invaded": "???",
+            "massive": "???"
         }
     },
     {
@@ -7271,6 +9304,11 @@
             "detected": 0,
             "invaded": 0,
             "massive": 0
+        },
+        "charters": {
+            "detected": "???",
+            "invaded": "???",
+            "massive": "???"
         }
     },
     {
@@ -7289,6 +9327,11 @@
             "detected": 0,
             "invaded": 0,
             "massive": 0
+        },
+        "charters": {
+            "detected": "???",
+            "invaded": "???",
+            "massive": "???"
         }
     },
     {
@@ -7307,6 +9350,11 @@
             "detected": 0,
             "invaded": 0,
             "massive": 0
+        },
+        "charters": {
+            "detected": "???",
+            "invaded": "???",
+            "massive": "???"
         }
     },
     {
@@ -7325,6 +9373,11 @@
             "detected": 2,
             "invaded": 7,
             "massive": 12
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "AxEradaS",
+            "massive": "AxEradaS+SR"
         }
     },
     {
@@ -7343,6 +9396,11 @@
             "detected": 3,
             "invaded": 7,
             "massive": 11
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -7361,6 +9419,11 @@
             "detected": 2,
             "invaded": 9,
             "massive": 14.2
+        },
+        "charters": {
+            "detected": "KYOU YO ri YA",
+            "invaded": "KAKiTSUKE KE SA n",
+            "massive": "KASA no TSUYU"
         }
     },
     {
@@ -7379,6 +9442,11 @@
             "detected": 5,
             "invaded": 9,
             "massive": 14.5
+        },
+        "charters": {
+            "detected": "That tiger",
+            "invaded": "That tiger",
+            "massive": "Ctymax feat. That tiger"
         }
     },
     {
@@ -7397,6 +9465,11 @@
             "detected": 2,
             "invaded": 8,
             "massive": 13.3
+        },
+        "charters": {
+            "detected": "AX",
+            "invaded": "AX",
+            "massive": "AX+lino"
         }
     },
     {
@@ -7415,6 +9488,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 13.9
+        },
+        "charters": {
+            "detected": "AXERA",
+            "invaded": "AXERA",
+            "massive": "AXERA"
         }
     },
     {
@@ -7433,6 +9511,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 14.5
+        },
+        "charters": {
+            "detected": "Latency+SR",
+            "invaded": "Latency+TangScend",
+            "massive": "Latency+TangScend"
         }
     },
     {
@@ -7451,6 +9534,11 @@
             "detected": 4,
             "invaded": 9.5,
             "massive": 14.8
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "AuRousKiNN & Latency"
         }
     },
     {
@@ -7469,6 +9557,11 @@
             "detected": 3,
             "invaded": 8,
             "massive": 11
+        },
+        "charters": {
+            "detected": "JUMPo",
+            "invaded": "PMUJo",
+            "massive": "JUMPo"
         }
     },
     {
@@ -7488,6 +9581,12 @@
             "invaded": 11.5,
             "massive": 14.5,
             "reboot": 15.5
+        },
+        "charters": {
+            "detected": "PureWhite",
+            "invaded": "PureWhite+SR",
+            "massive": "PureWhite",
+            "reboot": "lino ⇆ mitanashi"
         }
     },
     {
@@ -7506,6 +9605,11 @@
             "detected": 4,
             "invaded": 9,
             "massive": 13.2
+        },
+        "charters": {
+            "detected": "AX -the origin-",
+            "invaded": "AX -the origin-",
+            "massive": "AX -the origin-"
         }
     },
     {
@@ -7524,6 +9628,11 @@
             "detected": 3,
             "invaded": 8.5,
             "massive": 13.7
+        },
+        "charters": {
+            "detected": "KLEarth",
+            "invaded": "KLEarth",
+            "massive": "KLEarth\n『シスタ・フィオーレン』"
         }
     },
     {
@@ -7542,6 +9651,11 @@
             "detected": 4,
             "invaded": 8,
             "massive": 14
+        },
+        "charters": {
+            "detected": "山刀: Mark.09",
+            "invaded": "山刀: Mark.09",
+            "massive": "山刀: Mark.09"
         }
     },
     {
@@ -7560,6 +9674,11 @@
             "detected": 0,
             "invaded": 0,
             "massive": 0
+        },
+        "charters": {
+            "detected": "???",
+            "invaded": "???",
+            "massive": "???"
         }
     },
     {
@@ -7579,6 +9698,12 @@
             "invaded": 12,
             "massive": 16.2,
             "reboot": 16.3
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "レイ+SR",
+            "reboot": "みんなへの純白"
         }
     },
     {
@@ -7597,6 +9722,11 @@
             "detected": 1,
             "invaded": 7,
             "massive": 13.5
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend -Pourquoi-"
         }
     },
     {
@@ -7615,6 +9745,11 @@
             "detected": 3,
             "invaded": 10.5,
             "massive": 15.1
+        },
+        "charters": {
+            "detected": "Rhezobar -Form P-",
+            "invaded": "Rhezobar -Form P-",
+            "massive": "Rhezobar -Form P-"
         }
     },
     {
@@ -7633,6 +9768,11 @@
             "detected": 3,
             "invaded": 10,
             "massive": 14.1
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -7651,6 +9791,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 15.2
+        },
+        "charters": {
+            "detected": "that hopes...",
+            "invaded": "that hopes...",
+            "massive": "that hopes..."
         }
     },
     {
@@ -7670,6 +9815,12 @@
             "invaded": 11.5,
             "massive": 14,
             "reboot": 14.8
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend",
+            "reboot": "PANDA×PENGUiN"
         }
     },
     {
@@ -7688,6 +9839,11 @@
             "detected": 4,
             "invaded": 11.5,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -7706,6 +9862,11 @@
             "detected": 3,
             "invaded": 8,
             "massive": 12.5
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino+SR",
+            "massive": "lino+SR"
         }
     },
     {
@@ -7724,6 +9885,12 @@
             "detected": 2,
             "invaded": 7,
             "massive": 11.5
+        },
+        "charters": {
+            "detected": "Disappeared Moon",
+            "invaded": "Shattered Moon",
+            "massive": "Lightened Moon",
+            "reboot": "Eclipsed Moon"
         }
     },
     {
@@ -7742,6 +9909,11 @@
             "detected": 5,
             "invaded": 12.5,
             "massive": 16.5
+        },
+        "charters": {
+            "detected": "「ℵ-凛」",
+            "invaded": "「ℵ-凛」",
+            "massive": "「ℵ-凛」"
         }
     },
     {
@@ -7761,6 +9933,12 @@
             "invaded": 10.5,
             "massive": 15.1,
             "reboot": 16.4
+        },
+        "charters": {
+            "detected": "辣子鸡",
+            "invaded": "辣子鸡",
+            "massive": "辣子鸡 (AX 2022 Remaster)",
+            "reboot": "lino"
         }
     },
     {
@@ -7779,6 +9957,11 @@
             "detected": 4,
             "invaded": 9.5,
             "massive": 14.2
+        },
+        "charters": {
+            "detected": "MTNS -to the starlights-",
+            "invaded": "MTNS -to the starlights-",
+            "massive": "MTNS -to the starlights-"
         }
     },
     {
@@ -7797,6 +9980,11 @@
             "detected": 4,
             "invaded": 12,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "†ino",
+            "invaded": "†ino",
+            "massive": "†ino"
         }
     },
     {
@@ -7815,6 +10003,11 @@
             "detected": 4,
             "invaded": 11.5,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "lino",
+            "massive": "lino"
         }
     },
     {
@@ -7833,6 +10026,11 @@
             "detected": 3,
             "invaded": 8,
             "massive": 13.4
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -7851,6 +10049,11 @@
             "detected": 3,
             "invaded": 9.5,
             "massive": 15.2
+        },
+        "charters": {
+            "detected": "ScendRez",
+            "invaded": "ScendRez",
+            "massive": "ScendRez"
         }
     },
     {
@@ -7869,6 +10072,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 16
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -7887,6 +10095,11 @@
             "detected": 5,
             "invaded": 10,
             "massive": 15.2
+        },
+        "charters": {
+            "detected": "l.i.n.o.",
+            "invaded": "l.i.n.o.",
+            "massive": "l.i.n.o."
         }
     },
     {
@@ -7905,6 +10118,11 @@
             "detected": 3,
             "invaded": 11.5,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "AxEradaS",
+            "massive": "AX × SR"
         }
     },
     {
@@ -7923,6 +10141,11 @@
             "detected": 5,
             "invaded": 11,
             "massive": 15.7
+        },
+        "charters": {
+            "detected": "PureWhite",
+            "invaded": "PureWhite",
+            "massive": "Tinwhite-lattice Waltz"
         }
     },
     {
@@ -7941,6 +10164,11 @@
             "detected": 6,
             "invaded": 12.5,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "ScendRez -Limitation-",
+            "invaded": "ScendRez -Realization-",
+            "massive": "ScendRez -Silent-"
         }
     },
     {
@@ -7959,6 +10187,11 @@
             "detected": 0,
             "invaded": 0,
             "massive": 0
+        },
+        "charters": {
+            "detected": "???",
+            "invaded": "???",
+            "massive": "???"
         }
     },
     {
@@ -7977,6 +10210,11 @@
             "detected": 5,
             "invaded": 12.5,
             "massive": 15.9
+        },
+        "charters": {
+            "detected": "ALT3RSP3CT",
+            "invaded": "ALT3RSP3CT",
+            "massive": "ALT3RSP3CT vs. KR3TZ"
         }
     },
     {
@@ -7995,6 +10233,11 @@
             "detected": 4,
             "invaded": 9.5,
             "massive": 15.4
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend -the Oblivion-"
         }
     },
     {
@@ -8013,6 +10256,11 @@
             "detected": 4,
             "invaded": 11.5,
             "massive": 14.4
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "AxEradaS",
+            "massive": "AxEradaS vs. TangScend"
         }
     },
     {
@@ -8031,6 +10279,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 16.4
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -8049,6 +10302,11 @@
             "detected": 6,
             "invaded": 13.3,
             "massive": 16.2
+        },
+        "charters": {
+            "detected": "lino",
+            "invaded": "TangScend",
+            "massive": "SRAX \"Abendregen\""
         }
     },
     {
@@ -8067,6 +10325,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 16.1
+        },
+        "charters": {
+            "detected": "TangScend",
+            "invaded": "TangScend",
+            "massive": "TangScend"
         }
     },
     {
@@ -8085,6 +10348,11 @@
             "detected": 6,
             "invaded": 12,
             "massive": 15.8
+        },
+        "charters": {
+            "detected": "TATERENDA MAGICIAN",
+            "invaded": "TATERENDA MAGICIAN",
+            "massive": "TATERENDA MAGICIAN"
         }
     },
     {
@@ -8103,6 +10371,11 @@
             "detected": 4,
             "invaded": 10.5,
             "massive": 15.5
+        },
+        "charters": {
+            "detected": "観測者// CODE:三夕那識",
+            "invaded": "観測者// CODE:三夕那識",
+            "massive": "観測者// CODE:三夕那識"
         }
     },
     {
@@ -8121,6 +10394,11 @@
             "detected": 5,
             "invaded": 11.5,
             "massive": 15.3
+        },
+        "charters": {
+            "detected": "Initializing: [AREA X]",
+            "invaded": "Initializing: [AREA X]",
+            "massive": "Initializing: [AREA X]"
         }
     },
     {
@@ -8139,6 +10417,11 @@
             "detected": 5,
             "invaded": 12,
             "massive": 15.6
+        },
+        "charters": {
+            "detected": "lino as GOODBRO",
+            "invaded": "lino as GOODBRO",
+            "massive": "lino as GOODBRO"
         }
     },
     {
@@ -8157,6 +10440,11 @@
             "detected": 7,
             "invaded": 13.4,
             "massive": 16.6
+        },
+        "charters": {
+            "detected": "三回目Traveler Scend",
+            "invaded": "三回目Traveler Scend",
+            "massive": "三回目Traveler Scend"
         }
     },
     {
@@ -8175,6 +10463,11 @@
             "detected": 7,
             "invaded": 13.6,
             "massive": 16.7
+        },
+        "charters": {
+            "detected": "Every \"END\" is a new \"BEGINNING\". // AxEradaS",
+            "invaded": "Every \"END\" is a new \"BEGINNING\". // AxEradaS",
+            "massive": "Every \"END\" is a new \"BEGINNING\". // AxEradaS"
         }
     }
 ]

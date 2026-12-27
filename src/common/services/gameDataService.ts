@@ -47,6 +47,7 @@ interface SongData {
         massive: number;
         reboot: number;
     };
+    charters?: Record<string, string>;
 }
 
 interface RankReward {

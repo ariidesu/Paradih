@@ -34,13 +34,22 @@ const data = JSON.parse(fs.readFileSync(rawDataPath, "utf8"));
             .toLowerCase();
         const foundSongData = filteredData.find((entry) => entry.title == sanitizedTitle || entry.wikiId == sanitizedTitle || entry.wikiId == dataSongId);
         const charts = { detected: 0, invaded: 0, massive: 0 };
+        const charters = {};
         if (foundSongData) {
             song.charts.forEach((chart) => {
-                if (foundSongData.charts[difficultyMapping[chart.difficulty]]) {
-                    charts[difficultyMapping[chart.difficulty]] = foundSongData.charts[difficultyMapping[chart.difficulty]].const;
+                const diff = difficultyMapping[chart.difficulty];
+                if (foundSongData.charts[diff]) {
+                    charts[diff] = foundSongData.charts[diff].const;
                 }
             });
         }
+        song.charts.forEach((chart) => {
+            const diff = difficultyMapping[chart.difficulty];
+            const noter = (chart.noter ?? chart.charter ?? "").trim();
+            if (diff && noter) {
+                charters[diff] = noter;
+            }
+        });
 
         return {
             songId: song.address,
@@ -55,6 +64,7 @@ const data = JSON.parse(fs.readFileSync(rawDataPath, "utf8"));
                 z: song.updateVersion.z,
             },
             charts: charts,
+            ...(Object.keys(charters).length > 0 ? { charters } : {}),
         };
     });
 
