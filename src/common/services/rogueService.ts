@@ -419,7 +419,7 @@ export function buildRunView(run: RogueRunDoc) {
     const deck = (run.deck || []) as RogueDeckCard[];
     const active = run.activeNode as RogueNodeView | null;
     return {
-        play_id: String(run._id),
+        play_id: run.id,
         mode: run.mode,
         difficulty: run.difficulty,
         party: run.party as RoguePartyMember[],
@@ -677,7 +677,7 @@ export function buildRogueService(app: FastifyInstance) {
         const endedAt = nowSec();
         const pointsAwarded = Math.max(0, Math.floor(run.totalScore / 1000));
         const finalResult: RogueRunResult = {
-            play_id: String(run._id),
+            play_id: run.id,
             outcome,
             end_reason: endReason,
             final_score: run.totalScore,
@@ -885,7 +885,7 @@ export function buildRogueService(app: FastifyInstance) {
             if (existing) {
                 return {
                     status: "OK",
-                    exchange_id: String(existing._id),
+                    exchange_id: existing.id,
                     request_id: existing.requestId,
                     product_id: existing.productId,
                     catalog_version: existing.catalogVersion,
@@ -900,12 +900,15 @@ export function buildRogueService(app: FastifyInstance) {
 
             const shopData = app.gameDataService.getRogueData().shop;
             if (body.catalog_version !== shopData.catalog_version) {
-                throw new RogueApiError(409, "CATALOG_VERSION_MISMATCH");
+                throw new RogueApiError(409, "SHOP_UPDATED");
             }
 
             const item = shopData.items.find((it) => it.product_id === body.product_id);
-            if (!item || !item.enabled) {
-                throw new RogueApiError(400, "INVALID_ARGUMENT");
+            if (!item) {
+                throw new RogueApiError(404, "PRODUCT_NOT_FOUND");
+            }
+            if (!item.enabled) {
+                throw new RogueApiError(409, "UNAVAILABLE");
             }
             if (item.expires_at !== null && item.expires_at <= nowSec()) {
                 throw new RogueApiError(409, "ITEM_EXPIRED");
@@ -987,7 +990,7 @@ export function buildRogueService(app: FastifyInstance) {
 
             return {
                 status: "OK",
-                exchange_id: String(record._id),
+                exchange_id: record.id,
                 request_id: record.requestId,
                 product_id: record.productId,
                 catalog_version: record.catalogVersion,
@@ -1003,13 +1006,7 @@ export function buildRogueService(app: FastifyInstance) {
         async getCurrentPlay(user: UserDoc, playId?: string) {
             let run: RogueRunDoc | null = null;
             if (playId && playId.length > 0) {
-                if (!Types.ObjectId.isValid(playId)) {
-                    throw new RogueApiError(400, "INVALID_ARGUMENT");
-                }
-                run = await RogueRun.findOne({ _id: playId, userId: user._id });
-                if (!run) {
-                    return { status: "OK", current_play: null };
-                }
+                run = await findUserRunOrThrow(user, playId);
             } else {
                 const rogue = ensureUserRogue(user);
                 if (rogue.currentPlayId && Types.ObjectId.isValid(rogue.currentPlayId)) {
@@ -1037,10 +1034,9 @@ export function buildRogueService(app: FastifyInstance) {
             const run = await findUserRunOrThrow(user, query.play_id);
             const offset = query.offset !== undefined ? Number.parseInt(query.offset, 10) : 0;
             const limit = query.limit !== undefined ? Number.parseInt(query.limit, 10) : 100;
-            if (!Number.isInteger(offset) || offset < 0 || !Number.isInteger(limit) || limit <= 0) {
+            if (!Number.isInteger(offset) || offset < 0 || !Number.isInteger(limit) || limit <= 0 || limit > 100) {
                 throw new RogueApiError(400, "INVALID_ARGUMENT");
             }
-            const clampedLimit = Math.min(limit, 200);
             const zone = query.zone;
             const validZones = new Set(["draw", "hand", "in_play", "discard", "exhaust"]);
             if (zone !== undefined && zone !== "" && !validZones.has(zone)) {
@@ -1050,14 +1046,14 @@ export function buildRogueService(app: FastifyInstance) {
             const deck = (run.deck || []) as RogueDeckCard[];
             const filtered = zone ? deck.filter((c) => c.zone === zone) : deck;
             const page = filtered
-                .slice(offset, offset + clampedLimit)
+                .slice(offset, offset + limit)
                 .map((c) => formatDeckCard(c, c.zone === "hand"));
 
             return {
                 status: "OK",
-                play_id: String(run._id),
+                play_id: run.id,
                 offset,
-                limit: clampedLimit,
+                limit,
                 total: filtered.length,
                 cards: page,
             };
@@ -1070,10 +1066,9 @@ export function buildRogueService(app: FastifyInstance) {
             const run = await findUserRunOrThrow(user, query.play_id);
             const offset = query.offset !== undefined ? Number.parseInt(query.offset, 10) : 0;
             const limit = query.limit !== undefined ? Number.parseInt(query.limit, 10) : 100;
-            if (!Number.isInteger(offset) || offset < 0 || !Number.isInteger(limit) || limit <= 0) {
+            if (!Number.isInteger(offset) || offset < 0 || !Number.isInteger(limit) || limit <= 0 || limit > 100) {
                 throw new RogueApiError(400, "INVALID_ARGUMENT");
             }
-            const clampedLimit = Math.min(limit, 200);
 
             const allNodes: RogueNodeView[] = [...((run.nodes || []) as RogueNodeView[])];
             const active = run.activeNode as RogueNodeView | null;
@@ -1087,12 +1082,12 @@ export function buildRogueService(app: FastifyInstance) {
                     ? allNodes.filter((n) => n.node.node_id === nodeIdFilter)
                     : allNodes;
 
-            const page = filtered.slice(offset, offset + clampedLimit).map(sanitizeNodeView);
+            const page = filtered.slice(offset, offset + limit).map(sanitizeNodeView);
             return {
                 status: "OK",
-                play_id: String(run._id),
+                play_id: run.id,
                 offset,
-                limit: clampedLimit,
+                limit,
                 total: filtered.length,
                 nodes: page,
             };
@@ -1102,7 +1097,7 @@ export function buildRogueService(app: FastifyInstance) {
             const run = await findUserRunOrThrow(user, query.play_id);
             return {
                 status: "OK",
-                play_id: String(run._id),
+                play_id: run.id,
                 run_status: run.runStatus,
                 final_result: run.finalResult ?? null,
             };
@@ -1120,14 +1115,16 @@ export function buildRogueService(app: FastifyInstance) {
                 typeof body.mode !== "string" ||
                 typeof body.difficulty !== "number" ||
                 !Number.isInteger(body.difficulty) ||
-                !Array.isArray(body.party) ||
-                body.party.length !== 3
+                !Array.isArray(body.party)
             ) {
                 throw new RogueApiError(400, "INVALID_ARGUMENT");
             }
 
-            if (!config.enabled_modes.includes(body.mode)) {
-                throw new RogueApiError(400, "INVALID_ARGUMENT");
+            if (
+                !config.enabled_modes.includes(body.mode) ||
+                (body.mode === "endless" && !ensureUserRogue(user).endlessUnlocked)
+            ) {
+                throw new RogueApiError(409, "MODE_NOT_ENABLED");
             }
             if (!config.difficulties.includes(body.difficulty)) {
                 throw new RogueApiError(400, "INVALID_ARGUMENT");
@@ -1136,6 +1133,10 @@ export function buildRogueService(app: FastifyInstance) {
             const existingActive = await RogueRun.findOne({ userId: user._id, runStatus: "active" });
             if (existingActive) {
                 throw new RogueApiError(409, "ACTIVE_PLAY_EXISTS");
+            }
+
+            if (body.party.length !== 3) {
+                throw new RogueApiError(400, "INVALID_PARTY");
             }
 
             const { selectable_skin } = await getSelectableSkins(user);
@@ -1150,21 +1151,21 @@ export function buildRogueService(app: FastifyInstance) {
                     typeof (entry as { character_id?: unknown }).character_id !== "string" ||
                     typeof (entry as { skin_id?: unknown }).skin_id !== "string"
                 ) {
-                    throw new RogueApiError(400, "INVALID_ARGUMENT");
+                    throw new RogueApiError(400, "INVALID_PARTY");
                 }
                 const { character_id, skin_id } = entry as { character_id: string; skin_id: string };
                 if (seenChars.has(character_id)) {
-                    throw new RogueApiError(400, "INVALID_ARGUMENT");
+                    throw new RogueApiError(400, "INVALID_PARTY");
                 }
                 const allowed = selectable_skin[character_id];
                 if (!allowed || !allowed.includes(skin_id)) {
-                    throw new RogueApiError(400, "INVALID_ARGUMENT");
+                    throw new RogueApiError(403, "SKIN_NOT_SELECTABLE");
                 }
                 const skinCfg = config.skins.find(
                     (s) => s.character_id === character_id && s.skin_id === skin_id,
                 );
                 if (!skinCfg) {
-                    throw new RogueApiError(400, "INVALID_ARGUMENT");
+                    throw new RogueApiError(403, "SKIN_NOT_SELECTABLE");
                 }
 
                 seenChars.add(character_id);
@@ -1227,9 +1228,9 @@ export function buildRogueService(app: FastifyInstance) {
 
             await User.updateOne(
                 { _id: user._id },
-                { $set: { "rogue.currentPlayId": String(run._id) } },
+                { $set: { "rogue.currentPlayId": run.id } },
             );
-            ensureUserRogue(user).currentPlayId = String(run._id);
+            ensureUserRogue(user).currentPlayId = run.id;
 
             return {
                 status: "OK",
@@ -1241,7 +1242,7 @@ export function buildRogueService(app: FastifyInstance) {
             user: UserDoc,
             body: { play_id?: unknown; node_index?: unknown } | undefined,
         ) {
-            if (!body || typeof body.node_index !== "number" || !Number.isInteger(body.node_index)) {
+            if (!body || typeof body.node_index !== "number" || !Number.isInteger(body.node_index) || body.node_index < 1) {
                 throw new RogueApiError(400, "INVALID_ARGUMENT");
             }
             const run = await findUserRunOrThrow(user, body.play_id);
@@ -1250,12 +1251,11 @@ export function buildRogueService(app: FastifyInstance) {
             }
 
             const nodeMap = (run.nodeMap || []) as RogueNodeMapEntry[];
-            if (
-                body.node_index < 1 ||
-                body.node_index > nodeMap.length ||
-                body.node_index !== run.currentNodeIndex
-            ) {
+            if (body.node_index > nodeMap.length) {
                 throw new RogueApiError(400, "INVALID_ARGUMENT");
+            }
+            if (body.node_index !== run.currentNodeIndex) {
+                throw new RogueApiError(409, "STATE_CONFLICT");
             }
 
             const mapEntry = nodeMap[body.node_index - 1];
@@ -1326,6 +1326,7 @@ export function buildRogueService(app: FastifyInstance) {
                 !body ||
                 typeof body.node_id !== "string" ||
                 !Array.isArray(body.card_instance_ids) ||
+                body.card_instance_ids.length === 0 ||
                 !body.card_instance_ids.every((id): id is string => typeof id === "string")
             ) {
                 throw new RogueApiError(400, "INVALID_ARGUMENT");
@@ -1347,7 +1348,7 @@ export function buildRogueService(app: FastifyInstance) {
                 uniqueIds.size !== body.card_instance_ids.length ||
                 body.card_instance_ids.length < active.node.min_play_count
             ) {
-                throw new RogueApiError(400, "INVALID_ARGUMENT");
+                throw new RogueApiError(400, "INVALID_CARDS");
             }
 
             const deck = (run.deck || []) as RogueDeckCard[];
@@ -1372,11 +1373,11 @@ export function buildRogueService(app: FastifyInstance) {
                 const instId = body.card_instance_ids[i];
                 const inst = deckById.get(instId);
                 if (!inst || inst.zone !== "hand") {
-                    throw new RogueApiError(400, "INVALID_ARGUMENT");
+                    throw new RogueApiError(400, "INVALID_CARDS");
                 }
                 const cfg = cardMap.get(inst.card_id);
                 if (!cfg) {
-                    throw new RogueApiError(400, "INVALID_ARGUMENT");
+                    throw new RogueApiError(400, "INVALID_CARDS");
                 }
                 selectedInstances.push({
                     instance: inst,
@@ -2188,10 +2189,12 @@ export function buildRogueService(app: FastifyInstance) {
                 !active ||
                 active.node.node_id !== body.node_id ||
                 active.node_progress.phase !== "playing" ||
-                !active.current_attempt ||
-                active.current_attempt.attempt_id !== body.attempt_id
+                !active.current_attempt
             ) {
                 throw new RogueApiError(409, "STATE_CONFLICT");
+            }
+            if (active.current_attempt.attempt_id !== body.attempt_id) {
+                throw new RogueApiError(409, "ATTEMPT_NOT_CURRENT");
             }
 
             const snap = active.play_start_snapshot!;
@@ -2262,7 +2265,7 @@ export function buildRogueService(app: FastifyInstance) {
             for (const f of perfFields) {
                 const v = perf[f];
                 if (typeof v !== "number" || !Number.isInteger(v) || v < 0) {
-                    throw new RogueApiError(400, "INVALID_RESULT");
+                    throw new RogueApiError(400, "INVALID_ARGUMENT");
                 }
             }
             const performance = perf as RoguePerformance;
@@ -2273,7 +2276,7 @@ export function buildRogueService(app: FastifyInstance) {
                 performance.lost_count;
 
             if (performance.combo > performance.max_combo || performance.score > 1010000) {
-                throw new RogueApiError(400, "INVALID_RESULT");
+                throw new RogueApiError(400, "INVALID_ARGUMENT");
             }
 
             const run = await findUserRunOrThrow(user, body.play_id);
@@ -2284,17 +2287,19 @@ export function buildRogueService(app: FastifyInstance) {
                 active.node.node_id !== body.node_id ||
                 active.node_progress.phase !== "playing" ||
                 !active.current_attempt ||
-                active.current_attempt.attempt_id !== body.attempt_id ||
                 !active.play_start_snapshot ||
                 !active.card_settlement
             ) {
                 throw new RogueApiError(409, "STATE_CONFLICT");
             }
+            if (active.current_attempt.attempt_id !== body.attempt_id) {
+                throw new RogueApiError(409, "ATTEMPT_NOT_CURRENT");
+            }
 
             const snap = active.play_start_snapshot;
             const sanAfterPlay = Math.round(body.san_after_play);
             if (sanAfterPlay < 0 || sanAfterPlay > run.maxSan) {
-                throw new RogueApiError(400, "INVALID_RESULT");
+                throw new RogueApiError(400, "INVALID_ARGUMENT");
             }
 
             // Validate SAN consistency when no dynamic combo/protection modifiers are present
@@ -2700,7 +2705,7 @@ export function buildRogueService(app: FastifyInstance) {
 
             const candidates = active.reward.candidate_card_ids || [];
             if (!candidates.includes(body.card_id)) {
-                throw new RogueApiError(400, "INVALID_ARGUMENT");
+                throw new RogueApiError(400, "INVALID_REWARD");
             }
 
             const grantedInstanceId = newHexId();
@@ -2749,21 +2754,28 @@ export function buildRogueService(app: FastifyInstance) {
         async abandonPlay(user: UserDoc, body: { play_id?: unknown } | undefined) {
             const run = await findUserRunOrThrow(user, body?.play_id);
             if (run.runStatus !== "active") {
-                throw new RogueApiError(409, "STATE_CONFLICT");
+                return {
+                    status: "OK",
+                    ...buildRunView(run),
+                };
             }
 
             const active = run.activeNode as RogueNodeView | null;
             if (active) {
+                if (active.current_attempt && active.current_attempt.status === "started") {
+                    active.current_attempt.status = "superseded";
+                }
+                const closedOutcome = active.node_progress.outcome ?? "abandoned";
                 active.node_progress = {
                     node_id: active.node.node_id,
                     phase: "closed",
-                    outcome: "abandoned",
+                    outcome: closedOutcome,
                 };
                 run.nodes = [...((run.nodes || []) as RogueNodeView[]), sanitizeNodeView(active)];
                 run.lastClosedNodeId = active.node.node_id;
                 run.lastNodeResult = {
                     node_id: active.node.node_id,
-                    outcome: "abandoned",
+                    outcome: closedOutcome,
                     result: active.node_result ?? null,
                     reward: active.reward ?? null,
                 };
