@@ -134,7 +134,7 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
             const { username, usernameCode, password } = request.body as { username: string, usernameCode: number, password: string };
             if (username && usernameCode) {
                 const existingUser = await app.userService.findByNameAndCode(username, usernameCode);
-                if (existingUser && existingUser._id !== userId) {
+                if (existingUser && existingUser.id !== userId) {
                     reply.statusCode = 409;
                     return { code: "USERNAME_TAKEN", message: "Username is already taken." };
                 }
@@ -144,8 +144,7 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
                 return { code: "INVALID_REQUEST", message: "Both username and usernameCode are required." };
             }
             if (password) {
-                const hashedPassword = await app.userService.hashPassword(password);
-                await app.userService.changePassword(user, hashedPassword);
+                await app.userService.changePassword(user, password);
             }
 
             return { code: "OK" };
@@ -242,7 +241,7 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
             const { username, usernameCode, password } = request.body as { username: string, usernameCode: number, password: string };
             if (username && usernameCode) {
                 const existingUser = await app.userService.findByNameAndCode(username, usernameCode);
-                if (existingUser && existingUser._id !== user._id) {
+                if (existingUser && existingUser.id !== user.id) {
                     reply.statusCode = 409;
                     return { code: "USERNAME_TAKEN", message: "Username is already taken." };
                 }
@@ -252,8 +251,7 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
                 return { code: "INVALID_REQUEST", message: "Both username and usernameCode are required." };
             }
             if (password) {
-                const hashedPassword = await app.userService.hashPassword(password);
-                await app.userService.changePassword(user, hashedPassword);
+                await app.userService.changePassword(user, password);
             }
 
             return { code: "OK" };
@@ -278,8 +276,8 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
 
             const user = await app.userService.createUser(email, password);
             await app.userService.addOwnedItem(user, "backgrounds", "BGDefault");
-            const token = app.authService.issueApiToken(user._id as string, user.email);
-            return { code: "OK", data: { token, userId: user._id } };
+            const token = app.authService.issueApiToken(user.id, user.email);
+            return { code: "OK", data: { token, userId: user.id } };
         }
     )
 
@@ -298,8 +296,8 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
                 return { code: "INVALID_CREDENTIALS", message: "Invalid email or password." };
             }
 
-            const token = app.authService.issueApiToken(user._id as string, user.email);
-            return { code: "OK", data: { token, userId: user._id } };
+            const token = app.authService.issueApiToken(user.id, user.email);
+            return { code: "OK", data: { token, userId: user.id } };
         }
     );
 
@@ -357,8 +355,8 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
                 return { code: "USER_NOT_FOUND", message: "User not found." };
             }
 
-            const token = app.authService.issueApiToken(user._id as string, user.email);
-            return { code: "OK", data: { token, userId: user._id } };
+            const token = app.authService.issueApiToken(user.id, user.email);
+            return { code: "OK", data: { token, userId: user.id } };
         }
     );
 
@@ -378,8 +376,8 @@ const usersRoutes: FastifyPluginAsync = async (app) => {
                 return { code: "USER_NOT_FOUND", message: "User not found." };
             }
 
-            const token = app.authService.issueApiToken(user._id as string, user.email);
-            return { code: "OK", data: { token, userId: user._id } };
+            const token = app.authService.issueApiToken(user.id, user.email);
+            return { code: "OK", data: { token, userId: user.id } };
         }
     );
 
