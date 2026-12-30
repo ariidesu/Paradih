@@ -84,6 +84,16 @@ const serverRoutes: FastifyPluginAsync = async (app) => {
                 lost_count,
             } = body as UploadResultRequest;
 
+            const [prefix, songName] = chart_id.split("/");
+            const songId = prefix && songName ? `${prefix}/${songName}` : "";
+            const userSave = await app.userSaveService.getSave(request.user);
+            const trackUnlockVal = songId ? Number(userSave.data.get(`/trackunlock/${songId}`) ?? 0) : 0;
+            const isUnlocked = Number.isFinite(trackUnlockVal) && trackUnlockVal > 0;
+
+            const previousBest = isUnlocked
+                ? await app.playService.getChartBestPlay(request.user, chart_id)
+                : null;
+
             const newResultEntry = await app.playService.submitPlay(
                 request.user,
                 chart_id,
@@ -94,24 +104,46 @@ const serverRoutes: FastifyPluginAsync = async (app) => {
                 decrypted_plus_count,
                 decrypted_count,
                 received_count,
-                lost_count
+                lost_count,
+                isUnlocked,
             );
 
-            const bestResult = await app.playService.getChartBestPlay(request.user, chart_id);
-            const is_best = bestResult!.score == score;
             const statsMap = await app.playService.getChartPlayStatsForCharts(request.user, [chart_id]);
             const stats = statsMap[chart_id] ?? { playTimes: 0, totalDecrypted: 0, totalReceived: 0, totalLost: 0 };
+
+            if (!isUnlocked) {
+                return {
+                    status: "OK",
+                    result_id: newResultEntry.id,
+                    play_statistic: {
+                        decrypted: stats.totalDecrypted,
+                        received: stats.totalReceived,
+                        lost: stats.totalLost,
+                        play_times: stats.playTimes,
+                    },
+                    rating: request.user.rating,
+                    single_rating: -1,
+                    is_b15: false,
+                    max_rating: -1,
+                    is_best: false,
+                    best_result: null,
+                };
+            }
+
+            const is_best = !previousBest || score > previousBest.score;
             const paradigmOnlineActive = isParadigmOnlineActive(app, request.user);
-            const { season: seasonBestPlays } =
-                await app.playService.getBestPlaysBySeason(request.user);
-            seasonBestPlays.sort((a, b) => b.rating - a.rating);
-            const is_b15 =
-                paradigmOnlineActive &&
-                is_best &&
-                bestResult!.createdAt.getTime() === newResultEntry.createdAt.getTime() &&
-                seasonBestPlays
+            const chartMaxRating = paradigmOnlineActive ? getChartMaxRating(app, chart_id) : -1;
+            const hasValidPoRating = paradigmOnlineActive && chartMaxRating >= 0;
+
+            let is_b15 = false;
+            if (hasValidPoRating && is_best) {
+                const { season: seasonBestPlays } =
+                    await app.playService.getBestPlaysBySeason(request.user);
+                seasonBestPlays.sort((a, b) => b.rating - a.rating);
+                is_b15 = seasonBestPlays
                     .slice(0, 15)
                     .some((play) => play.chartId === chart_id);
+            }
 
             return {
                 status: "OK",
@@ -124,29 +156,27 @@ const serverRoutes: FastifyPluginAsync = async (app) => {
                     play_times: stats.playTimes
                 },
                 rating: request.user.rating,
-                single_rating: paradigmOnlineActive ? newResultEntry.rating : -1,
+                single_rating: hasValidPoRating ? newResultEntry.rating : -1,
                 is_b15,
-                max_rating: paradigmOnlineActive
-                    ? getChartMaxRating(app, chart_id)
-                    : -1,
-                
+                max_rating: hasValidPoRating ? chartMaxRating : -1,
+
                 is_best,
-                best_result: {
-                    create_time: Math.floor(bestResult!.createdAt.getTime() / 1000),
+                best_result: previousBest ? {
+                    create_time: Math.floor(previousBest.createdAt.getTime() / 1000),
 
                     chart_id,
 
-                    score: bestResult!.score,
-                    grade: bestResult!.grade,
-                    rating: bestResult!.rating,
-                    combo: bestResult!.combo,
-                    max_combo: bestResult!.maxCombo,
+                    score: previousBest.score,
+                    grade: previousBest.grade,
+                    rating: previousBest.rating,
+                    combo: previousBest.combo,
+                    max_combo: previousBest.maxCombo,
 
-                    decrypted_plus_count: bestResult!.stats.decrypted_plus,
-                    decrypted_count: bestResult!.stats.decrypted,
-                    received_count: bestResult!.stats.received,
-                    lost_count: bestResult!.stats.lost
-                },
+                    decrypted_plus_count: previousBest.stats.decrypted_plus,
+                    decrypted_count: previousBest.stats.decrypted,
+                    received_count: previousBest.stats.received,
+                    lost_count: previousBest.stats.lost
+                } : null,
             }
         }
     );
@@ -199,7 +229,7 @@ const serverRoutes: FastifyPluginAsync = async (app) => {
 
                     score: play.score,
                     grade: play.grade,
-                    rating: play.rating,
+                    rating: paradigmOnlineActive ? play.rating : -1,
                     max_rating: maxRating,
 
                     combo: play.combo,

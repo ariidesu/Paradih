@@ -43,9 +43,6 @@ const prdonlineRoutes: FastifyPluginAsync = async (app) => {
             latestSeasonPlays.sort((a, b) => b.rating - a.rating);
             otherPlays.sort((a, b) => b.rating - a.rating);
 
-            latestSeasonPlays.sort((a, b) => b.rating - a.rating);
-            otherPlays.sort((a, b) => b.rating - a.rating);
-
             const topLatestSeasonPlays = latestSeasonPlays.filter((play) => play.chartId.split("/")[2] != "chaotic").slice(0, 15).map((play, i) => {
                 const [prefix, songName, difficulty] = play.chartId.split("/");
                 const parsedDifficulty = app.gameDataService.difficultyStringToNumber(difficulty);

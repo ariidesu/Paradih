@@ -88,7 +88,7 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
             }
 
             // This is done to ensure that the rating is always up-to-date
-            await app.playService.updatePlayerRating(request.user);
+            const bestPlays = await app.playService.updatePlayerRating(request.user);
 
             // Check if existing user don't own the item (bug)
             const defaultBackground = request.user.owned.backgrounds.find((b) => b.id == "BGDefault");
@@ -154,14 +154,10 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
                 }
             }
 
-            const bestPlays = await app.playService.getBestPlays(request.user);
-            const chartIds = bestPlays?.map(p => p.chartId) || [];
+            const chartIds = bestPlays.map(p => p.chartId);
             const statsMap = await app.playService.getChartPlayStatsForCharts(request.user, chartIds);
 
-            const { season: latestSeasonPlays, nonSeason: otherPlays } = await app.playService.getBestPlaysBySeason(request.user);
-            latestSeasonPlays.sort((a, b) => b.rating - a.rating);
-            otherPlays.sort((a, b) => b.rating - a.rating);
-
+            const { season: latestSeasonPlays, nonSeason: otherPlays } = await app.playService.getBestPlaysBySeason(request.user, bestPlays);
             latestSeasonPlays.sort((a, b) => b.rating - a.rating);
             otherPlays.sort((a, b) => b.rating - a.rating);
 
@@ -251,7 +247,7 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
 
                                 score: play.score,
                                 grade: play.grade,
-                                rating: play.rating,
+                                rating: paradigmOnlineActive ? play.rating : -1,
                                 max_rating: maxRating,
 
                                 combo: play.combo,

@@ -1,4 +1,5 @@
 import { FastifyInstance } from "fastify";
+import { Types } from "mongoose";
 import type { PlayResultDoc, PlayResultLean } from "../models/PlayResult";
 import { UserDoc } from "../models/User";
 
@@ -18,6 +19,7 @@ export function buildPlayService(app: FastifyInstance) {
         },
 
         async getChartPlayByOnlyId(playId: string): Promise<PlayResultLean | null> {
+            if (!Types.ObjectId.isValid(playId)) return null;
             return await PlayResult.findOne({ _id: playId }).lean();
         },
 
@@ -60,7 +62,7 @@ export function buildPlayService(app: FastifyInstance) {
 
         async getBestPlays(user: UserDoc): Promise<PlayResultLean[] | null> {
             return await PlayResult.aggregate<PlayResultLean>([
-                { $match: { userId: user._id } },
+                { $match: { userId: user._id, counted: { $ne: false } } },
                 { $sort: { score: -1, createdAt: -1 } },
                 {
                     $group: {
@@ -72,8 +74,8 @@ export function buildPlayService(app: FastifyInstance) {
             ]);
         },
 
-        async getBestPlaysBySeason(user: UserDoc): Promise<{ season: PlayResultLean[], nonSeason: PlayResultLean[] }> {
-            const plays = await this.getBestPlays(user);
+        async getBestPlaysBySeason(user: UserDoc, bestPlays?: PlayResultLean[] | null): Promise<{ season: PlayResultLean[], nonSeason: PlayResultLean[] }> {
+            const plays = bestPlays !== undefined ? bestPlays : await this.getBestPlays(user);
             if (!plays) {
                 return { season: [], nonSeason: [] };
             }
@@ -107,7 +109,7 @@ export function buildPlayService(app: FastifyInstance) {
             user: UserDoc,
             chartId: string,
         ): Promise<PlayResultLean | null> {
-            return await PlayResult.findOne({ userId: user._id, chartId }).sort(
+            return await PlayResult.findOne({ userId: user._id, chartId, counted: { $ne: false } }).sort(
                 { score: -1 },
             ).lean();
         },
@@ -123,17 +125,20 @@ export function buildPlayService(app: FastifyInstance) {
             decrypted: number,
             received: number,
             lost: number,
+            counted = true,
         ): Promise<PlayResultDoc> {
             let rating = 0;
 
-            // s/songname/difficulty
-            const [prefix, songName, difficulty] = chartId.split("/");
-            const songId = `${prefix}/${songName}`;
-            const songData = app.gameDataService.getSongData(songId);
-            if (songData && difficulty in songData.charts) {
-                const constant =
-                    songData.charts[difficulty as keyof typeof songData.charts];
-                rating = this.calculatePlayRating(score, constant);
+            if (counted) {
+                // s/songname/difficulty
+                const [prefix, songName, difficulty] = chartId.split("/");
+                const songId = `${prefix}/${songName}`;
+                const songData = app.gameDataService.getSongData(songId);
+                if (songData && difficulty in songData.charts) {
+                    const constant =
+                        songData.charts[difficulty as keyof typeof songData.charts];
+                    rating = this.calculatePlayRating(score, constant);
+                }
             }
 
             const result = await PlayResult.insertOne({
@@ -145,6 +150,7 @@ export function buildPlayService(app: FastifyInstance) {
                 combo,
                 maxCombo,
                 rating,
+                counted,
                 stats: {
                     decrypted_plus,
                     decrypted,
@@ -153,8 +159,10 @@ export function buildPlayService(app: FastifyInstance) {
                 },
             });
 
-            // After we submit a play, we update the player's rating
-            await this.updatePlayerRating(user);
+            // After we submit a counted play, we update the player's rating
+            if (counted) {
+                await this.updatePlayerRating(user);
+            }
 
             // Then we also add the play result to the user's rank play history
             await app.rankPlayService.addPlayResultToRankPlay(user, result);
@@ -196,13 +204,13 @@ export function buildPlayService(app: FastifyInstance) {
             return rating;
         },
 
-        async updatePlayerRating(user: UserDoc) {
-            const allBestPlays = await this.getBestPlays(user);
+        async updatePlayerRating(user: UserDoc, existingBestPlays?: PlayResultLean[] | null): Promise<PlayResultLean[]> {
+            const allBestPlays = existingBestPlays !== undefined ? existingBestPlays : await this.getBestPlays(user);
             if (!allBestPlays) {
-                return;
+                return [];
             }
 
-            const { season: latestSeasonPlays, nonSeason: otherPlays } = await this.getBestPlaysBySeason(user);
+            const { season: latestSeasonPlays, nonSeason: otherPlays } = await this.getBestPlaysBySeason(user, allBestPlays);
             latestSeasonPlays.sort((a, b) => b.rating - a.rating);
             otherPlays.sort((a, b) => b.rating - a.rating);
 
@@ -225,12 +233,14 @@ export function buildPlayService(app: FastifyInstance) {
             if (result) {
                 user.rating = result.rating;
             }
+
+            return allBestPlays;
         },
         
         async recalculateAllRatings() {
             console.log("Starting rating recalculation");
             
-            const playsCursor = PlayResult.find().cursor();
+            const playsCursor = PlayResult.find({ counted: { $ne: false } }).cursor();
             for await (const play of playsCursor) {
                 const [prefix, songName, difficulty] = play.chartId.split("/");
                 const songId = `${prefix}/${songName}`;

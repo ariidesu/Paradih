@@ -10,6 +10,7 @@ const PlayResultSchema = new Schema(
         combo: { type: Number, required: true },
         maxCombo: { type: Number, required: true },
         rating: { type: Number, required: true },
+        counted: { type: Boolean, default: true },
         stats: {
             type: new Schema(
                 {
