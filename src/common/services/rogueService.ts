@@ -302,6 +302,33 @@ const BASE_JUDGMENT_DAMAGE = {
     lost_count: 50000,
 };
 
+const STORY_FIXED_NODES: Record<
+    number,
+    { songId: string; constants: { detected: number; invaded: number; massive: number }; unlockMask: number }
+> = {
+    3: { songId: "s/reincarnate", constants: { detected: 5.0, invaded: 11.5, massive: 15.7 }, unlockMask: 1031 },
+    6: { songId: "s/akhirah", constants: { detected: 6.0, invaded: 13.0, massive: 16.3 }, unlockMask: 1031 },
+    9: { songId: "s/microcosmicevolution", constants: { detected: 8.0, invaded: 14.0, massive: 16.8 }, unlockMask: 1031 },
+};
+
+const STORY_FIXED_SONG_IDS = new Set(Object.values(STORY_FIXED_NODES).map((n) => n.songId));
+
+function getStoryNormalConstantRange(difficulty: number, nodeIndex: number): [number, number] {
+    if (difficulty === 0) {
+        if (nodeIndex <= 2) return [1.0, 4.5];
+        if (nodeIndex <= 5) return [3.5, 5.5];
+        return [4.0, 7.0];
+    }
+    if (difficulty === 1) {
+        if (nodeIndex <= 2) return [8.0, 10.5];
+        if (nodeIndex <= 5) return [9.5, 12.0];
+        return [11.5, 14.0];
+    }
+    if (nodeIndex <= 2) return [13.0, 14.5];
+    if (nodeIndex <= 5) return [14.5, 16.0];
+    return [15.0, 16.5];
+}
+
 function newHexId(): string {
     return new Types.ObjectId().toHexString();
 }
@@ -579,52 +606,83 @@ export function buildRogueService(app: FastifyInstance) {
         return nodeMap;
     }
 
-    function pickChartForNode(
+    async function pickChartForNode(
+        user: UserDoc,
+        mode: string,
         difficulty: number,
+        nodeIndex: number,
         nodeType: "normal" | "hard" | "boss",
         usedChartIds: string[],
-    ): { chart_id: string; chart_base_score: number } {
+    ): Promise<{ chart_id: string; chart_base_score: number }> {
         const diffKey: "detected" | "invaded" | "massive" =
             difficulty === 0 ? "detected" : difficulty === 1 ? "invaded" : "massive";
-        const usedSet = new Set(usedChartIds);
 
-        const candidates: { chart_id: string; constant: number }[] = [];
-        for (const song of app.gameDataService.getSongs()) {
-            const constant = song.charts[diffKey];
-            if (typeof constant !== "number" || constant <= 0) continue;
-            const chartId = `${song.songId}/${diffKey}`;
-            if (usedSet.has(chartId)) continue;
-            candidates.push({ chart_id: chartId, constant });
+        // Story mode hard/boss nodes (3, 6, 9) are fixed to the 3 Rogue prize songs
+        if (mode === "story" && nodeIndex in STORY_FIXED_NODES) {
+            const fixed = STORY_FIXED_NODES[nodeIndex];
+            const songData = app.gameDataService.getSongData(fixed.songId);
+            const songConst = songData?.charts[diffKey];
+            const constant =
+                typeof songConst === "number" && songConst > 0 ? songConst : fixed.constants[diffKey];
+            const baseScore = Math.max(1000, Math.round(constant * 1000) + randInt(-100, 100));
+            return { chart_id: `${fixed.songId}/${diffKey}`, chart_base_score: baseScore };
         }
 
-        const fallbackAll =
-            candidates.length > 0
-                ? candidates
-                : app.gameDataService
-                      .getSongs()
-                      .filter((s) => typeof s.charts[diffKey] === "number" && s.charts[diffKey] > 0)
-                      .map((s) => ({ chart_id: `${s.songId}/${diffKey}`, constant: s.charts[diffKey] }));
+        const usedSet = new Set(usedChartIds);
+        const userSave = await app.userSaveService.getSave(user);
+        const unlockedSongIds = new Set<string>();
+        if (userSave?.data) {
+            for (const [key, val] of userSave.data.entries()) {
+                if (key.startsWith("/trackunlock/") && Number(val) > 0) {
+                    unlockedSongIds.add(key.slice("/trackunlock/".length));
+                }
+            }
+        }
 
-        if (fallbackAll.length === 0) {
+        const diffKeys: ("detected" | "invaded" | "massive")[] = ["detected", "invaded", "massive"];
+        const [minConst, maxConst] = getStoryNormalConstantRange(difficulty, nodeIndex);
+
+        const allNormalCharts: { chart_id: string; songId: string; diff: string; constant: number }[] = [];
+        for (const song of app.gameDataService.getSongs()) {
+            if (STORY_FIXED_SONG_IDS.has(song.songId)) continue;
+            for (const dk of diffKeys) {
+                const constant = song.charts[dk];
+                if (typeof constant !== "number" || constant <= 0) continue;
+                allNormalCharts.push({ chart_id: `${song.songId}/${dk}`, songId: song.songId, diff: dk, constant });
+            }
+        }
+
+        const inBand = allNormalCharts.filter(
+            (c) => !usedSet.has(c.chart_id) && c.constant >= minConst && c.constant <= maxConst,
+        );
+        const inBandUnlocked = inBand.filter((c) => unlockedSongIds.has(c.songId));
+
+        let pool = inBandUnlocked.length >= 3 ? inBandUnlocked : inBand;
+        if (pool.length === 0) {
+            const sameDiff = allNormalCharts.filter((c) => c.diff === diffKey && !usedSet.has(c.chart_id));
+            pool = sameDiff.length > 0 ? sameDiff : allNormalCharts.filter((c) => c.diff === diffKey);
+        }
+
+        if (pool.length === 0) {
             return { chart_id: `s/awakeninruins/${diffKey}`, chart_base_score: 4000 };
         }
 
-        // Partition by difficulty constant bands: normal = lower/mid, hard = upper-mid, boss = highest
-        const sorted = [...fallbackAll].sort((a, b) => a.constant - b.constant);
-        const n = sorted.length;
-        let band: { chart_id: string; constant: number }[];
-        if (nodeType === "normal") {
-            band = sorted.slice(0, Math.max(1, Math.floor(n * 0.65)));
-        } else if (nodeType === "hard") {
-            band = sorted.slice(Math.floor(n * 0.5), Math.max(Math.floor(n * 0.5) + 1, Math.floor(n * 0.9)));
-        } else {
-            band = sorted.slice(Math.floor(n * 0.8));
-        }
-
-        const chosen = pickRandom(band.length > 0 ? band : sorted);
-        const jitter = randInt(-90, 90);
-        const baseScore = Math.max(1000, Math.round(chosen.constant * 1000) + jitter);
+        const chosen = pickRandom(pool);
+        const baseScore = Math.max(1000, Math.round(chosen.constant * 1000) + randInt(-100, 100));
         return { chart_id: chosen.chart_id, chart_base_score: baseScore };
+    }
+
+    async function grantStoryNodeSongPrize(user: UserDoc, mode: string, nodeIndex: number): Promise<void> {
+        if (mode !== "story" || !(nodeIndex in STORY_FIXED_NODES)) return;
+        const fixed = STORY_FIXED_NODES[nodeIndex];
+        const saveKey = `/trackunlock/${fixed.songId}`;
+        const userSave = await app.userSaveService.getSave(user);
+        const currentVal = Number(userSave?.data?.get(saveKey) ?? 0);
+        const nextVal = currentVal | fixed.unlockMask;
+        if (nextVal !== currentVal) {
+            await app.userSaveService.setSave(user, saveKey, nextVal);
+            userSave?.data?.set(saveKey, nextVal);
+        }
     }
 
     function refillHand(deck: RogueDeckCard[], targetHandSize: number): void {
@@ -958,9 +1016,9 @@ export function buildRogueService(app: FastifyInstance) {
             user.rogue = updatedUser.rogue;
 
             if (item.type === "title") {
-                await app.userService.addOwnedItem(user, "titles", item.item_id, true);
+                await app.userService.addOwnedItem(user, "titles", item.item_id, false);
             } else if (item.type === "bg") {
-                await app.userService.addOwnedItem(user, "backgrounds", item.item_id, true);
+                await app.userService.addOwnedItem(user, "backgrounds", item.item_id, false);
             } else if (item.type === "dp" || item.type === "ac" || item.type === "navi") {
                 await app.userService.addEconomy(user, item.type, item.amount);
             }
@@ -1262,8 +1320,11 @@ export function buildRogueService(app: FastifyInstance) {
             const deck = (run.deck || []) as RogueDeckCard[];
             refillHand(deck, getConfigData().hand_refill_target);
 
-            const { chart_id, chart_base_score } = pickChartForNode(
+            const { chart_id, chart_base_score } = await pickChartForNode(
+                user,
+                run.mode,
                 run.difficulty,
+                mapEntry.node_index,
                 mapEntry.node_type,
                 run.usedChartIds || [],
             );
@@ -2052,6 +2113,14 @@ export function buildRogueService(app: FastifyInstance) {
                 contribMult.set(instId, myMult);
             }
 
+            // buff_log_original clamps judgment SAN damage to 0
+            if (activeCardBuffs.some((b) => b.effect_id === "buff_log_original")) {
+                judgmentDamage.decrypted_plus_count = 0;
+                judgmentDamage.decrypted_count = 0;
+                judgmentDamage.received_count = 0;
+                judgmentDamage.lost_count = 0;
+            }
+
             // Note: buff_normal_log (trigger: "on_play_start") is evaluated by RogueGameplaySan on play start.
             // Build score_context
             let totalCardBase = 0;
@@ -2310,7 +2379,8 @@ export function buildRogueService(app: FastifyInstance) {
                         b.effect_id === "buff_log_original" ||
                         b.effect_id === "buff_suddendeath" ||
                         b.effect_id === "buff_corian_sweet" ||
-                        b.effect_id === "buff_normal_log",
+                        b.effect_id === "buff_normal_log" ||
+                        b.effect_id === "buff_repeat",
                 );
             if (!hasSpecialSanRules && body.completed) {
                 const expectedDamage =
@@ -2488,7 +2558,8 @@ export function buildRogueService(app: FastifyInstance) {
                 const nb = nodeBuffMap.get(bid);
                 if (nb) nodeBuffMult = roundDecimal(nodeBuffMult + nb.score_multiplier_delta);
             }
-            const perfMult = 1;
+            const perfMult =
+                performance.score >= 1009000 ? 1.6 : performance.score >= 1000000 ? 1.25 : 1;
             const combinedMultiplier = roundDecimal(nodeMult * nodeBuffMult * perfMult * cardMult);
             const rawFormulaValue = roundDecimal(
                 (effectiveChartBaseScore + cardBaseScore + additionalScore) * combinedMultiplier,
@@ -2541,6 +2612,9 @@ export function buildRogueService(app: FastifyInstance) {
             run.completedNodeCount += 1;
             run.san = postPlaySan;
             active.node_result = nodeResult;
+
+            // Award Rogue Story Mode prize song unlocks for hard/boss nodes (3, 6, 9)
+            await grantStoryNodeSongPrize(user, run.mode, active.node.node_index);
 
             const nodeMap = (run.nodeMap || []) as RogueNodeMapEntry[];
             const isFinalNode = run.mode === "story" && active.node.node_index >= nodeMap.length;
