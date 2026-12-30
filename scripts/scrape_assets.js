@@ -74,6 +74,9 @@ async function requestHot() {
         const response = await request("/server/hotassets/catalog", {
             headers: { "X-Platform": platform },
         });
+        if (!fs.existsSync("../data/catalog")) {
+            fs.mkdirSync("../data/catalog", { recursive: true });
+        }
         fs.writeFileSync("../data/catalog/metadata.json", JSON.stringify({
             version: response.version
         }, null, 4));
@@ -101,6 +104,11 @@ async function requestHot() {
     await downloadEncryptedDataResponse(
         "/server/hotassets/songmeta",
         "../data/songmeta.json"
+    );
+    console.log(`Downloading search_meta.json...`);
+    await downloadEncryptedDataResponse(
+        "/server/hotassets/search_meta",
+        "../data/search_meta.json"
     );
 }
 

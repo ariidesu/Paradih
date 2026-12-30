@@ -29,14 +29,14 @@ const settings = {
 const KEY = ENV["AES_KEY"];
 const HEADERS = {
     "User-Agent":
-        "UnityPlayer/2021.3.40f1c1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)",
+        "UnityPlayer/2022.3.62f2c1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)",
     "X-Language": "en",
-    "X-game-version": "4.11",
-    "X-game-build": "b5546a309dd637543a4a8f5535c78583",
-    "X-api-version": "95",
+    "X-game-version": "5.0",
+    "X-game-build": "21d79c48b9a7488d997e35dc31ddc7b3",
+    "X-api-version": "101",
     "X-Device-Id": settings.deviceId,
     "X-Session": settings.token,
-    "X-Unity-Version": "2021.3.40f1c1",
+    "X-Unity-Version": "2022.3.62f2c1",
 };
 
 function encrypt(payload) {

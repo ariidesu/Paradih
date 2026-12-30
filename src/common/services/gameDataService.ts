@@ -273,8 +273,12 @@ export function buildGameDataService(app: FastifyInstance) {
         ranks: JSON.parse(readFileSync(ranksPath, "utf8")),
         battleData: JSON.parse(readFileSync(battlePath, "utf8")),
         announcements: JSON.parse(readFileSync(announcementsPath, "utf8")),
-        songMeta: JSON.parse(readFileSync(songMetaPath, "utf8")),
-        translation: JSON.parse(readFileSync(translationPath, "utf8")),
+        songMeta: existsSync(songMetaPath)
+            ? JSON.parse(readFileSync(songMetaPath, "utf8"))
+            : {},
+        translation: existsSync(translationPath)
+            ? JSON.parse(readFileSync(translationPath, "utf8"))
+            : {},
         searchMeta: existsSync(searchMetaPath)
             ? JSON.parse(readFileSync(searchMetaPath, "utf8"))
             : { album: {}, song: {} },

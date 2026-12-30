@@ -3,3 +3,6 @@ dist
 .env
 assets/*
 data/catalog
+data/songmeta.json
+data/translation.json
+data/search_meta.json
