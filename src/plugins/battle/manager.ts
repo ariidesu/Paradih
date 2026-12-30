@@ -57,6 +57,11 @@ export class Player {
 }
 
 export class Room {
+    public static BAN_TIMEOUT_MS = 45_000;
+    public static READY_TIMEOUT_MS = 45_000;
+    public static FINISH_GRACE_TIMEOUT_MS = 90_000;
+    public static MAX_INGAME_TIMEOUT_MS = 10 * 60 * 1000;
+
     public readonly id: string;
     public players: [Player, Player];
 
@@ -137,13 +142,23 @@ export class Room {
 
     public async onPlayerDonePlaying(player: Player, message: ClientDonePlayingMessage): Promise<boolean> {
         const playerIndex = this.getPlayerIndex(player);
-        if (this.destroyed || playerIndex == -1 || this.playersDisconnected[playerIndex] || !["ingame", "finished"].includes(this.state)) return false;
+        if (this.destroyed || playerIndex == -1 || this.playersDisconnected[playerIndex] || !["ingame", "finished"].includes(this.state)) {
+            console.warn(`Room ${this.id}: rejected donePlaying for ${player.id} (state=${this.state}, destroyed=${this.destroyed}, disconnected=${this.playersDisconnected[playerIndex]})`);
+            return false;
+        }
         if (this.playersFinished[playerIndex]) {
             return this.playersResultIds[playerIndex] === message.data.resultId;
         }
         const result = await this.app.playService.getChartPlayByOnlyId(message.data.resultId);
         if (!result || result.userId.toString() !== player.id || this.destroyed || this.playersDisconnected[playerIndex] || this.state !== "ingame" ||
-            result.chartId !== this.selectedChartId || result.createdAt.getTime() < this.startedAt) return false;
+            result.chartId !== this.selectedChartId || result.createdAt.getTime() < this.startedAt) {
+            console.warn(
+                `Room ${this.id}: rejected donePlaying for ${player.id} resultId=${message.data.resultId} ` +
+                `(found=${Boolean(result)}, resultChart=${result?.chartId}, expectedChart=${this.selectedChartId}, ` +
+                `createdAt=${result?.createdAt?.getTime()}, startedAt=${this.startedAt}, state=${this.state})`
+            );
+            return false;
+        }
 
         this.playersResultIds[playerIndex] = message.data.resultId;
         this.playersJudgeDetails[playerIndex] = message.data.judgeDetails;
@@ -277,8 +292,15 @@ export class Room {
         if (this.destroyed || this.state != "waiting") return;
         this.state = "banning";
 
+        const banDeadline = performance.now() + Room.BAN_TIMEOUT_MS;
         while (!this.playersBanned[0] || !this.playersBanned[1]) {
             if (this.destroyed || this.playersDisconnected[0] || this.playersDisconnected[1]) return;
+            if (performance.now() >= banDeadline) {
+                console.warn(`Room ${this.id}: ban phase timed out, auto-skipping unbanned player(s)`);
+                if (!this.playersBanned[0]) this.playersBanned[0] = true;
+                if (!this.playersBanned[1]) this.playersBanned[1] = true;
+                break;
+            }
             await new Promise(resolve => setTimeout(resolve, 100));
         }
 
@@ -301,8 +323,19 @@ export class Room {
             }
         });
 
+        const readyDeadline = performance.now() + Room.READY_TIMEOUT_MS;
         while (!this.playersReady[0] || !this.playersReady[1]) {
             if (this.destroyed || this.playersDisconnected[0] || this.playersDisconnected[1]) return;
+            if (performance.now() >= readyDeadline) {
+                console.warn(`Room ${this.id}: ready phase timed out (ready=${JSON.stringify(this.playersReady)}), cancelling match`);
+                this.broadcast({
+                    status: "ok",
+                    action: "cancelMatch",
+                    data: { reason: "OPPONENT_CANCEL" }
+                });
+                this.destroy();
+                return;
+            }
             await new Promise(resolve => setTimeout(resolve, 100));
         }
         await this.ingamePhase();
@@ -319,8 +352,25 @@ export class Room {
             data: {}
         });
 
+        const ingameDeadline = performance.now() + Room.MAX_INGAME_TIMEOUT_MS;
+        let firstFinishedAt: number | null = null;
         while (!this.playersFinished.every((finished, index) => finished || this.playersDisconnected[index])) {
             if (this.destroyed) return;
+            if (firstFinishedAt === null && this.playersFinished.some(Boolean)) {
+                firstFinishedAt = performance.now();
+            }
+            if (firstFinishedAt !== null && performance.now() - firstFinishedAt >= Room.FINISH_GRACE_TIMEOUT_MS) {
+                console.warn(`Room ${this.id}: timed out waiting for opponent upload (finished=${JSON.stringify(this.playersFinished)})`);
+                break;
+            }
+            if (performance.now() >= ingameDeadline) {
+                console.warn(`Room ${this.id}: max ingame timeout reached (finished=${JSON.stringify(this.playersFinished)})`);
+                if (!this.playersFinished.some(Boolean)) {
+                    this.destroy();
+                    return;
+                }
+                break;
+            }
             await new Promise(resolve => setTimeout(resolve, 100));
         }
         if (this.destroyed) return;

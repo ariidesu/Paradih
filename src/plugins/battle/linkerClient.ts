@@ -57,6 +57,7 @@ export class LinkerClient {
     private scoreIntervals = new Map<string, NodeJS.Timeout>();
 
     private heartbeatInterval: NodeJS.Timeout | null = null;
+    private awaitingPong = false;
     private reconnectTimeout: NodeJS.Timeout | null = null;
     private isReconnecting = false;
     private stopped = false;
@@ -121,19 +122,32 @@ export class LinkerClient {
             if (this.linkerSocket === socket) this.clearLinkerSocket();
         });
 
-        socket.on("pong", () => {});
+        socket.on("pong", () => {
+            if (this.linkerSocket === socket) {
+                this.awaitingPong = false;
+            }
+        });
     }
 
     private startHeartbeat(): void {
         this.stopHeartbeat();
+        this.awaitingPong = false;
         this.heartbeatInterval = setInterval(() => {
             if (this.linkerSocket?.readyState === 1) {
+                if (this.awaitingPong) {
+                    console.warn("Linker heartbeat pong timed out, reconnecting");
+                    this.clearLinkerSocket();
+                    return;
+                }
+                this.awaitingPong = true;
                 this.linkerSocket.ping();
             }
         }, LinkerClient.HEARTBEAT_INTERVAL);
+        this.heartbeatInterval.unref();
     }
 
     private stopHeartbeat(): void {
+        this.awaitingPong = false;
         if (this.heartbeatInterval) {
             clearInterval(this.heartbeatInterval);
             this.heartbeatInterval = null;
@@ -298,7 +312,10 @@ export class LinkerClient {
 
         if (message.action == "donePlaying") {
             const round = this.rounds.get(playerInfo.id);
-            if (!round || round.startedAt === undefined) return;
+            if (!round || round.startedAt === undefined) {
+                console.warn(`LinkerClient: dropped donePlaying for ${playerInfo.id} (missing active round or startedAt)`);
+                return;
+            }
             const playResult = await this.app.playService.getChartPlayByOnlyId(message.data.resultId);
             if (playResult && playResult.userId.toString() === playerInfo.id &&
                 playResult.chartId === round.chartId && playResult.createdAt.getTime() >= round.startedAt) {
@@ -318,7 +335,14 @@ export class LinkerClient {
                         lost: playResult.stats.lost,
                     }
                 };
-            } else return;
+            } else {
+                console.warn(
+                    `LinkerClient: dropped donePlaying for ${playerInfo.id} resultId=${message.data.resultId} ` +
+                    `(found=${Boolean(playResult)}, resultChart=${playResult?.chartId}, expectedChart=${round.chartId}, ` +
+                    `createdAt=${playResult?.createdAt?.getTime()}, startedAt=${round.startedAt})`
+                );
+                return;
+            }
             if (this.userInfo.get(playerInfo.id) !== playerInfo || !this.isConnected()) return;
             this.flushScore(playerInfo);
             this.cleanupPlayer(playerInfo.id);

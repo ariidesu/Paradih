@@ -5,6 +5,9 @@ import { Player, RoomsManager } from "./manager";
 import { LinkerClient, PlayerInfo } from "./linkerClient";
 import { randomUUID } from "crypto";
 
+const CLIENT_INACTIVITY_TIMEOUT_MS = 35_000;
+const CLIENT_WATCHDOG_INTERVAL_MS = 10_000;
+
 const battleWs: FastifyPluginAsync = async (app) => {
     await app.register(fastifyWebsocket);
 
@@ -40,8 +43,32 @@ const battleWs: FastifyPluginAsync = async (app) => {
         let linkerPlayerInfo: PlayerInfo | undefined;
         let initialized = false;
         let processing = Promise.resolve();
+        let lastActivity = performance.now();
+
+        const watchdog = setInterval(() => {
+            if (socket.readyState !== 1) return;
+            if (performance.now() - lastActivity > CLIENT_INACTIVITY_TIMEOUT_MS) {
+                console.warn(`Battle WS inactivity timeout for user ${request.user?.id ?? "unknown"}, terminating socket`);
+                socket.terminate();
+            }
+        }, CLIENT_WATCHDOG_INTERVAL_MS);
+        watchdog.unref();
+
+        const cleanupConnection = () => {
+            clearInterval(watchdog);
+            if (app.config.CROSS_DECODE_USE_LINKER) {
+                linkerClient.removeUser(linkerPlayerInfo);
+            } else {
+                manager.removePlayer(player);
+            }
+        };
+
+        socket.on("pong", () => {
+            lastActivity = performance.now();
+        });
 
         socket.on("message", (msg) => {
+            lastActivity = performance.now();
             processing = processing.then(async () => {
                 try {
                     if (socket.readyState !== 1) return;
@@ -179,21 +206,9 @@ const battleWs: FastifyPluginAsync = async (app) => {
             });
         });
 
-        socket.on("close", () => {
-            if (app.config.CROSS_DECODE_USE_LINKER) {
-                linkerClient.removeUser(linkerPlayerInfo);
-            } else {
-                manager.removePlayer(player);
-            }
-        });
+        socket.on("close", cleanupConnection);
 
-        socket.on("error", () => {
-            if (app.config.CROSS_DECODE_USE_LINKER) {
-                linkerClient.removeUser(linkerPlayerInfo);
-            } else {
-                manager.removePlayer(player);
-            }
-        });
+        socket.on("error", cleanupConnection);
     });
 };
 
