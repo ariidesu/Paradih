@@ -227,7 +227,7 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
 
                 save: {
                     save_time: Math.floor(userSave.updatedAt.getTime() / 1000),
-                    data: userSave.data,
+                    data: Object.fromEntries(userSave.data.entries()),
                 },
 
                 best_result:
@@ -245,7 +245,7 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
                             }
 
                             return {
-                                create_time: play.createdAt.getTime() / 1000,
+                                create_time: Math.floor(play.createdAt.getTime() / 1000),
 
                                 chart_id: play.chartId,
 
@@ -273,14 +273,14 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
                 style_list: {
                     title: request.user.owned.titles.map((item) => {
                         return {
-                            get_time: item.acquiredAt.getTime() / 1000,
+                            get_time: Math.floor(item.acquiredAt.getTime() / 1000),
                             id: item.id,
                             is_new: item.new,
                         };
                     }),
                     background: request.user.owned.backgrounds.map((item) => {
                         return {
-                            get_time: item.acquiredAt.getTime() / 1000,
+                            get_time: Math.floor(item.acquiredAt.getTime() / 1000),
                             id: item.id,
                             is_new: item.new,
                         };
@@ -466,17 +466,26 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
             const body = request.body as {
                 style_type?: unknown;
                 style_id?: unknown;
+                is_new?: unknown;
             } | undefined;
-            if (typeof body?.style_id !== "string") {
+            if (typeof body?.style_type !== "string" || typeof body?.style_id !== "string") {
                 return { status: "error", msg: "Missing info" };
+            }
+            if (body.style_type !== "title" && body.style_type !== "background") {
+                return { status: "OK" };
             }
 
             const actualStyleType = body.style_type === "title" ? "titles" : "backgrounds";
+            if (request.user.owned[actualStyleType].some((item) => item.id === body.style_id)) {
+                return { status: "failed", reason: 2 };
+            }
 
+            const isNew = typeof body.is_new === "boolean" ? body.is_new : true;
             await app.userService.addOwnedItem(
                 request.user,
                 actualStyleType,
-                body.style_id
+                body.style_id,
+                isNew
             );
 
             return { status: "OK" };
@@ -560,8 +569,8 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
 
                 mailsResponse.push({
                     mail_id: mail.id,
-                    send_time: mail.createdAt.getTime() / 1000,
-                    expire_time: mail.expireAt.getTime() / 1000,
+                    send_time: Math.floor(mail.createdAt.getTime() / 1000),
+                    expire_time: Math.floor(mail.expireAt.getTime() / 1000),
 
                     sender_name: mail.sender,
                     title: mail.title,
@@ -614,8 +623,8 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
 
                 mailsResponse.push({
                     mail_id: mail.id,
-                    send_time: mail.createdAt.getTime() / 1000,
-                    expire_time: mail.expireAt.getTime() / 1000,
+                    send_time: Math.floor(mail.createdAt.getTime() / 1000),
+                    expire_time: Math.floor(mail.expireAt.getTime() / 1000),
 
                     sender_name: mail.sender,
                     title: mail.title,
@@ -723,7 +732,7 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
             const save = await app.userSaveService.getSave(request.user);
             return {
                 status: "OK",
-                save_time: save.updatedAt.getTime() / 1000,
+                save_time: Math.floor(save.updatedAt.getTime() / 1000),
                 data: Object.fromEntries(save.data.entries()),
             };
         },
@@ -766,14 +775,14 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
                 data: {
                     title: request.user.owned.titles.map((item) => {
                         return {
-                            get_time: item.acquiredAt.getTime() / 1000,
+                            get_time: Math.floor(item.acquiredAt.getTime() / 1000),
                             id: item.id,
                             is_new: item.new,
                         };
                     }),
                     background: request.user.owned.backgrounds.map((item) => {
                         return {
-                            get_time: item.acquiredAt.getTime() / 1000,
+                            get_time: Math.floor(item.acquiredAt.getTime() / 1000),
                             id: item.id,
                             is_new: item.new,
                         };
@@ -789,7 +798,7 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
             preHandler: app.authService.verifyAuthToken,
             config: { encrypted: true },
         },
-        async (request) => {
+        async (request, reply) => {
             if (!request.user) {
                 return { status: "failed", code: "USER_NOT_FOUND" };
             }
@@ -801,39 +810,32 @@ const authenticatedUserRoutes: FastifyPluginAsync = async (app) => {
                 !Array.isArray(body?.style_list) ||
                 !body.style_list.every(
                     (item): item is {
-                        style_type: "title" | "background";
+                        style_type: string;
                         style_id: string;
                     } =>
                         !!item &&
                         typeof item === "object" &&
-                        ((item as { style_type?: unknown }).style_type === "title" ||
-                            (item as { style_type?: unknown }).style_type === "background") &&
+                        typeof (item as { style_type?: unknown }).style_type === "string" &&
                         typeof (item as { style_id?: unknown }).style_id === "string",
                 )
             ) {
+                reply.status(400);
                 return { status: "error", msg: "Missing info" };
             }
 
             for (const item of body.style_list) {
-                const actualStyleType = item.style_type == "title" ? "titles" : "backgrounds";
+                if (item.style_type !== "title" && item.style_type !== "background") {
+                    reply.status(400);
+                    return { status: "error", msg: "Bad style type" };
+                }
+            }
+
+            for (const item of body.style_list) {
+                const actualStyleType = item.style_type === "title" ? "titles" : "backgrounds";
                 await app.userService.setHasReadOwnedItem(request.user, actualStyleType, item.style_id);
             }
 
-            return {
-                status: "OK",
-                data: {
-                    title: request.user.owned.titles.map((item) => ({
-                        get_time: Math.floor(item.acquiredAt.getTime() / 1000),
-                        id: item.id,
-                        is_new: item.new,
-                    })),
-                    background: request.user.owned.backgrounds.map((item) => ({
-                        get_time: Math.floor(item.acquiredAt.getTime() / 1000),
-                        id: item.id,
-                        is_new: item.new,
-                    })),
-                },
-            };
+            return { status: "OK" };
         }
     )
 };

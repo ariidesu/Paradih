@@ -132,7 +132,7 @@ const serverRoutes: FastifyPluginAsync = async (app) => {
                 
                 is_best,
                 best_result: {
-                    create_time: bestResult!.createdAt.getTime() / 1000,
+                    create_time: Math.floor(bestResult!.createdAt.getTime() / 1000),
 
                     chart_id,
 
@@ -193,7 +193,7 @@ const serverRoutes: FastifyPluginAsync = async (app) => {
                     : -1;
 
                 return {
-                    create_time: play.createdAt.getTime() / 1000,
+                    create_time: Math.floor(play.createdAt.getTime() / 1000),
 
                     chart_id: play.chartId,
 

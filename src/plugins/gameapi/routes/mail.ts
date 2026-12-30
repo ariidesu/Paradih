@@ -5,8 +5,8 @@ import type { UserDoc } from "../../../common/models/User";
 function formatMail(user: UserDoc, mail: MailDoc) {
     return {
         mail_id: mail.id,
-        send_time: (mail.createdAt || mail.time).getTime() / 1000,
-        expire_time: mail.expireAt.getTime() / 1000,
+        send_time: Math.floor((mail.createdAt || mail.time).getTime() / 1000),
+        expire_time: Math.floor(mail.expireAt.getTime() / 1000),
         sender_name: mail.sender,
         title: mail.title,
         content: mail.content,
