@@ -112,11 +112,12 @@ export function buildMailService(app: FastifyInstance) {
                                         item.id
                                     );
                                 }
-                            } else {
+                            } else if (item.type == "skin" && item.id) {
+                                await app.userSaveService.setSave(user, `/skinunlock/${item.id}`, 1);
+                            } else if (item.type == "ac" || item.type == "dp" || item.type == "navi") {
                                 await app.userService.addEconomy(
                                     user,
-                                    // Is this right?
-                                    item.type as "ac" | "dp" | "navi",
+                                    item.type,
                                     item.count
                                 );
                             }
